@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import {
   ArrowLeftRight,
   Calculator,
@@ -24,6 +24,8 @@ export default function ToolsPage() {
     tradesByDate,
   } = useDashboard();
 
+  const safeDateKey = selectedDateKey || "2026-11-30";
+
   const [tab, setTab] = useState<"calculators" | "converters" | "planner">("calculators");
 
   const [balance, setBalance] = useState(activePortfolio?.balance ?? 100000);
@@ -36,7 +38,11 @@ export default function ToolsPage() {
   const [btcPrice, setBtcPrice] = useState(92000);
   const [eurUsdRate, setEurUsdRate] = useState(1.085);
 
-  const [noteDraft, setNoteDraft] = useState(dayNotes[selectedDateKey] ?? "");
+  const [noteDraft, setNoteDraft] = useState(() => dayNotes?.[safeDateKey] ?? "");
+
+  useEffect(() => {
+    setNoteDraft(dayNotes?.[safeDateKey] ?? "");
+  }, [dayNotes, safeDateKey]);
 
   const dollarRisk = Math.round((balance * riskPct) / 100);
   const denom = Math.max(stopPips * pipValuePerStdLot, 0.01);
@@ -45,6 +51,8 @@ export default function ToolsPage() {
 
   const btcAmount = btcPrice > 0 ? (usdAmount / btcPrice).toFixed(5) : "0";
   const eurAmount = eurUsdRate > 0 ? (usdAmount / eurUsdRate).toFixed(2) : "0";
+
+  const dayTradesCount = (tradesByDate?.[safeDateKey] ?? []).length;
 
   const cardBg = isDark ? "border-white/[0.08] bg-[#0C0F0F]" : "border-slate-200 bg-white shadow-xs";
   const subCardBg = isDark ? "border-white/[0.07] bg-[#090C0B]" : "border-slate-200/80 bg-slate-50";
@@ -258,18 +266,18 @@ export default function ToolsPage() {
               <label className={`text-xs ${mutedText}`}>Select Date</label>
               <input
                 type="date"
-                value={selectedDateKey}
+                value={safeDateKey}
                 onChange={(e) => {
                   const nextDate = e.target.value;
                   setSelectedDateKey(nextDate);
-                  setNoteDraft(dayNotes[nextDate] ?? "");
+                  setNoteDraft(dayNotes?.[nextDate] ?? "");
                 }}
                 className={`mt-1.5 h-10 w-full rounded-xl border px-3 font-mono text-xs outline-none ${subCardBg}`}
               />
             </div>
             <div className={`rounded-2xl border p-4 text-xs ${subCardBg}`}>
               <p className="font-semibold">
-                Trades on {selectedDateKey}: {(tradesByDate[selectedDateKey] ?? []).length}
+                Trades on {safeDateKey}: {dayTradesCount}
               </p>
               <p className={`mt-1 ${mutedText}`}>
                 Use your Journal tab to log or review full trade details for this session.
@@ -280,7 +288,7 @@ export default function ToolsPage() {
           <section className={`space-y-4 rounded-3xl border p-6 lg:col-span-7 ${cardBg}`}>
             <div className="flex items-center gap-2 text-sm font-semibold">
               <FileText size={16} className="text-[#00D2B1]" />
-              <span>Session & Playbook Note ({selectedDateKey})</span>
+              <span>Session & Playbook Note ({safeDateKey})</span>
             </div>
             <textarea
               rows={5}
@@ -291,7 +299,7 @@ export default function ToolsPage() {
             />
             <button
               type="button"
-              onClick={() => void saveNoteForDate(selectedDateKey, noteDraft)}
+              onClick={() => void saveNoteForDate(safeDateKey, noteDraft)}
               className="inline-flex h-10 items-center justify-center rounded-xl bg-[#00D2B1] px-5 text-xs font-semibold text-[#04110E] transition hover:bg-[#4AE6CD]"
             >
               Save note
