@@ -8,18 +8,18 @@ import {
   Activity,
   BarChart3,
   BookOpen,
-  Calendar as CalendarIcon,
   Check,
   ChevronDown,
-  FileText,
   FolderPlus,
   GraduationCap,
+  Landmark,
   Plus,
   Radio,
   Send,
   Settings as SettingsIcon,
   ShieldCheck,
   Sparkles,
+  Wrench,
   X,
 } from "lucide-react";
 import { DashboardAuthGuard } from "@/components/DashboardAuthGuard";
@@ -52,6 +52,14 @@ const AI_PROMPTS = [
     prompt: "Check my logged trades for rule mistakes.",
   },
 ];
+
+type NavItem = {
+  href: string;
+  matchPrefixes: string[];
+  label: string;
+  badge?: string;
+  icon: typeof BookOpen;
+};
 
 function DashboardShell({
   children,
@@ -117,14 +125,14 @@ function DashboardShell({
     return () => document.removeEventListener("mousedown", handleOutside);
   }, []);
 
-  const navItems = [
-    { href: "/dashboard/journal", label: "Journal", icon: BookOpen },
-    { href: "/dashboard/stats", label: "Stats", icon: BarChart3 },
-    { href: "/dashboard/signals", label: "Signals", icon: Radio },
-    { href: "/dashboard/education", label: "Education", icon: GraduationCap },
-    { href: "/dashboard/calendar", label: "Calendar", icon: CalendarIcon },
-    { href: "/dashboard/notes", label: "Notes", icon: FileText },
-    { href: "/dashboard/settings", label: "Settings", icon: SettingsIcon },
+  const navItems: NavItem[] = [
+    { href: "/dashboard/journal", matchPrefixes: ["/dashboard", "/dashboard/journal"], label: "Journal", icon: BookOpen },
+    { href: "/dashboard/stats", matchPrefixes: ["/dashboard/stats"], label: "Stats", badge: "Beta", icon: BarChart3 },
+    { href: "/dashboard/signals", matchPrefixes: ["/dashboard/signals"], label: "Signals", badge: "Preview", icon: Radio },
+    { href: "/dashboard/learn", matchPrefixes: ["/dashboard/learn", "/dashboard/education"], label: "Learn", badge: "Beta", icon: GraduationCap },
+    { href: "/dashboard/tools", matchPrefixes: ["/dashboard/tools", "/dashboard/calendar", "/dashboard/notes"], label: "Tools", badge: "Beta", icon: Wrench },
+    { href: "/dashboard/funding", matchPrefixes: ["/dashboard/funding"], label: "Funding", badge: "Preview", icon: Landmark },
+    { href: "/dashboard/settings", matchPrefixes: ["/dashboard/settings"], label: "Settings", badge: "Beta", icon: SettingsIcon },
   ];
 
   const dockSpring = prefersReducedMotion
@@ -156,10 +164,14 @@ function DashboardShell({
       side: tSide,
       pnl: Math.round(riskDollars * rMultiple),
       rMultiple,
-      dateKey: selectedDateKey || "2026-11-26",
+      dateKey: selectedDateKey || "2026-11-30",
       session: tSession,
       followedRules: tRules,
-      note: tNote.trim() || (tOutcome === "WIN" ? "Executed cleanly according to plan." : "Stopped out within risk limit."),
+      note:
+        tNote.trim() ||
+        (tOutcome === "WIN"
+          ? "Executed cleanly according to plan."
+          : "Stopped out within risk limit."),
     });
     setTNote("");
     setLogModalOpen(false);
@@ -169,19 +181,17 @@ function DashboardShell({
     const q = (prompt ?? aiInput).trim();
     if (!q) return;
     setAiReply(
-      `Across ${trades.length} trades (${stats.winRate}% win rate, ${stats.avgR}R avg, ${stats.ruleAdherence}% rule compliance) at ${activePortfolio?.riskPct ?? 0.75}% risk ($${riskDollars.toLocaleString()}/trade), your 2% daily cap ($${dailyCapDollars.toLocaleString()}) keeps drawdowns controlled.`
+      `[Beta AI-Analytics] Across ${trades.length} trades (${stats.winRate}% win rate, ${stats.avgR}R avg, ${stats.ruleAdherence}% rule compliance) at ${activePortfolio?.riskPct ?? 0.75}% risk ($${riskDollars.toLocaleString()}/trade), your 2% daily cap ($${dailyCapDollars.toLocaleString()}) keeps drawdowns controlled.`
     );
     if (!prompt) setAiInput("");
   };
 
   return (
     <div className={`min-h-screen transition-colors duration-300 ${surfaceBg}`}>
-      {/* PREMIUM FLOATING SINGLE-ROW GLASS HEADER */}
       <div className="sticky top-0 z-40 px-3 pt-3 sm:px-6 sm:pt-4">
         <header
           className={`mx-auto flex h-13 max-w-7xl items-center justify-between gap-2 rounded-2xl border px-3 backdrop-blur-xl transition-colors duration-300 sm:h-14 sm:px-4 ${floatingHeaderBg}`}
         >
-          {/* LEFT: ICON MARK + PORTFOLIO SWITCHER */}
           <div className="flex min-w-0 items-center gap-2 sm:gap-3">
             <Link
               href="/"
@@ -197,7 +207,6 @@ function DashboardShell({
 
             <span className={`hidden h-4 w-px sm:inline-block ${isDark ? "bg-white/[0.08]" : "bg-slate-200"}`} />
 
-            {/* PORTFOLIO DROPDOWN */}
             <div ref={menuRef} className="relative min-w-0">
               <button
                 type="button"
@@ -320,7 +329,6 @@ function DashboardShell({
             </div>
           </div>
 
-          {/* RIGHT: AI-ANALYTICS + PRIMARY ACTION */}
           <div className="flex shrink-0 items-center gap-1.5 sm:gap-2">
             <button
               type="button"
@@ -337,6 +345,9 @@ function DashboardShell({
               <Sparkles size={13} className="text-[#00D2B1]" />
               <span>AI</span>
               <span className="hidden md:inline">-Analytics</span>
+              <span className="hidden rounded bg-[#00D2B1]/15 px-1.5 py-0.5 text-[10px] font-semibold text-[#00D2B1] lg:inline">
+                BETA
+              </span>
             </button>
 
             {activePortfolio ? (
@@ -363,7 +374,6 @@ function DashboardShell({
         </header>
       </div>
 
-      {/* PAGE CONTENT WITH SMOOTH ROUTE TRANSITION */}
       <main className="mx-auto max-w-7xl px-4 pb-36 pt-5 sm:px-6 sm:pt-7">
         <motion.div
           key={pathname}
@@ -379,13 +389,12 @@ function DashboardShell({
         </motion.div>
       </main>
 
-      {/* NARROW EXPANDING BOTTOM DOCK WITH SHARED PILL */}
       <div className="fixed inset-x-0 bottom-4 z-40 flex flex-col items-center gap-2 px-3">
         {showTip && (
           <div className={`inline-flex max-w-full items-center gap-2.5 rounded-full border px-3.5 py-1 text-[11px] backdrop-blur-xl ${dockBg}`}>
             <ShieldCheck size={13} className="shrink-0 text-[#00D2B1]" />
             <span className={`truncate ${mutedText}`}>
-              Tip: Keep daily risk capped at <strong className="text-[#00D2B1]">2%</strong> before trading.
+              Early build: <strong className="text-[#00D2B1]">Learn</strong> is active in Beta while Tools, Signals & Funding expand.
             </span>
             <button type="button" onClick={() => setShowTip(false)} aria-label="Dismiss tip" className={subtleText}>
               <X size={12} />
@@ -399,15 +408,15 @@ function DashboardShell({
         >
           {navItems.map((item) => {
             const Icon = item.icon;
-            const active =
-              pathname === item.href ||
-              (pathname === "/dashboard" && item.href === "/dashboard/journal");
+            const active = item.matchPrefixes.some((prefix) =>
+              prefix === "/dashboard" ? pathname === "/dashboard" : pathname?.startsWith(prefix)
+            );
             return (
               <Link
                 key={item.href}
                 href={item.href}
-                title={item.label}
-                aria-label={item.label}
+                title={item.badge ? `${item.label} (${item.badge})` : item.label}
+                aria-label={item.badge ? `${item.label} ${item.badge}` : item.label}
                 className={`relative flex h-10 items-center justify-center rounded-xl text-xs font-medium transition-colors duration-200 ${
                   active
                     ? "gap-2 px-3.5 text-[#04110E]"
@@ -429,9 +438,14 @@ function DashboardShell({
                     initial={prefersReducedMotion ? false : { opacity: 0, x: -4 }}
                     animate={{ opacity: 1, x: 0 }}
                     transition={{ duration: 0.18, ease: [0.22, 1, 0.36, 1] }}
-                    className="relative z-10 whitespace-nowrap"
+                    className="relative z-10 inline-flex items-center gap-1.5 whitespace-nowrap"
                   >
-                    {item.label}
+                    <span>{item.label}</span>
+                    {item.badge && (
+                      <span className="rounded-md bg-[#04110E]/15 px-1.5 py-0.5 text-[9px] font-bold uppercase tracking-wide text-[#04110E]">
+                        {item.badge}
+                      </span>
+                    )}
                   </motion.span>
                 )}
               </Link>
@@ -440,7 +454,6 @@ function DashboardShell({
         </nav>
       </div>
 
-      {/* CREATE PORTFOLIO MODAL */}
       {createModalOpen && (
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/70 p-4 backdrop-blur-xs">
           <div className={`w-full max-w-md rounded-3xl border p-6 ${cardBg}`}>
@@ -499,7 +512,6 @@ function DashboardShell({
         </div>
       )}
 
-      {/* LOG TRADE MODAL */}
       {logModalOpen && (
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/70 p-4 backdrop-blur-xs">
           <div className={`w-full max-w-md rounded-3xl border p-6 ${cardBg}`}>
@@ -607,7 +619,6 @@ function DashboardShell({
         </div>
       )}
 
-      {/* AI-ANALYTICS MODAL */}
       {aiOpen && (
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/75 p-4 backdrop-blur-xs">
           <div className={`relative flex max-h-[88vh] w-full max-w-3xl flex-col justify-between overflow-y-auto rounded-3xl border p-5 sm:p-8 ${cardBg}`}>
@@ -615,7 +626,7 @@ function DashboardShell({
               <div className="flex items-center justify-between">
                 <div className="inline-flex items-center gap-2 rounded-full bg-[#00D2B1]/10 px-3 py-1 text-xs font-medium text-[#00D2B1]">
                   <Activity size={13} />
-                  EarnRave AI-Analytics
+                  EarnRave AI-Analytics · Beta
                 </div>
                 <button type="button" onClick={() => setAiOpen(false)} className={subtleText}>
                   <X size={18} />
@@ -623,6 +634,9 @@ function DashboardShell({
               </div>
               <div className="mt-5 text-center">
                 <h2 className="text-xl font-semibold sm:text-2xl">What would you like to analyze?</h2>
+                <p className={`mt-1 text-xs ${mutedText}`}>
+                  Grounded in your recorded journal sample; always verify live trade risk independently.
+                </p>
               </div>
               <div className="mt-5 grid gap-2.5 sm:grid-cols-2">
                 {AI_PROMPTS.map((item) => (
