@@ -94,6 +94,9 @@ export const EDUCATION_MODULES = [
   },
 ];
 
+type DayNotes = Record<string, string>;
+type TradesByDate = Record<string, TradeEntry[]>;
+
 type DashboardContextType = {
   userEmail: string | null;
   theme: ThemeMode;
@@ -118,6 +121,9 @@ type DashboardContextType = {
   saveNotes: () => Promise<void>;
   selectedDateKey: string;
   setSelectedDateKey: (key: string) => void;
+  dayNotes: DayNotes;
+  saveNoteForDate: (dateKey: string, note: string) => Promise<void>;
+  tradesByDate: TradesByDate;
   setCreateModalOpen: (open: boolean) => void;
   setLogModalOpen: (open: boolean) => void;
   setAiOpen: (open: boolean) => void;
@@ -154,7 +160,18 @@ export function DashboardProvider({
   );
   const [notesSavedAt, setNotesSavedAt] = useState("Saved");
   const [selectedDateKey, setSelectedDateKey] = useState("2026-11-26");
+  const [dayNotes, setDayNotes] = useState<DayNotes>({});
   const [hydrated, setHydrated] = useState(false);
+
+  // Load daily notes from local storage.
+  useEffect(() => {
+    try {
+      const saved = localStorage.getItem(`${STORAGE_KEY}_day_notes`);
+      if (saved) setDayNotes(JSON.parse(saved));
+    } catch (error) {
+      console.error("Could not load daily notes:", error);
+    }
+  }, []);
 
   // Load Supabase session & cloud data (fallback to localStorage when logged out)
   useEffect(() => {
@@ -381,6 +398,21 @@ export function DashboardProvider({
     await syncWorkspace({ completed_lessons: next });
   };
 
+  const saveNoteForDate = async (dateKey: string, note: string) => {
+    const updatedNotes = { ...dayNotes, [dateKey]: note };
+    setDayNotes(updatedNotes);
+
+    try {
+      localStorage.setItem(
+        `${STORAGE_KEY}_day_notes`,
+        JSON.stringify(updatedNotes)
+      );
+    } catch (error) {
+      console.error("Could not save daily note:", error);
+      throw error;
+    }
+  };
+
   const setNotesText = (val: string) => {
     setNotesTextState(val);
     setNotesSavedAt("Unsaved edits");
@@ -398,6 +430,15 @@ export function DashboardProvider({
     }
     return trades.filter((t) => !t.portfolioId || t.portfolioId === activePortfolioId);
   }, [userId, activePortfolioId, trades]);
+
+  const tradesByDate = useMemo(() => {
+    return visibleTrades.reduce<TradesByDate>((groups, trade) => {
+      if (!groups[trade.dateKey]) groups[trade.dateKey] = [];
+      groups[trade.dateKey].push(trade);
+      return groups;
+    }, {});
+  }, [visibleTrades]);
+
 
   const riskDollars = activePortfolio ? activePortfolio.balance * (activePortfolio.riskPct / 100) : 750;
   const dailyCapDollars = activePortfolio ? activePortfolio.balance * 0.02 : 2000;
@@ -443,6 +484,9 @@ export function DashboardProvider({
         saveNotes,
         selectedDateKey,
         setSelectedDateKey,
+        dayNotes,
+        saveNoteForDate,
+        tradesByDate,
         setCreateModalOpen,
         setLogModalOpen,
         setAiOpen,
