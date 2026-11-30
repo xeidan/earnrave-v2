@@ -14,243 +14,488 @@ export type SimplePhase = {
   lessons: SimpleLesson[];
 };
 
-export const FOREX_PHASES: SimplePhase[] = [
+const FOREX_PHASE_SOURCE: SimplePhase[] = [
   {
     id: "fx-phase-1",
     phaseNumber: 1,
-    title: "Phase 1: Forex Basics and Currency Pairs",
-    description: "Understand the forex market, currency pairs, exchange rates, and when to buy or sell.",
+    title: "Phase 1: What Is Forex & Currency Pairs",
+    description:
+      "Learn how Forex works, what is traded, why the market exists, and how to read currency pairs.",
     lessons: [
       {
         id: "fx-1-1",
-        title: "What Is Forex and What Do You Trade?",
+        title: "How to Use This Course & Risk Notice",
         readTime: "4 min",
-        summary: "Forex is the global market where participants buy and sell national currencies.",
+        summary:
+          "Learn how to study this course and understand the risks before you trade.",
         points: [
-          "Forex (FX) stands for foreign exchange.",
-          "Traders exchange one national currency for another to make a profit from price changes.",
-          "The forex market trades approximately $6.6 trillion each day, which makes it the largest financial market in the world.",
-          "Unlike stock markets, the forex market operates 24 hours a day, 5 days a week across global financial centers.",
-          "A currency value reflects the economic health of its country compared to other countries.",
-          "Download MetaTrader 4 (MT4) or MetaTrader 5 (MT5) and open a free demo account to practice with virtual funds before you risk real money.",
-        ],
+          "This course teaches the basic ideas behind the foreign exchange market. It is written for a new learner. You do not need to know anything about trading before you start.",
+          "Read one lesson at a time. Do not rush. After each lesson, explain the main idea in your own words. Then answer the short questions without looking at the lesson.",
+          "When you practise, use a demo account first. A demo account uses pretend money. It lets you learn how the platform works without risking your own money. A demo result does not prove that you will get the same result with real money.",
+          "Keep a notebook. Write down new words, examples, and questions. If a term is not clear, stop and learn it before you move on.",
+          "Important risk notice: Forex trading can cause you to lose money. You can lose some or all of the money in your trading account. Leverage can make losses happen faster. A stop loss can also close at a worse price than the one you selected.",
+          "This course is for learning. It is not a promise that you will make money. It is not a request to trade with real money. Do not use rent, food, school, medical, emergency, or borrowed money to trade.",
+          "Do not trust anyone who promises fixed profits, guaranteed returns, or a strategy that never loses. Every trading method can have losing trades."
+        ]
       },
       {
         id: "fx-1-2",
-        title: "Currency Pairs, Base Currency, and Quote Currency",
-        readTime: "5 min",
-        summary: "Every forex trade buys one currency and sells another currency at the same time.",
+        title: "Lesson 1 — What Is Forex?",
+        readTime: "8 min",
+        summary:
+          "Understand foreign exchange, exchange rates, what Forex traders trade, why the market is large, and when it is open.",
         points: [
-          "Each currency has a three letter code. The first two letters show the country, and the third letter shows the currency name (for example, USD means United States Dollar, and NZD means New Zealand Dollar).",
-          "Currencies always trade in pairs, such as EUR/USD or GBP/JPY.",
-          "The first currency in the pair is the base currency. The base currency always equals 1 unit.",
-          "The second currency in the pair is the quote currency.",
-          "The exchange rate shows how many units of the quote currency you need to buy 1 unit of the base currency.",
-          "For example, if USD/JPY is 126.88, you need 126.88 Japanese Yen to buy 1 US Dollar.",
-        ],
+          "1.1 What does Forex mean? Forex is short for foreign exchange. It means changing one country's money into another country's money.",
+          "Example: You travel from Nigeria to the United Kingdom. You have naira, but shops in the UK use pounds. You exchange naira for pounds. That exchange is foreign exchange.",
+          "The price used to change one currency into another is called the exchange rate. The exchange rate can change. One day, one pound may cost one amount of naira. Another day, it may cost more or less.",
+          "Example: Imagine that £1 costs ₦2,000 today. If the rate changes to ₦2,100, you need more naira to buy the same £1. The pound has become more expensive in naira. If the rate falls to ₦1,900, you need fewer naira to buy £1.",
+          "Forex traders try to make money from changes in currency prices. They buy a currency pair if they expect its price to rise. They sell a currency pair if they expect its price to fall. Their idea can be wrong. A trade can lose money.",
+          "1.2 What is traded in Forex? Forex traders trade currencies. In many retail trading accounts, you do not receive notes or coins. You trade a contract whose value follows the exchange rate between two currencies. The exact product depends on the broker.",
+          "A currency's value can be affected by many things. These include interest rates, inflation, jobs, trade, politics, central-bank decisions, and what people expect to happen next.",
+          "Example: If investors think the UK economy will do better than expected, they may want more pounds. More demand can help the pound rise. This is not certain. Other events can move the price the other way.",
+          "1.3 Why is the Forex market large? Banks, companies, governments, investment firms, and traders exchange currencies for many reasons. A company may need another currency to pay a supplier. A bank may exchange money for a customer. An investor may exchange money to buy an asset in another country. A trader may try to earn money from a price change.",
+          "The global Forex market is very large. It is often described as the world's largest financial market. Market size figures change over time. Do not treat an old daily trading-volume figure as a current figure.",
+          "1.4 Is Forex open all day? The main global Forex market runs for about 24 hours a day, five days a week. Trading moves from one financial centre to another as the day moves around the world. It is not open in the same way every minute. Some brokers may offer different hours for some products.",
+          "1.5 Different ways to exchange or trade currencies: People can exchange currencies at banks or exchange offices. Large firms can trade currencies with banks. Retail traders often use an online broker. Some retail products are contracts for difference (CFDs). A CFD lets a trader try to benefit from a price change without owning the currency itself.",
+          "A spot currency exchange, a CFD, and a futures contract are not the same product. They can have different costs, rules, settlement methods, and risks. Check exactly what your broker is offering before you open an account."
+        ]
       },
       {
         id: "fx-1-3",
-        title: "When to Buy and When to Sell",
-        readTime: "4 min",
-        summary: "You make a profit when the market moves in the direction of your trade.",
+        title: "Lesson 2 — Currency Pairs",
+        readTime: "8 min",
+        summary:
+          "Learn why currencies are shown in pairs, how to read a quote, and what it means to buy or sell a pair.",
         points: [
-          "When you click Buy on a currency pair, you buy the base currency and sell the quote currency at the same time.",
-          "Open a Buy trade when your analysis shows that the base currency will gain value against the quote currency.",
-          "When you click Sell on a currency pair, you sell the base currency and buy the quote currency at the same time.",
-          "Open a Sell trade when your analysis shows that the base currency will lose value against the quote currency.",
-          "Because currency prices move up and down every minute, traders can make a profit in both rising markets and falling markets.",
-        ],
-      },
-    ],
+          "2.1 Why do currencies come in pairs? In Forex, one currency is compared with another. This is called a currency pair. For example, EUR/USD compares the euro with the US dollar.",
+          "A currency pair has two parts. The first currency is the base currency. The second currency is the quote currency.",
+          "Example: In GBP/USD, GBP is the base currency. USD is the quote currency. If GBP/USD is 1.2500, one pound is worth 1.25 US dollars.",
+          "2.2 Currency codes: Most currency codes have three letters. USD means the US dollar. EUR means the euro. GBP means the British pound. JPY means the Japanese yen. AUD means the Australian dollar. NZD means the New Zealand dollar. NGN means the Nigerian naira.",
+          "These are standard currency codes. Do not assume that the first two letters always show the country name in a simple way.",
+          "2.3 How to read a price: A quote tells you how much quote currency is needed to buy one unit of the base currency.",
+          "Example: EUR/USD = 1.0800 means €1 is worth $1.08. If the price rises to 1.0900, the euro has risen against the US dollar. If the price falls to 1.0700, the euro has fallen against the US dollar.",
+          "2.4 Does the first currency always have more value? No. The base currency is simply the currency written first. It is not always worth more than the quote currency.",
+          "Example: EUR/GBP = 0.8500 means €1 is worth £0.85. The euro is the base currency even though one euro is worth less than one pound.",
+          "Some common pairs are EUR/USD, GBP/USD, USD/JPY, AUD/USD, NZD/USD, and USD/CAD. The order of the currencies is a market convention. It does not tell you which currency is stronger.",
+          "2.5 What does it mean to buy a pair? When you buy a pair, you buy the base currency and sell the quote currency at the same time. You buy when you expect the pair's price to rise.",
+          "Example: If you buy EUR/USD, you are buying euros and selling US dollars. You expect the euro to become stronger against the US dollar, or the US dollar to become weaker against the euro.",
+          "2.6 What does it mean to sell a pair? When you sell a pair, you sell the base currency and buy the quote currency at the same time. You sell when you expect the pair's price to fall.",
+          "Example: If you sell EUR/USD, you are selling euros and buying US dollars. You expect the euro to become weaker against the US dollar, or the US dollar to become stronger against the euro.",
+          "Worked example: You buy EUR/USD at 1.0800. If the price rises to 1.0850, the price has moved in your favour by 50 pips for a pair that uses 0.0001 as one pip. If it falls to 1.0750, it has moved against you by 50 pips. Your final money result also depends on trade size, costs, and the price at which the trade closes."
+        ]
+      }
+    ]
   },
   {
     id: "fx-phase-2",
     phaseNumber: 2,
-    title: "Phase 2: Sessions, Pips, Lots, and Orders",
-    description: "Learn market hours, pip math, lot sizes, leverage, spread, and protective orders.",
+    title: "Phase 2: Sessions, Pips, Bid/Ask, Brokers & Orders",
+    description:
+      "Understand market sessions, price movement, trading costs, brokers, platforms, and trade orders.",
     lessons: [
       {
         id: "fx-2-1",
-        title: "Forex Trading Sessions and Best Times to Trade",
-        readTime: "5 min",
-        summary: "Trade during active market hours when price movement and liquidity are high.",
+        title: "Lesson 3 — When Can You Trade Forex?",
+        readTime: "8 min",
+        summary:
+          "Learn the four main sessions, time differences, overlaps, volatility, and liquidity.",
         points: [
-          "The forex market has four major sessions: Sydney, Tokyo (Asian), London, and New York.",
-          "Each session stays open for 9 hours. In West Africa Time (WAT, GMT+1), Sydney runs from 10:00 PM to 7:00 AM, Tokyo runs from 12:00 AM to 9:00 AM, London runs from 8:00 AM to 5:00 PM, and New York runs from 2:00 PM to 11:00 PM.",
-          "The best time to trade is when two sessions overlap, especially the London and New York overlap from 2:00 PM to 5:00 PM WAT.",
-          "Tuesday, Wednesday, and Thursday usually provide the cleanest price movements.",
-          "Avoid trading on weekends, bank holidays, late Friday evenings, and during major news releases (such as Non Farm Payrolls or central bank rate decisions) while you are learning.",
-        ],
+          "3.1 What is a trading session? A trading session is a period when banks and other market users in a part of the world are active. The four session names used in this course are Sydney, Tokyo, London, and New York.",
+          "The sessions do not have one fixed opening time all year. Daylight-saving time changes in some countries can move the session times. Broker hours can also differ. Always check a current market-hours calendar.",
+          "3.2 Sydney session: Sydney is in Australia. It often starts the global trading week. Activity can be quieter in some currency pairs during this session.",
+          "3.3 Tokyo session: Tokyo is in Japan. It is part of the Asian trading period. It can be important for the Japanese yen and other Asian currencies.",
+          "3.4 London session: London is in the United Kingdom. It is a major financial centre. This session often has high activity, especially in European currency pairs.",
+          "3.5 New York session: New York is in the United States. This session often has high activity, especially in currency pairs that include the US dollar.",
+          "Nigeria uses West Africa Time (WAT), which is UTC+1. To change a time from UTC to Nigerian time, add one hour. But first check whether the source time is UTC and whether daylight-saving time affects the session.",
+          "Example: If a calendar says a session starts at 07:00 UTC, that is 08:00 in Nigeria when the time difference is UTC+1.",
+          "3.6 What is a session overlap? An overlap happens when two trading sessions are open at the same time. More banks and traders may be active during an overlap. This can lead to more price movement and more trading activity.",
+          "The London and New York overlap is often one of the busiest periods for major currency pairs. This does not mean every trade made during that time will win. High activity can also mean fast price changes.",
+          "3.7 What is volatility? Volatility means how much and how quickly a price moves. A market with high volatility can move a lot in a short time. This can create chances to gain, but it can also create larger or faster losses.",
+          "3.8 What is liquidity? Liquidity means how easily traders can buy or sell without causing a large change in price. A market often has more liquidity when many buyers and sellers are active.",
+          "A market can have high volatility and good liquidity at the same time. These words do not mean the same thing. Volatility describes price movement. Liquidity describes how easily trades can be made.",
+          "3.9 Are some days better than others? Tuesday, Wednesday, and Thursday can be active days for some major currency pairs. Activity changes from week to week. Holidays, news, and world events can change market activity.",
+          "Trading late on Friday or during quiet holiday periods may mean less activity. But there is no day or time that guarantees a good trade.",
+          "Do not trade only because a session is open or because a chart is moving fast. First check your plan, your risk, and the reason for the trade."
+        ]
       },
       {
         id: "fx-2-2",
-        title: "How to Calculate Pips",
-        readTime: "6 min",
-        summary: "A pip is the standard unit that measures price change in a currency pair.",
+        title: "Lesson 4 — Pips and Price Movement",
+        readTime: "9 min",
+        summary:
+          "Learn what a pip is, how to count pips, what a pipette is, and why pips do not equal a fixed cash amount.",
         points: [
-          "For most currency pairs, 1 pip is the fourth decimal place (0.0001). For example, if EUR/USD moves from 1.0733 to 1.0734, price moved 1 pip.",
-          "If GBP/USD is at 1.2534 and rises by 2 pips, the new price is 1.2536.",
-          "If USDCAD is at 1.2816 and rises by 5 pips, the new price is 1.2821.",
-          "For Japanese Yen (JPY) pairs, 1 pip is the second decimal place (0.01). If USD/JPY moves from 126.88 to 126.90, price moved 2 pips.",
-          "For Gold (XAU/USD), brokers commonly count 1 pip as 0.10. If Gold moves from 1852.90 to 1853.30, price moved 4 pips.",
-          "Your trading platform calculates pip values automatically, or you can verify them with a free pip calculator app.",
-        ],
+          "4.1 What is a pip? A pip is a standard unit used to measure a change in a currency pair's price. For many currency pairs, one pip is 0.0001. For many yen pairs, one pip is 0.01.",
+          "Example: EUR/USD moves from 1.0800 to 1.0801. That is a rise of 1 pip. USD/JPY moves from 150.20 to 150.21. That is also a rise of 1 pip.",
+          "4.2 Count pips in a normal pair: For many pairs that show four decimal places, look at the fourth digit after the decimal point. A move from 1.2500 to 1.2510 is 10 pips.",
+          "Worked example: EUR/USD moves from 1.0733 to 1.0738. Subtract 1.0733 from 1.0738. The difference is 0.0005. Divide 0.0005 by 0.0001. The move is 5 pips.",
+          "Another example: EUR/USD moves from 1.0800 to 1.0825. The difference is 0.0025. Divide 0.0025 by 0.0001. The move is 25 pips up.",
+          "If the price moves down, the calculation gives the size of the move. You must also state the direction. For example, a move from 1.0800 to 1.0780 is 20 pips down.",
+          "4.3 Count pips in a yen pair: For many yen pairs, one pip is 0.01. Count the second digit after the decimal point.",
+          "Worked example: USD/JPY moves from 150.20 to 150.35. The difference is 0.15. Divide 0.15 by 0.01. The move is 15 pips up.",
+          "If USD/JPY moves from 150.35 to 150.20, it has moved 15 pips down.",
+          "4.4 What is a pipette? Some brokers show one extra decimal place. This extra digit is often called a pipette. It is one tenth of a pip.",
+          "Example: EUR/USD moves from 1.08000 to 1.08001. That is one pipette, or one tenth of a pip. A move from 1.08000 to 1.08010 is one full pip.",
+          "4.5 What about gold? Gold is often shown as XAU/USD. XAU is the market code for one troy ounce of gold. Gold is not a currency pair. Brokers can use different price steps and contract sizes for gold.",
+          "Do not assume that one pip in gold always equals 0.10 or that every broker uses the same definition. Read your broker's contract details before you calculate a gold trade.",
+          "4.6 Does a pip tell you how much money you made? No. A pip tells you how far the price moved. Your money gain or loss also depends on your trade size, the currency pair, the account currency, and costs.",
+          "Example: Two people each gain 10 pips. One uses a small trade size. The other uses a trade size ten times larger. The second person's money result may be much larger. The second person can also lose much more if the price moves against them.",
+          "Pip value is not the same for every trade. It can change with the pair, trade size, exchange rate, and the currency used in your account. Use your broker's contract details or a reliable pip-value calculator."
+        ]
       },
       {
         id: "fx-2-3",
-        title: "Bid Price, Ask Price, Spread, and Brokers",
-        readTime: "4 min",
-        summary: "Understand how brokers connect you to the market and how the spread works.",
+        title: "Lesson 5 — Bid, Ask, and Spread",
+        readTime: "7 min",
+        summary:
+          "Understand the two prices shown by a broker and how the spread adds to your trading cost.",
         points: [
-          "A forex broker is a licensed company that gives you a trading account and access to the currency market.",
-          "Every quote shows two prices: the Bid price on the left and the Ask price on the right.",
-          "The Bid price is the price at which the market buys from you. Your Sell orders open at the Bid price.",
-          "The Ask price is the price at which the market sells to you. Your Buy orders open at the Ask price.",
-          "The spread is the difference between the Ask price and the Bid price. Brokers earn their fee from the spread.",
-        ],
+          "5.1 What is the bid price? The bid is the price at which you can sell to the market. It is the price a buyer is willing to pay.",
+          "5.2 What is the ask price? The ask is the price at which you can buy from the market. It is the price a seller is asking you to pay.",
+          "The ask price is normally higher than the bid price. This difference is called the spread.",
+          "Example: EUR/USD shows a bid of 1.0800 and an ask of 1.0802. If you place a market buy, you normally enter near the ask. If you place a market sell, you normally enter near the bid.",
+          "5.3 What is the spread? The spread is the difference between the ask price and the bid price. It is one of the costs of trading.",
+          "Worked example: Ask = 1.0802. Bid = 1.0800. Spread = 1.0802 − 1.0800 = 0.0002. For this pair, that is 2 pips.",
+          "When you open a buy trade, the position may start with a small loss because you buy at the higher ask price. When you open a sell trade, it may also start with a small loss because you sell at the lower bid price.",
+          "Spreads can change. They may become wider when the market is quiet, when important news is released, or when there is less liquidity. Some brokers also charge a separate commission.",
+          "The spread is not always the only cost. You may also pay commission, overnight financing or swap charges, and other fees. Check the full cost before you trade.",
+          "Currency exchange example: If an exchange office buys dollars from you at ₦580 and sells dollars to you at ₦610, the difference is ₦30 per dollar, not ₦30,000 by itself. For $10,000, the difference would be ₦300,000 before any other fees."
+        ]
       },
       {
         id: "fx-2-4",
-        title: "Lot Size, Leverage, and Margin",
-        readTime: "5 min",
-        summary: "Control your trade size and understand how borrowed capital affects your account.",
+        title: "Lesson 6 — Brokers and Trading Platforms",
+        readTime: "7 min",
+        summary:
+          "Learn what a broker does, how brokers earn money, what to check before choosing one, and how to practise.",
         points: [
-          "A lot measures the number of currency units you buy or sell in one trade.",
-          "There are four standard lot sizes: Standard Lot (1.00 = 100,000 units, about $10 per pip on EUR/USD), Mini Lot (0.10 = 10,000 units, about $1 per pip), Micro Lot (0.01 = 1,000 units, about $0.10 per pip), and Nano Lot (0.001 = 100 units, about $0.01 per pip).",
-          "Beginners should start with Micro Lots (0.01) to keep risk small.",
-          "Leverage allows you to control a large position with a smaller deposit. For example, 100:1 leverage lets you open a $100,000 position with a $1,000 deposit.",
-          "That $1,000 deposit is called margin. Margin is not a fee; the broker holds it while your trade is open and returns it when you close the trade.",
-          "If your losses reduce your account equity below the required margin level, the broker closes your trade automatically to protect your balance.",
-        ],
+          "6.1 What is a broker? A broker is a company that gives you access to a trading service. A retail Forex broker may provide an account, a trading platform, prices, and a way to place orders.",
+          "A broker may earn money from the spread, a commission, overnight financing charges, or other fees. The way it earns money depends on the product and account type.",
+          "6.2 What should you check before choosing a broker? First, check the full legal name of the company. A trading brand may use a different legal company name.",
+          "Check which regulator, if any, supervises the legal company that will hold your account. Do not rely only on a logo or a claim on the broker's website. Check the regulator's own register.",
+          "Read the rules for deposits and withdrawals. Check the payment methods, withdrawal limits, processing times, and possible fees.",
+          "Check the spread, commission, swap or overnight fees, leverage limits, minimum trade size, and the products you are allowed to trade.",
+          "Check how the broker handles complaints and whether customer support is easy to contact. Read the account terms before you send money.",
+          "Do not choose a broker only because an advert or an online personality recommends it. A broker's name on a website does not prove that it is safe or regulated in your country.",
+          "6.3 What is a trading platform? A trading platform is the app or computer program you use to view prices, read charts, and place trades. MetaTrader 4 (MT4) and MetaTrader 5 (MT5) are examples.",
+          "A platform is not the same as a broker. A platform is the software. The broker provides the trading account and access to its services. A broker may offer one or more platforms.",
+          "6.4 What is a demo account? A demo account lets you practise with pretend money. You can learn how to find a currency pair, read prices, open a practice trade, set orders, and close a trade.",
+          "Practice task: Install a platform only from its official app store or official website. Open a demo account. Find EUR/USD. Look at its bid and ask prices. Place a small practice trade, add a stop loss and take profit, and then close or review the trade.",
+          "Do not deposit real money just to learn where the buttons are. Learn the platform and understand the risks first."
+        ]
       },
       {
         id: "fx-2-5",
-        title: "Market Orders, Pending Orders, Stop Loss, and Take Profit",
-        readTime: "6 min",
-        summary: "Use automated entry and exit orders so you do not have to watch charts all day.",
+        title: "Lesson 7 — Orders: How to Enter and Leave a Trade",
+        readTime: "10 min",
+        summary:
+          "Learn market orders, pending orders, limit orders, stop-entry orders, stop loss, take profit, and slippage.",
         points: [
-          "A Market Order opens a Buy or Sell trade immediately at the current market price.",
-          "A Pending Order opens a trade automatically only when price reaches a level you choose in advance.",
-          "Use a Buy Limit to buy below the current price, a Sell Limit to sell above the current price, a Buy Stop to buy above the current price, and a Sell Stop to sell below the current price.",
-          "A Take Profit (TP) order closes your trade automatically to lock in your profit when price reaches your target.",
-          "A Stop Loss (SL) order closes your trade automatically to cap your loss if the market moves against you.",
-          "For example, if you Sell AUD/USD at 0.7105 with a 40 pip Take Profit and a 10 pip Stop Loss, set your Take Profit at 0.7065 and your Stop Loss at 0.7115.",
-        ],
-      },
-    ],
+          "7.1 What is an order? An order is an instruction to a broker or trading platform. It tells the platform when you want to buy or sell.",
+          "7.2 Market order: A market order tells the platform to buy or sell now, at the best price available. The final price can be different from the price you saw a moment earlier. This is called slippage.",
+          "Example: You see EUR/USD near 1.0800 and press Buy. The order may fill at 1.0801 or another price if the market changes before it is filled. The price can also be worse than you expected.",
+          "Slippage can happen when prices move quickly or when there is not enough liquidity at the price you requested. It can be positive or negative, but you should plan for the risk of negative slippage.",
+          "7.3 Pending order: A pending order waits until the market reaches a price or condition that you set. It can help you plan a trade before the price gets there. A pending order is not a promise that the trade will fill at the exact price.",
+          "7.4 Limit orders: A buy limit is usually placed below the current market price. It tells the platform that you want to buy if the price falls to your chosen level.",
+          "A sell limit is usually placed above the current market price. It tells the platform that you want to sell if the price rises to your chosen level.",
+          "Example: EUR/USD is 1.0800. You want to buy only if it falls to 1.0750. You can place a buy limit at 1.0750. The order may not fill if the price never reaches that level.",
+          "7.5 Stop-entry orders: A buy stop is usually placed above the current market price. It tells the platform to buy if the price rises to your chosen level.",
+          "A sell stop is usually placed below the current market price. It tells the platform to sell if the price falls to your chosen level.",
+          "Example: EUR/USD is 1.0800. You want to buy only if the price rises to 1.0850. You can place a buy stop at 1.0850. The order may fill at a different price if the market moves quickly.",
+          "7.6 Stop loss: A stop loss is an instruction to close a trade if the price moves against you and reaches a set level. It helps limit risk. It does not guarantee that the trade will close at that exact price. A fast price move or a gap can cause a worse fill.",
+          "Example: You buy EUR/USD at 1.0800. You set a stop loss at 1.0770. Your planned price risk is 30 pips. If the price reaches the stop level, the platform tries to close the trade. The final loss in money depends on trade size, costs, and the fill price.",
+          "7.7 Take profit: A take-profit order is an instruction to close a trade when the price reaches a level where you plan to take a gain. It can close the trade when you are away from the screen. It does not guarantee a fixed cash profit.",
+          "Example: You buy EUR/USD at 1.0800. You set take profit at 1.0850. The target is 50 pips above your entry price. If the market reaches the target and the order fills, the trade closes.",
+          "7.8 Plan both sides of the trade: Before you enter a trade, know your entry price, stop-loss level, take-profit level, and trade size. Also know how much money you could lose if the stop loss is reached.",
+          "Know why you want to enter. Know what would prove your trade idea wrong. Know where you will exit if the trade does not work. Do not enter first and decide your risk later.",
+          "Important correction: A stop loss and take profit are not simply 'market orders'. They are exit instructions that may trigger a market order or another execution method, depending on the broker and platform. The exact rules matter. Read your broker's order policy."
+        ]
+      }
+    ]
   },
   {
     id: "fx-phase-3",
     phaseNumber: 3,
-    title: "Phase 3: Three Types of Market Analysis",
-    description: "Analyze price charts, economic news, and trader sentiment before you enter a trade.",
+    title: "Phase 3: Lot Size, Leverage, Margin & Market Analysis",
+    description:
+      "Understand trade size, leverage, margin, and the three common ways traders study the market.",
     lessons: [
       {
         id: "fx-3-1",
-        title: "Technical Analysis",
-        readTime: "4 min",
-        summary: "Study historical price charts to identify trends, support, resistance, and repeatable patterns.",
+        title: "Lesson 8 — Lot Size, Leverage, and Margin",
+        readTime: "9 min",
+        summary:
+          "Learn how trade size works, what leverage and margin mean, and why high leverage can cause large losses.",
         points: [
-          "Technical analysis studies past and current price movement on a chart.",
-          "Traders use technical analysis because price behavior often repeats around key historical levels.",
-          "Chartists mark support levels (where falling price tends to stop) and resistance levels (where rising price tends to stop).",
-          "Two traders can look at the same chart and reach different conclusions, so always follow clear rules.",
-        ],
+          "8.1 What is a lot? A lot is a way to measure the size of a trade. In many standard Forex contracts, one standard lot is 100,000 units of the base currency. A mini lot is often 10,000 units. A micro lot is often 1,000 units. Some brokers offer smaller sizes.",
+          "These are common sizes, not a rule for every product. Check the contract details for the pair or product you want to trade.",
+          "Example: If you buy 1 standard lot of EUR/USD, the trade is usually for 100,000 euros against the US dollar. If you buy 0.10 lot, it is usually 10,000 euros. If you buy 0.01 lot, it is usually 1,000 euros.",
+          "8.2 Why does trade size matter? A larger trade can make a larger gain if the market moves in your favour. It can also make a larger loss if the market moves against you.",
+          "Example: If a 10-pip move causes a $1 gain on a small trade, the same move might cause a $10 gain on a trade ten times larger. The loss can also be ten times larger. The exact pip value depends on the pair, account currency, and contract details.",
+          "8.3 What is leverage? Leverage lets you control a trade that is larger than the money you put down as margin. It can increase both gains and losses. It does not make a trade safer.",
+          "Example: With 100:1 leverage, a trader may be able to control a position worth $10,000 with about $100 of margin. This is a simple example. The broker's margin rules and the product determine the real amount.",
+          "Leverage is shown as a ratio, such as 10:1, 30:1, or 100:1. A higher ratio can allow you to open a larger position with the same margin. It does not mean that the broker will protect you from losses.",
+          "8.4 What is margin? Margin is money your broker sets aside while a leveraged trade is open. It is not a trading fee. But it is still your money at risk. If the trade loses money, your account equity can fall.",
+          "Free margin is the part of your account equity that is not being used as margin for open trades. Margin level is a measure brokers may use to decide whether your account has enough equity to support open trades. The exact calculation and rules can differ.",
+          "If your account does not have enough equity to support the open trades, the broker may issue a margin call or close some trades. The rules depend on the broker and the product. Read them before trading.",
+          "8.5 Why high leverage is dangerous: High leverage allows a small price move to cause a large change in your account. You can lose money very quickly. A broker may close your trade before you expect it to close.",
+          "Never choose a trade size because the platform allows it. Choose a size based on the amount you can afford to lose and the distance to your stop loss. Practise the calculation before using real money.",
+          "A simple risk process is: decide the money amount you are willing to risk; choose the stop-loss distance; calculate the trade size that fits that risk; then check the costs and contract details. Do not choose a large lot size first and hope the trade works."
+        ]
       },
       {
         id: "fx-3-2",
-        title: "Fundamental Analysis",
-        readTime: "4 min",
-        summary: "Track economic reports, interest rates, and political events that drive currency demand.",
+        title: "Lesson 9 — Three Ways to Study the Market",
+        readTime: "9 min",
+        summary:
+          "Learn technical, fundamental, and sentiment analysis and understand the limits of each method.",
         points: [
-          "Fundamental analysis evaluates economic, social, and political data to judge a country's currency strength.",
-          "When a country has strong job growth, stable inflation, and rising interest rates, foreign investors buy its currency and push its value higher.",
-          "When a country has weak economic data, investors sell its currency and push its value lower.",
-          "Check an economic calendar each week (such as Forex Factory or Investing.com) before you place trades.",
-        ],
-      },
-      {
-        id: "fx-3-3",
-        title: "Sentiment Analysis and Combining All Three",
-        readTime: "4 min",
-        summary: "Measure how other traders are positioned and combine all three methods for stronger decisions.",
-        points: [
-          "Sentiment analysis measures whether the majority of market participants feel bullish (expecting prices to rise) or bearish (expecting prices to fall).",
-          "Individual retail traders cannot move the forex market alone, so knowing overall market positioning helps you avoid fighting strong momentum.",
-          "Strong traders treat Technical, Fundamental, and Sentiment analysis like three legs of a stool.",
-          "Use Fundamental and Sentiment analysis to understand the bigger direction, and use Technical analysis to time your exact entry and exit.",
-        ],
-      },
-    ],
+          "Traders often use three types of analysis: technical analysis, fundamental analysis, and sentiment analysis. Each looks at the market in a different way. None can predict the future with certainty.",
+          "9.1 Technical analysis: Technical analysis means studying price charts. A trader looks at past and current price movement to find trends, repeated price areas, and possible trade setups.",
+          "A chart can show whether price has been moving up, moving down, or moving sideways. Traders may also study support, resistance, chart patterns, and indicators. These tools do not guarantee what price will do next.",
+          "A trend is the general direction of price. An uptrend has a pattern of higher highs and higher lows. A downtrend has a pattern of lower highs and lower lows. A sideways market moves within an area without a clear upward or downward direction.",
+          "Support is a price area where buying interest has appeared before. Resistance is a price area where selling interest has appeared before. These are areas to watch, not walls that price cannot cross.",
+          "Example: EUR/USD has reached 1.0800 several times and then moved up. A trader may watch 1.0800 as a possible support area. But the price can still fall below it.",
+          "Technical analysis can be subjective. Two traders can look at the same chart and reach different conclusions. A good trader writes down clear rules so that the decision is not based only on a feeling.",
+          "9.2 Fundamental analysis: Fundamental analysis means studying information about the economy and the world. This can include interest rates, inflation, jobs, economic growth, central-bank decisions, elections, and major events.",
+          "This information can affect how people value a currency. For example, a central bank may raise interest rates. This may make its currency more attractive to some investors. But the price can still move the other way if the news was already expected or other facts matter more.",
+          "A trader can use an economic calendar to see when important reports are due. Check the time, the country, the event, and the expected level of market impact. Be careful around major news because prices can move quickly and spreads can widen.",
+          "9.3 Sentiment analysis: Sentiment means the general mood or view of traders. Sentiment analysis tries to understand whether traders are mostly positive or negative about a currency or market.",
+          "Bullish means a trader expects the price to rise. Bearish means a trader expects the price to fall.",
+          "Example: Many traders expect the US dollar to rise. This is bullish sentiment for the dollar. If new information surprises the market, the dollar can still fall.",
+          "Sentiment is not a guarantee. A market can move against the view held by many traders. Do not copy a crowd without understanding your own trade rules.",
+          "9.4 Which type is best? There is no single type that is always best. Some traders use one type. Others combine two or three. The useful method is the one you understand, can test, and can follow with discipline.",
+          "Example: A trader may use fundamental analysis to know that a major US jobs report is due. The trader may use technical analysis to mark important price levels. The trader may also check sentiment. The trader still needs a clear risk plan.",
+          "Do not add many tools just because they look advanced. Learn what each tool measures. Test whether it helps your decisions. Keep the method simple enough to follow."
+        ]
+      }
+    ]
   },
   {
     id: "fx-phase-4",
     phaseNumber: 4,
-    title: "Phase 4: Trading Plan and Mistake Prevention",
-    description: "Build a written trading plan and avoid the seven mistakes that cause beginners to fail.",
+    title: "Phase 4: Trading Plan, Risk, Mistakes & Review",
+    description:
+      "Build a written trading plan, understand risk, avoid common mistakes, keep a journal, and test what you have learned.",
     lessons: [
       {
         id: "fx-4-1",
-        title: "How to Build Your SMART Trading Plan",
-        readTime: "5 min",
-        summary: "Write clear rules for your schedule, strategy, and risk before you risk real capital.",
+        title: "Lesson 10 — Build a Trading Plan",
+        readTime: "10 min",
+        summary:
+          "Learn what a trading plan does, how to set SMART goals, choose a trading style, and answer 21 planning questions.",
         points: [
-          "Never copy another trader blindly. Build a written plan that fits your schedule, capital, and personality.",
-          "Make your trading goals SMART: Specific, Measurable, Achievable, Realistic, and Time bound.",
-          "Choose a trading style that matches your available time: scalping (minutes), day trading (within one day), swing trading (days to weeks), or position trading (weeks to months).",
-          "Write down your exact entry rules, exit rules, maximum risk per trade, and approved trading hours.",
-          "Follow your written plan consistently and review your results on a demo account before changing any rule.",
-        ],
+          "10.1 What is a trading plan? A trading plan is a written set of rules for how you will trade. It says what you will trade, when you will trade, why you will enter, when you will leave, and how much you will risk.",
+          "A plan helps you make decisions before emotions take over. It cannot make a bad strategy profitable. You must test the plan and review the results.",
+          "A useful plan should state the markets or pairs you will study, the trading sessions you will use, the setup you are looking for, the entry rules, the stop-loss rule, the exit rule, the trade-size rule, and the maximum loss you will accept.",
+          "10.2 Make goals SMART: A useful goal can be SMART. Specific means the goal is clear. Measurable means you can check your progress. Achievable means it is possible for you. Relevant means it supports your real aim. Time-bound means it has a set period.",
+          "Weak goal: 'I want to become rich from Forex.' This goal is not clear and does not tell you what action to take.",
+          "Better goal: 'For the next four weeks, I will practise one tested setup on a demo account, record every trade, and review the results every Friday.' This goal gives you clear actions and a time period.",
+          "10.3 Choose a trading style: Scalping means trying to take small price moves over a short time. It often requires close attention and quick decisions.",
+          "Day trading means opening and closing trades within the same day. A day trader normally does not plan to hold a position overnight.",
+          "Swing trading means holding trades for several days or weeks to try to benefit from a larger price move.",
+          "Position trading means holding trades for a longer period. A position trader may study long-term economic and market conditions.",
+          "Choose a style that fits your time, experience, and ability to handle risk. A style that needs you to watch charts all day may not suit someone who is busy at work or school. No trading style is automatically more profitable than another.",
+          "10.4 Questions for your trading plan: Write an honest answer to each question. Your answers should guide your rules.",
+          "1. Why do I want to learn to trade?",
+          "2. What do I expect to learn or achieve?",
+          "3. What are my strengths?",
+          "4. What are my weaknesses?",
+          "5. How will I manage those weaknesses?",
+          "6. What skill or method will I test?",
+          "7. What evidence will show that the method may have an edge?",
+          "8. Which market or currency pairs will I study?",
+          "9. How much time can I spend on the market?",
+          "10. Which trading style will I use?",
+          "11. Does that style fit my daily life?",
+          "12. When will I study, practise, and review trades?",
+          "13. What rules must be true before I enter a trade?",
+          "14. How much will I risk on one trade?",
+          "15. What result would make me stop and review my method?",
+          "16. What will I do if the method stops working?",
+          "17. What software and equipment do I need?",
+          "18. Which broker or provider will I use, and why?",
+          "19. How much money can I afford to lose without harming my needs?",
+          "20. Where will any extra trading money come from?",
+          "21. If I make a profit, how much will I withdraw and how much, if any, will I keep in the account?",
+          "Do not write answers only to complete the exercise. Use them to make real rules. If you cannot explain how your method works or how much you can lose, you are not ready to use real money."
+        ]
       },
       {
         id: "fx-4-2",
-        title: "Self Assessment Checklist for Your Trading Plan",
-        readTime: "5 min",
-        summary: "Answer these core questions honestly before you place a live trade.",
+        title: "Lesson 11 — Risk, Discipline, and Common Mistakes",
+        readTime: "12 min",
+        summary:
+          "Understand win rate, reward-to-risk, seven common mistakes, and how to keep a useful trading journal.",
         points: [
-          "Define your purpose and edge: Write down why you want to trade, your strengths, your weaknesses, and what gives your strategy a positive edge.",
-          "Define your schedule and style: Choose the exact pairs you will trade, the sessions you will watch, and whether you will scalp, day trade, or swing trade.",
-          "Define your system and review process: Write down the exact signals required to enter a trade, how you will exit, and how you will know if your strategy stops working.",
-          "Define your capital and broker rules: Only trade money you can afford to lose without hurting your daily living expenses, and choose a regulated, reliable broker.",
-        ],
+          "11.1 Understand risk before you trade: A win is not guaranteed. A stop loss does not remove all risk. Prices can move quickly. Costs can reduce your result. You should only use money that you can afford to lose.",
+          "Many new retail traders lose money. Do not believe anyone who says Forex is easy money or that a strategy wins all the time. Be careful with people who promise fixed returns or ask you to send them money to trade for you.",
+          "11.2 Know your win rate: Your win rate is the number of winning trades divided by the total number of trades, shown as a percentage.",
+          "Formula: Win rate = (number of winning trades ÷ total number of trades) × 100.",
+          "Example: You make 100 trades. 55 are wins and 45 are losses. Your win rate is 55%.",
+          "A high win rate does not always mean a strategy makes money. The size of the average win and average loss also matters. Costs matter too. A strategy can win often but lose money if its losing trades are much larger than its winning trades.",
+          "11.3 Know your reward-to-risk ratio: Reward-to-risk compares the possible gain with the amount you plan to risk. If you risk $10 to try to make $20, the planned reward-to-risk ratio is 2:1.",
+          "Worked example: Entry price is 1.0800. Stop loss is 1.0790, which is 10 pips away. Take profit is 1.0820, which is 20 pips away. The planned reward-to-risk ratio is 2:1 before costs and slippage.",
+          "The ratio compares the planned price distances or money amounts. It does not tell you whether the trade will win. A 2:1 target can still be missed. A stop loss can also fill at a worse price.",
+          "11.4 Seven common mistakes: Learn these mistakes and understand why they are dangerous.",
+          "Mistake 1: Keep trading after repeated losses. Do not try to win back a loss by placing more trades. This can lead to rushed decisions and larger losses. Stop and review your decisions. Use a daily loss limit in your plan. If you reach that limit, stop trading for the day.",
+          "Mistake 2: Trade without a stop loss. A trade without a clear exit plan can create a very large loss. Decide where the trade idea is no longer valid before you enter. A stop loss does not remove all risk, but trading without a planned exit can leave you exposed to much larger losses.",
+          "Mistake 3: Add more money to a losing trade. Adding to a losing trade can make the loss much larger. It may feel like a way to improve your entry price, but the market can keep moving against you. Do not do it unless it is part of a tested plan with a clear total risk limit. A new trader should avoid this practice.",
+          "Mistake 4: Risk too much money. A large trade can damage your account after a small price move. Set a risk limit before you enter. Some traders use less than 1% of account value as a guide, but no percentage is safe for everyone. The right amount depends on your situation, method, and ability to accept a loss.",
+          "Mistake 5: Revenge trade. Revenge trading means taking a new trade because you are angry about a loss and want your money back. This often leads to poor choices because the decision comes from emotion, not from your trading rules. Take a break. Review the trade when you are calm.",
+          "Mistake 6: Choose a broker without checking it. Check the broker's legal name, regulator, fees, withdrawal rules, and customer support. Do not send money to a person who claims they can open or manage an account for you without proper checks. A popular advert is not proof that a broker is safe.",
+          "Mistake 7: Expect quick or easy money. Learning takes time. A few winning trades do not prove that you have a good strategy. Test your method over many trades. Do not borrow money or use rent, food, school, or emergency money to trade. Be careful of anyone who promises guaranteed returns.",
+          "11.5 Keep a trading journal: A trading journal is a record of your trades. It helps you see what you did, why you did it, and whether you followed your plan.",
+          "For each trade, write down the date, currency pair, buy or sell direction, entry price, stop-loss level, take-profit level, trade size, reason for entry, result, and lesson. You can also record the market session, important news, spread, and a chart image if it helps.",
+          "Example journal note: 'I bought EUR/USD because my rules showed an upward trend and a price pullback. I risked 0.5% of the demo account. The stop loss was hit. I followed my plan. I will review whether the setup met all my rules.'",
+          "A losing trade is not always a bad trade. If you followed a tested plan and accepted the planned risk, you may have made a good decision even though the trade lost. A winning trade is not always a good trade if you broke your rules and were simply lucky.",
+          "The goal is not to avoid every loss. The goal is to follow a tested process, keep losses within limits, and learn from your records."
+        ]
       },
       {
         id: "fx-4-3",
-        title: "Seven Common Beginner Mistakes to Avoid",
-        readTime: "6 min",
-        summary: "Protect your trading account by eliminating emotional habits and poor risk control.",
+        title: "Final Practice — Check What You Have Learned",
+        readTime: "8 min",
+        summary:
+          "Test your understanding of the main ideas from all eleven lessons.",
         points: [
-          "1. Continuing to trade during a losing streak: Track your win rate and reward to risk ratio, and step away from the charts when your setup is not working.",
-          "2. Trading without a Stop Loss: Place a Stop Loss on every single trade so one bad move can never wipe out your account.",
-          "3. Adding to a losing trade: Never add more money to a losing position hoping price will turn around.",
-          "4. Risking too much per trade: Risk less than 1% to 2% of your account balance on any single trade.",
-          "5. Revenge trading: Accept a loss calmly instead of opening impulsive trades to win your money back.",
-          "6. Choosing an unverified broker: Research broker regulation, withdrawal speed, and spread reliability before you deposit funds.",
-          "7. Having unrealistic expectations: Stop trading for the day once you reach your planned target or loss limit.",
-        ],
+          "Answer these questions without looking back at the lessons. If you cannot answer a question, return to the lesson and study that part again.",
+          "1. What does Forex mean?",
+          "2. What is a currency pair?",
+          "3. In EUR/USD, which currency is the base currency?",
+          "4. What does EUR/USD at 1.0800 mean?",
+          "5. What does it mean to buy EUR/USD?",
+          "6. What is a pip in most non-yen major pairs?",
+          "7. What is one pip in many yen pairs?",
+          "8. What is the spread?",
+          "9. What is the difference between a market order and a pending order?",
+          "10. What does a stop loss do?",
+          "11. What does a take-profit order do?",
+          "12. What is a lot?",
+          "13. What is leverage?",
+          "14. What is margin?",
+          "15. Name the four trading sessions in this course.",
+          "16. What is a session overlap?",
+          "17. What does technical analysis study?",
+          "18. What does fundamental analysis study?",
+          "19. What does sentiment analysis study?",
+          "20. Why should you write a trading plan?",
+          "21. Name three mistakes a new trader should avoid."
+        ]
       },
-    ],
-  },
+      {
+        id: "fx-4-4",
+        title: "Answer Guide",
+        readTime: "5 min",
+        summary:
+          "Check your answers and review any topic that is still not clear.",
+        points: [
+          "1. Forex means foreign exchange. It is the exchange of one currency for another.",
+          "2. A currency pair is two currencies shown together, such as EUR/USD.",
+          "3. EUR, the euro, is the base currency.",
+          "4. One euro is worth 1.08 US dollars.",
+          "5. You buy euros and sell US dollars. You expect EUR/USD to rise.",
+          "6. Usually 0.0001.",
+          "7. Usually 0.01.",
+          "8. The spread is the difference between the ask price and the bid price.",
+          "9. A market order tries to trade now. A pending order waits for a set price or condition.",
+          "10. A stop loss tries to close a trade if the price moves against you and reaches your chosen level. It does not guarantee an exact exit price.",
+          "11. A take-profit order tries to close a trade at a planned profit level. It does not guarantee a fixed cash profit.",
+          "12. A lot is a unit used to measure trade size.",
+          "13. Leverage lets you control a larger position with less margin. It increases both gains and losses.",
+          "14. Margin is money set aside to support a leveraged trade.",
+          "15. Sydney, Tokyo, London, and New York.",
+          "16. A time when two trading sessions are open together.",
+          "17. Technical analysis studies price charts and price movement.",
+          "18. Fundamental analysis studies economic information and world events.",
+          "19. Sentiment analysis studies the general mood or view of traders.",
+          "20. A trading plan sets rules before emotions affect decisions. It defines what, when, why, and how much you will trade.",
+          "21. Examples include trading without a stop loss, risking too much, revenge trading, choosing an unchecked broker, adding to a losing trade, continuing after repeated losses, and expecting quick money.",
+          "If your answer is different, check the lesson wording. Some answers may use different words but still explain the same idea correctly."
+        ]
+      },
+      {
+        id: "fx-4-5",
+        title: "Glossary — Simple Meanings",
+        readTime: "6 min",
+        summary:
+          "A simple reference list for the main words used in this Forex course.",
+        points: [
+          "Ask price: The price at which you can buy from the market.",
+          "Base currency: The first currency in a currency pair.",
+          "Bearish: Expecting a price to fall.",
+          "Bid price: The price at which you can sell to the market.",
+          "Bullish: Expecting a price to rise.",
+          "Broker: A company that gives you access to a trading service.",
+          "Currency pair: Two currencies shown together, such as EUR/USD.",
+          "Demo account: A practice account that uses pretend money.",
+          "Equity: Your account value, including open gains and losses.",
+          "Forex: Foreign exchange; changing one currency into another.",
+          "Fundamental analysis: Studying economic information and world events that may affect prices.",
+          "Leverage: Using margin to control a trade that is larger than the money set aside for it.",
+          "Liquidity: How easily something can be bought or sold without causing a large price change.",
+          "Lot: A unit used to measure trade size.",
+          "Margin: Money set aside to support a leveraged trade.",
+          "Market order: An instruction to buy or sell now at the best available price.",
+          "Pending order: An instruction that waits for a set price or condition before it becomes active.",
+          "Pip: A standard unit used to measure a change in a currency pair's price.",
+          "Pipette: One tenth of a pip.",
+          "Quote currency: The second currency in a currency pair.",
+          "Sentiment: The general mood or view of traders.",
+          "Slippage: The difference between the price you expected and the price at which your order is filled.",
+          "Spread: The difference between the ask price and the bid price.",
+          "Stop loss: An instruction to try to close a trade if the price moves against you and reaches a set level.",
+          "Support: A price area where buying interest has appeared before.",
+          "Take profit: An instruction to try to close a trade at a planned profit level.",
+          "Technical analysis: Studying charts and price movement.",
+          "Volatility: How much and how quickly a price moves.",
+          "Resistance: A price area where selling interest has appeared before."
+        ]
+      },
+      {
+        id: "fx-4-6",
+        title: "Important Learning Notes and Corrections",
+        readTime: "5 min",
+        summary:
+          "Review key points that prevent common misunderstandings about Forex trading.",
+        points: [
+          "1. The base currency is not always stronger or more valuable than the quote currency. It is only the first currency written in the pair.",
+          "2. A currency pair price tells you how much of the quote currency is needed to buy one unit of the base currency. For example, EUR/USD at 1.0800 means one euro is worth 1.08 US dollars.",
+          "3. A pip is a measure of price movement. It is not a fixed amount of money. The cash value of a pip depends on trade size, currency pair, account currency, and other contract details.",
+          "4. Gold (XAU/USD) is not a currency pair. XAU is the code for gold. Brokers may use different contract sizes and price steps for gold. Always check the contract details.",
+          "5. Bid and ask are described from the trader's point of view. The bid is the price at which you can sell. The ask is the price at which you can buy.",
+          "6. The spread is one trading cost. A broker may also charge commission, overnight financing, or other fees. Do not assume that every broker earns money in only one way.",
+          "7. A stop loss helps control risk, but it cannot guarantee an exact exit price. Fast markets and price gaps can cause slippage.",
+          "8. Forex session times can change when countries move between standard time and daylight-saving time. Do not treat session times as fixed all year. Check a current session calendar and confirm the time zone.",
+          "9. A demo account is useful for learning the platform and testing basic ideas. Demo results do not guarantee the same results in a live account. Real trading can involve different emotions, costs, and execution.",
+          "10. A high win rate does not automatically mean a strategy is profitable. Average win, average loss, trade costs, and the number of trades all matter.",
+          "11. A high reward-to-risk ratio does not guarantee a winning trade. It only compares the planned reward with the planned risk.",
+          "12. Leverage does not make a trade safer. It can increase the size of both gains and losses. Choose trade size based on your risk limit, not the maximum size the platform allows.",
+          "13. A broker's advert, popularity, or online reviews do not prove that it is safe. Check the legal company, regulator, fees, withdrawal rules, and account terms.",
+          "14. No trading session, currency pair, indicator, chart pattern, or strategy guarantees profit. A trade can lose even when your analysis looks reasonable.",
+          "15. Do not borrow money or use money needed for living costs to trade. Learn first, practise on a demo account, and understand the full risk before making any decision about live trading."
+        ]
+      }
+    ]
+  }
 ];
 
 export const CRYPTO_PHASES: SimplePhase[] = [
   {
     id: "cr-phase-1",
     phaseNumber: 1,
-    title: "Phase 1: Crypto Basics and Wallet Security",
-    description: "Understand 24/7 crypto markets, spot trading, exchanges, and wallet protection.",
+    title: "Phase 1: Crypto Basics & Security",
+    description: "Crypto markets, spot vs. derivatives, and protecting wallets and accounts.",
     lessons: [
       {
         id: "cr-1-1",
-        title: "Crypto Markets, Exchanges, and Wallet Safety",
+        title: "Crypto Markets, Spot vs. Futures & Safety",
         readTime: "5 min",
-        summary: "Learn how digital asset markets operate around the clock and how to protect your funds.",
+        summary: "Core concepts for crypto learners with a focus on security and risk.",
         points: [
-          "Cryptocurrency markets trade 24 hours a day, 7 days a week, including weekends.",
-          "Spot trading means you buy and own the actual digital asset without borrowed funds.",
-          "Store your recovery seed phrase offline and never share it with any person or website.",
-          "Keep long term holdings in a self custody wallet and only keep active trading funds on an exchange.",
+          "Cryptocurrency markets trade around the clock, including weekends.",
+          "Spot trading exchanges the asset directly, while leveraged derivatives can amplify both gains and losses.",
+          "Never share seed phrases or private keys, and always verify links and security settings.",
         ],
       },
     ],
@@ -258,18 +503,17 @@ export const CRYPTO_PHASES: SimplePhase[] = [
   {
     id: "cr-phase-2",
     phaseNumber: 2,
-    title: "Phase 2: Leverage, Volatility, and Risk",
-    description: "Control position sizing so sudden crypto price swings do not liquidate your account.",
+    title: "Phase 2: Leverage & Position Risk",
+    description: "Size positions around invalidation and risk limits instead of high leverage.",
     lessons: [
       {
         id: "cr-2-1",
-        title: "Leverage Traps and Fixed Risk Sizing",
+        title: "Liquidation Risk & Fixed Risk Sizing",
         readTime: "5 min",
-        summary: "Calculate your position size from your Stop Loss distance instead of using high leverage.",
+        summary: "Keep position sizes controlled during sharp crypto swings.",
         points: [
-          "Crypto prices move faster than major currency pairs, which makes high leverage dangerous for beginners.",
-          "If price hits your liquidation price on a leveraged futures trade, you lose your entire margin for that position.",
-          "Set your Stop Loss first and risk no more than 1% to 2% of your trading balance on one trade.",
+          "High leverage narrows the distance to liquidation during sudden price spikes.",
+          "Decide your maximum risk and stop level before entering any trade.",
         ],
       },
     ],
@@ -277,18 +521,17 @@ export const CRYPTO_PHASES: SimplePhase[] = [
   {
     id: "cr-phase-3",
     phaseNumber: 3,
-    title: "Phase 3: Market Structure and Key Levels",
-    description: "Read trends, support, resistance, and liquidity without chasing green candles.",
+    title: "Phase 3: Market Structure & Levels",
+    description: "Read trends and key levels without chasing sudden moves.",
     lessons: [
       {
         id: "cr-3-1",
-        title: "Trend Structure and Planned Entries",
+        title: "Trends, Key Levels & Patience",
         readTime: "5 min",
-        summary: "Identify trend direction and wait for price to reach planned levels before entering.",
+        summary: "Wait for planned levels rather than chasing fast candles.",
         points: [
-          "An uptrend forms higher highs and higher lows. A downtrend forms lower highs and lower lows.",
-          "Mark clear support and resistance zones on higher timeframes before looking for entries.",
-          "Never chase rapid price spikes out of fear of missing out.",
+          "Identify overall direction and key support or resistance areas before planning a trade.",
+          "Avoid impulsive entries driven by fear of missing out.",
         ],
       },
     ],
@@ -296,20 +539,79 @@ export const CRYPTO_PHASES: SimplePhase[] = [
   {
     id: "cr-phase-4",
     phaseNumber: 4,
-    title: "Phase 4: Discipline and Scam Protection",
-    description: "Spot fake signal groups, phishing links, and emotional overtrading.",
+    title: "Phase 4: Discipline & Journaling",
+    description: "Avoid scams and review your trades consistently.",
     lessons: [
       {
         id: "cr-4-1",
-        title: "Scam Awareness and Trading Journal Habits",
+        title: "Scam Awareness & Trade Review",
         readTime: "5 min",
-        summary: "Protect your capital from fraud and build consistency through trade logging.",
+        summary: "Stay clear of guaranteed-profit claims and record your trades to learn.",
         points: [
-          "Ignore unsolicited direct messages, fake giveaway links, and anyone promising guaranteed daily profits.",
-          "Verify website URLs before connecting a wallet or entering exchange login details.",
-          "Record every trade in a journal so you can review your discipline and improve over time.",
+          "Be cautious of unsolicited messages, fake giveaways, and guaranteed-return claims.",
+          "Log your trades and review whether you followed your plan.",
         ],
       },
     ],
+  },
+];
+
+
+// Course resources are kept separate from the main learning phases.
+export const FOREX_RESOURCES: SimpleLesson[] = [
+  ...FOREX_PHASE_SOURCE.flatMap((phase) => phase.lessons)
+    .filter((lesson) =>
+      ["fx-4-3", "fx-4-4", "fx-4-5", "fx-4-6"].includes(lesson.id)
+    ),
+];
+
+const forexLessonMap = new Map(
+  FOREX_PHASE_SOURCE.flatMap((phase) =>
+    phase.lessons.map((lesson) => [lesson.id, lesson] as const)
+  )
+);
+
+function getForexLessons(ids: string[]): SimpleLesson[] {
+  return ids.map((id) => {
+    const lesson = forexLessonMap.get(id);
+    if (!lesson) {
+      throw new Error(`Missing Forex lesson: ${id}`);
+    }
+    return lesson;
+  });
+}
+
+export const FOREX_PHASES: SimplePhase[] = [
+  {
+    id: "fx-phase-1",
+    phaseNumber: 1,
+    title: "Phase 1: Forex Foundations",
+    description:
+      "Learn what Forex is, how currency pairs work, and how to read exchange rates.",
+    lessons: getForexLessons(["fx-1-1", "fx-1-2", "fx-1-3"]),
+  },
+  {
+    id: "fx-phase-2",
+    phaseNumber: 2,
+    title: "Phase 2: Understanding the Forex Market",
+    description:
+      "Learn trading sessions, pips, price movement, bid, ask, and spread.",
+    lessons: getForexLessons(["fx-2-1", "fx-2-2", "fx-2-3"]),
+  },
+  {
+    id: "fx-phase-3",
+    phaseNumber: 3,
+    title: "Phase 3: Trading Mechanics and Analysis",
+    description:
+      "Understand brokers, orders, lot sizes, leverage, margin, and market analysis.",
+    lessons: getForexLessons(["fx-2-4", "fx-2-5", "fx-3-1", "fx-3-2"]),
+  },
+  {
+    id: "fx-phase-4",
+    phaseNumber: 4,
+    title: "Phase 4: Building Your Trading Process",
+    description:
+      "Build a trading plan, manage risk, avoid common mistakes, and review your performance.",
+    lessons: getForexLessons(["fx-4-1", "fx-4-2"]),
   },
 ];

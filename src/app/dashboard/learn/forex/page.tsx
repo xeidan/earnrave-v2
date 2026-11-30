@@ -5,8 +5,8 @@ export default function ForexLearnPage() {
   return (
     <PhaseTrackView
       title="Forex Course"
-      subtitle="Simple 4-phase forex path from market basics and pairs to sessions, pips/lots, analysis, and your trading plan."
-      badgeText="Beta · Phases 1–4"
+      subtitle="A structured learning path from Forex foundations to trading mechanics, market analysis, risk management, and building your own trading process."
+      badgeText="Beta · 4 Phases"
       phases={FOREX_PHASES}
     />
   );
