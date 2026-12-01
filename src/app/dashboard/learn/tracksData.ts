@@ -1,9 +1,27 @@
+export type LessonExercise = {
+  id: string;
+  question: string;
+  options: string[];
+  correctAnswer: number;
+  explanation: string;
+};
+
+export type LessonIllustration = {
+  src: string;
+  alt: string;
+  caption: string;
+};
+
 export type SimpleLesson = {
   id: string;
   title: string;
   readTime: string;
   summary: string;
+  objectives?: string[];
   points: string[];
+  illustration?: LessonIllustration;
+  exercise?: LessonExercise;
+  keyTakeaway?: string;
 };
 
 export type SimplePhase = {
@@ -44,7 +62,21 @@ const FOREX_PHASE_SOURCE: SimplePhase[] = [
         readTime: "8 min",
         summary:
           "Understand foreign exchange, exchange rates, what Forex traders trade, why the market is large, and when it is open.",
-        points: [
+        objectives: [
+            "Explain what Forex means.",
+            "Understand why people exchange currencies.",
+            "Explain what an exchange rate is.",
+          ],
+
+          illustration: {
+            src: "/learn/forex/phase-1/currency-exchange.svg",
+            alt: "Ten thousand Nigerian naira being exchanged for five British pounds.",
+            caption: "Currency exchange: one type of money is changed into another.",
+          },
+
+          keyTakeaway:
+            "Forex is the market where one currency is exchanged for another.",
+          points: [
           "1.1 What does Forex mean? Forex is short for foreign exchange. It means changing one country's money into another country's money.",
           "Example: You travel from Nigeria to the United Kingdom. You have naira, but shops in the UK use pounds. You exchange naira for pounds. That exchange is foreign exchange.",
           "The price used to change one currency into another is called the exchange rate. The exchange rate can change. One day, one pound may cost one amount of naira. Another day, it may cost more or less.",
@@ -478,6 +510,161 @@ const FOREX_PHASE_SOURCE: SimplePhase[] = [
       }
     ]
   }
+  ,
+  {
+    id: "fx-phase-supplemental",
+    phaseNumber: 1,
+    title: "Additional Forex Lessons",
+    description: "Core concepts used across the four learning phases.",
+    lessons: [
+      {
+        id: "fx-1-4",
+        title: "Why Currencies Are Exchanged",
+        readTime: "6 min",
+        summary: "Understand why people, companies, banks and governments need different currencies.",
+        objectives: [
+          "Name common reasons people exchange currencies.",
+          "Explain why demand for a currency can change.",
+          "Identify the main groups that use the Forex market."
+        ],
+        points: [
+          "Currencies are exchanged because people and organisations need to make payments in different countries.",
+          "A traveller may exchange naira for pounds before visiting the United Kingdom.",
+          "A Nigerian company may need US dollars to pay a supplier in another country.",
+          "An investor may exchange naira for dollars before buying an asset priced in dollars.",
+          "Banks and financial companies also exchange currencies for customers and for their own business.",
+          "Governments and central banks may hold or manage foreign currency reserves. They may also take part in currency markets.",
+          "Some traders try to earn money from changes in exchange rates. They do not know the future price. Their trades can lose money.",
+          "When more people want a currency, its price may rise. When demand falls, its price may fall. Supply, demand and new information all affect prices.",
+          "Remember: the Forex market exists because people and organisations need to exchange currencies. Trading for profit is only one reason."
+        ],
+        illustration: {
+          src: "/learn/forex/phase-1/why-currencies-are-exchanged.svg",
+          alt: "A traveller, a business and an investor exchanging currencies for different reasons.",
+          caption: "Different people exchange currencies to make payments, invest and manage business."
+        },
+        keyTakeaway: "People exchange currencies to pay, travel, invest, do business and manage risk.",
+        exercise: {
+          id: "fx-1-4-check",
+          question: "A Nigerian company must pay a supplier in the United States. Why might it need dollars?",
+          options: [
+            "The supplier may require payment in dollars.",
+            "The company wants to change the price of the naira.",
+            "All international payments must use pounds."
+          ],
+          correctAnswer: 0,
+          explanation: "A company may need the currency accepted by its supplier. In this example, that may be US dollars."
+        }
+      },
+      {
+        id: "fx-2-6",
+        title: "Stop Loss and Take Profit",
+        readTime: "7 min",
+        summary: "Learn how traders plan where to exit a trade if it loses or reaches a target.",
+        objectives: [
+          "Explain what a stop loss does.",
+          "Explain what a take-profit order does.",
+          "Understand why neither order guarantees an exact result."
+        ],
+        points: [
+          "Before opening a trade, a trader should plan how to leave it. Two common exit instructions are stop loss and take profit.",
+          "A stop loss tells the platform to try to close a trade if the price moves against the trader and reaches a chosen level.",
+          "Example: You buy EUR/USD at 1.0800. You place a stop loss at 1.0770. The planned distance is 30 pips.",
+          "A take-profit order tells the platform to try to close a trade when the price reaches a level chosen by the trader.",
+          "Example: You buy EUR/USD at 1.0800. You place take profit at 1.0850. The target is 50 pips above the entry.",
+          "A stop loss does not guarantee the exact exit price. Fast price changes or gaps can cause slippage. The final loss may be larger than planned.",
+          "A take-profit order does not guarantee a fixed cash profit. The money result depends on trade size, costs and the price at which the order is filled.",
+          "Do not move a stop loss farther away just because you do not want to accept a loss. Any change should follow a written and tested rule.",
+          "Before you enter, know your entry, stop loss, take profit, trade size and possible money loss."
+        ],
+        illustration: {
+          src: "/learn/forex/phase-2/stop-loss-take-profit.svg",
+          alt: "A trade entry between a stop-loss level below and a take-profit level above.",
+          caption: "A planned trade has an entry, a level that limits risk and a target."
+        },
+        keyTakeaway: "Plan your exit and your possible loss before you open a trade.",
+        exercise: {
+          id: "fx-2-6-check",
+          question: "You buy EUR/USD at 1.0800 and set a stop loss at 1.0770. What is the planned price distance?",
+          options: ["3 pips", "30 pips", "300 pips"],
+          correctAnswer: 1,
+          explanation: "The difference is 0.0030. For many EUR/USD quotes, that equals 30 pips."
+        }
+      },
+      {
+        id: "fx-3-3",
+        title: "Reading a Forex Chart and Candlesticks",
+        readTime: "8 min",
+        summary: "Learn what a price chart shows and how to read the basic parts of a candlestick.",
+        objectives: [
+          "Identify the time and price axes.",
+          "Explain what one candlestick represents.",
+          "Identify the open, close, high and low."
+        ],
+        points: [
+          "A price chart shows how the price of a market changes over time. The bottom line usually shows time. The side line usually shows price.",
+          "A candlestick is a picture of price movement during one chosen period. The period may be one minute, one hour, one day or another time setting.",
+          "Each candle shows four prices: the open, close, high and low.",
+          "The open is the first price in the period. The close is the last price in the period. The high is the highest price reached. The low is the lowest price reached.",
+          "The thick part of the candle is called the body. The thin lines above or below it are called wicks or shadows.",
+          "If the close is above the open, many chart platforms show a bullish candle. If the close is below the open, they show a bearish candle. The colours can differ between platforms.",
+          "A candle does not tell you what will happen next. It only summarises what price did during that period.",
+          "A one-hour candle and a five-minute candle show different periods. Always check the chart timeframe before reading a candle.",
+          "Do not make a trade because one candle looks strong. Use clear rules, check the wider market and decide your risk first."
+        ],
+        illustration: {
+          src: "/learn/forex/phase-3/candlestick-anatomy.svg",
+          alt: "A candlestick diagram labelled open, close, high, low, body and wick.",
+          caption: "A candlestick summarises four prices during one chart period."
+        },
+        keyTakeaway: "A candlestick shows the open, close, high and low for one time period.",
+        exercise: {
+          id: "fx-3-3-check",
+          question: "Which part of a candlestick shows the highest price reached?",
+          options: ["The body", "The high", "The open"],
+          correctAnswer: 1,
+          explanation: "The high is the highest price reached during that candle's time period."
+        }
+      },
+      {
+        id: "fx-3-4",
+        title: "Trends, Support and Resistance",
+        readTime: "9 min",
+        summary: "Learn to describe the direction of price and identify areas traders may watch.",
+        objectives: [
+          "Recognise an uptrend, downtrend and sideways market.",
+          "Explain support and resistance.",
+          "Understand that price levels can fail."
+        ],
+        points: [
+          "A trend is the general direction in which price has been moving. It can move up, move down or move sideways.",
+          "An uptrend often forms higher highs and higher lows. Each new high is above the last high. Each pullback low is also above the last low.",
+          "A downtrend often forms lower highs and lower lows. Each new high is below the last high. Each new low is also below the last low.",
+          "A sideways market moves within an area. It does not show a clear upward or downward direction.",
+          "Support is a price area where buyers have shown interest before. Price may rise from that area, but it can also break below it.",
+          "Resistance is a price area where sellers have shown interest before. Price may fall from that area, but it can also break above it.",
+          "Support and resistance are areas, not exact walls. Price can move through them. A level that held before may fail later.",
+          "Example: EUR/USD has moved up several times after reaching the area around 1.0800. A trader may watch that area as possible support. It is not a promise that price will rise again.",
+          "Do not draw many lines until every small price move looks important. Mark only areas that have a clear reason in your trading method.",
+          "Use trends and levels as information, not as a complete trading strategy. You still need entry rules, an exit plan and a risk limit."
+        ],
+        illustration: {
+          src: "/learn/forex/phase-3/trends-support-resistance.svg",
+          alt: "Three simple price diagrams showing an uptrend, downtrend and sideways range, with support and resistance areas.",
+          caption: "Price can trend up, trend down or move sideways. Support and resistance are areas to watch."
+        },
+        keyTakeaway: "Trends describe direction. Support and resistance mark areas where price has reacted before.",
+        exercise: {
+          id: "fx-3-4-check",
+          question: "A market makes higher highs and higher lows. What is this pattern commonly called?",
+          options: ["An uptrend", "A downtrend", "A sideways market"],
+          correctAnswer: 0,
+          explanation: "Higher highs and higher lows are common features of an uptrend."
+        }
+      }
+    ]
+  }
+
 ];
 
 export const CRYPTO_PHASES: SimplePhase[] = [
@@ -783,32 +970,28 @@ export const FOREX_PHASES: SimplePhase[] = [
     id: "fx-phase-1",
     phaseNumber: 1,
     title: "Phase 1: Forex Foundations",
-    description:
-      "Learn what Forex is, how currency pairs work, and how to read exchange rates.",
-    lessons: getForexLessons(["fx-1-1", "fx-1-2", "fx-1-3"]),
+    description: "Learn what Forex is, why currencies are exchanged, and how currency pairs and prices work.",
+    lessons: getForexLessons(["fx-1-1", "fx-1-2", "fx-1-3", "fx-1-4"]),
   },
   {
     id: "fx-phase-2",
     phaseNumber: 2,
-    title: "Phase 2: Understanding the Forex Market",
-    description:
-      "Learn trading sessions, pips, price movement, bid, ask, and spread.",
-    lessons: getForexLessons(["fx-2-1", "fx-2-2", "fx-2-3"]),
+    title: "Phase 2: How the Forex Market Works",
+    description: "Understand trading sessions, pips, spreads, brokers, orders and trade exits.",
+    lessons: getForexLessons(["fx-2-1", "fx-2-2", "fx-2-3", "fx-2-4", "fx-2-5", "fx-2-6"]),
   },
   {
     id: "fx-phase-3",
     phaseNumber: 3,
-    title: "Phase 3: Trading Mechanics and Analysis",
-    description:
-      "Understand brokers, orders, lot sizes, leverage, margin, and market analysis.",
-    lessons: getForexLessons(["fx-2-4", "fx-2-5", "fx-3-1", "fx-3-2"]),
+    title: "Phase 3: Reading Price and Understanding Trades",
+    description: "Learn charts, candlesticks, market structure, trade size, leverage and analysis.",
+    lessons: getForexLessons(["fx-3-3", "fx-3-4", "fx-3-1", "fx-3-2"]),
   },
   {
     id: "fx-phase-4",
     phaseNumber: 4,
-    title: "Phase 4: Building Your Trading Process",
-    description:
-      "Build a trading plan, manage risk, avoid common mistakes, and review your performance.",
-    lessons: getForexLessons(["fx-4-1", "fx-4-2"]),
+    title: "Phase 4: Becoming a Responsible Trader",
+    description: "Build a trading plan, manage risk, review decisions and test what you have learned.",
+    lessons: getForexLessons(["fx-4-1", "fx-4-2", "fx-4-3", "fx-4-4", "fx-4-5", "fx-4-6"]),
   },
 ];
