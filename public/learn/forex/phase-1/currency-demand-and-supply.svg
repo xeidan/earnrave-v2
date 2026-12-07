@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+<title id="title">Currency demand and supply</title>
+<desc id="desc">A simple forex learning diagram showing that demand for a currency can rise when more people want to buy it, while supply can rise when more people want to sell it. The balance affects its exchange rate.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#080B0A"/><stop offset="1" stop-color="#101715"/></linearGradient>
+  <style>
+    .eyebrow{font:700 14px Arial,sans-serif;letter-spacing:2px;fill:#00D2B1}
+    .heading{font:700 42px Arial,sans-serif;fill:#F5F8F7}
+    .sub{font:400 19px Arial,sans-serif;fill:#AAB6B2}
+    .label{font:700 24px Arial,sans-serif;fill:#F5F8F7}
+    .body{font:400 18px Arial,sans-serif;fill:#B7C2BE}
+    .small{font:400 15px Arial,sans-serif;fill:#96A49F}
+    .tag{font:700 13px Arial,sans-serif;letter-spacing:1.4px;fill:#00D2B1}
+    .symbol{font:700 54px Arial,sans-serif;fill:#00D2B1}
+  </style>
+</defs>
+<rect width="1440" height="900" fill="url(#bg)"/>
+<circle cx="1240" cy="125" r="190" fill="#00D2B1" opacity=".035"/>
+<rect x="64" y="48" width="1312" height="804" rx="28" fill="#0B100F" stroke="#202B28"/>
+
+<text x="120" y="119" class="eyebrow">WHY CURRENCIES MOVE</text>
+<text x="120" y="180" class="heading">Currency demand and supply</text>
+<text x="120" y="220" class="sub">An exchange rate is affected by how many people want to buy or sell a currency.</text>
+
+<!-- Demand -->
+<rect x="150" y="286" width="520" height="310" rx="24" fill="#10221D" stroke="#00D2B1" stroke-width="1.5"/>
+<circle cx="235" cy="370" r="45" fill="#123A31"/>
+<text x="235" y="390" text-anchor="middle" class="symbol">↑</text>
+<text x="310" y="362" class="tag">DEMAND</text>
+<text x="310" y="400" class="label">People want to buy</text>
+<text x="205" y="472" class="body">More buyers want the currency.</text>
+<text x="205" y="510" class="body">Demand rises.</text>
+<rect x="205" y="535" width="410" height="1" fill="#315148"/>
+<text x="205" y="570" class="small">This can push its value up.</text>
+
+<!-- Supply -->
+<rect x="770" y="286" width="520" height="310" rx="24" fill="#151D1A" stroke="#496158" stroke-width="1.5"/>
+<circle cx="855" cy="370" r="45" fill="#26342E"/>
+<text x="855" y="390" text-anchor="middle" class="symbol">↓</text>
+<text x="930" y="362" class="tag">SUPPLY</text>
+<text x="930" y="400" class="label">People want to sell</text>
+<text x="825" y="472" class="body">More sellers offer the currency.</text>
+<text x="825" y="510" class="body">Supply rises.</text>
+<rect x="825" y="535" width="410" height="1" fill="#3B4842"/>
+<text x="825" y="570" class="small">This can push its value down.</text>
+
+<!-- Outcome -->
+<rect x="150" y="640" width="1140" height="150" rx="22" fill="#111C18" stroke="#263630"/>
+<text x="205" y="686" class="tag">THE EXCHANGE RATE</text>
+<text x="205" y="735" class="label">The balance between buyers and sellers helps move the price.</text>
+<text x="205" y="768" class="small">Other market forces also affect currency values. Demand and supply do not act alone.</text>
+</svg>

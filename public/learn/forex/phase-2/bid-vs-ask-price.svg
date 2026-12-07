@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+<title id="title">Bid price and ask price</title>
+<desc id="desc">A forex quote showing the bid price as the price a trader can sell at and the ask price as the price a trader can buy at.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#080B0A"/><stop offset="1" stop-color="#101715"/></linearGradient>
+  <style>
+    .eyebrow{font:700 14px Arial,sans-serif;letter-spacing:2px;fill:#00D2B1}
+    .heading{font:700 42px Arial,sans-serif;fill:#F5F8F7}
+    .sub{font:400 19px Arial,sans-serif;fill:#AAB6B2}
+    .label{font:700 24px Arial,sans-serif;fill:#F5F8F7}
+    .body{font:400 18px Arial,sans-serif;fill:#B7C2BE}
+    .small{font:400 15px Arial,sans-serif;fill:#96A49F}
+    .tag{font:700 13px Arial,sans-serif;letter-spacing:1.4px;fill:#00D2B1}
+    .number{font:700 46px Arial,sans-serif;fill:#F5F8F7}
+  </style>
+</defs>
+<rect width="1440" height="900" fill="url(#bg)"/>
+<circle cx="1240" cy="120" r="190" fill="#00D2B1" opacity=".035"/>
+<rect x="64" y="48" width="1312" height="804" rx="28" fill="#0B100F" stroke="#202B28"/>
+
+<text x="120" y="119" class="eyebrow">BID, ASK AND SPREAD</text>
+<text x="120" y="180" class="heading">Bid price vs ask price</text>
+<text x="120" y="220" class="sub">A broker quote usually shows two prices for the same currency pair.</text>
+
+<rect x="150" y="280" width="540" height="300" rx="24" fill="#101A17" stroke="#496158"/>
+<text x="205" y="340" class="tag">BID PRICE</text>
+<text x="205" y="415" class="number">1.0800</text>
+<rect x="205" y="450" width="205" height="44" rx="11" fill="#1B2D27"/>
+<text x="307" y="479" text-anchor="middle" class="tag">YOU SELL AT</text>
+<text x="205" y="535" class="body">The price you receive</text>
+<text x="205" y="560" class="body">when you sell the pair.</text>
+
+<rect x="750" y="280" width="540" height="300" rx="24" fill="#12352F" stroke="#00D2B1" stroke-width="1.5"/>
+<text x="805" y="340" class="tag">ASK PRICE</text>
+<text x="805" y="415" class="number">1.0802</text>
+<rect x="805" y="450" width="205" height="44" rx="11" fill="#17483E"/>
+<text x="907" y="479" text-anchor="middle" class="tag">YOU BUY AT</text>
+<text x="805" y="535" class="body">The price you pay</text>
+<text x="805" y="560" class="body">when you buy the pair.</text>
+
+<rect x="150" y="630" width="1140" height="150" rx="22" fill="#111C18" stroke="#263630"/>
+<text x="205" y="678" class="tag">EXAMPLE QUOTE — EUR/USD</text>
+<text x="205" y="730" class="label">Bid: 1.0800</text>
+<text x="560" y="730" class="label">Ask: 1.0802</text>
+<line x1="920" y1="665" x2="920" y2="750" stroke="#2A3933"/>
+<text x="970" y="700" class="label">Ask is higher</text>
+<text x="970" y="735" class="small">The gap is the spread.</text>
+</svg>

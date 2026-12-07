@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+<title id="title">Limit orders versus stop-entry orders</title>
+<desc id="desc">With EUR/USD at 1.0800, buy limit is below current price and waits for a fall to 1.0750. Buy stop is above current price and waits for a rise to 1.0850. Sell limit is above current price; sell stop is below current price.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080B0A"/><stop offset="1" stop-color="#101715"/></linearGradient>
+ <style>
+ .eyebrow{font:700 14px Arial,sans-serif;letter-spacing:2px;fill:#00D2B1}
+ .heading{font:700 42px Arial,sans-serif;fill:#F5F8F7}
+ .sub{font:400 19px Arial,sans-serif;fill:#AAB6B2}
+ .tag{font:700 13px Arial,sans-serif;letter-spacing:1.4px;fill:#00D2B1}
+ .title{font:700 26px Arial,sans-serif;fill:#F5F8F7}
+ .body{font:400 17px Arial,sans-serif;fill:#B7C2BE}
+ .small{font:400 14px Arial,sans-serif;fill:#96A49F}
+ .price{font:700 19px Arial,sans-serif;fill:#F5F8F7}
+ </style>
+</defs>
+<rect width="1440" height="900" fill="url(#bg)"/>
+<rect x="64" y="48" width="1312" height="804" rx="28" fill="#0B100F" stroke="#202B28"/>
+<text x="120" y="119" class="eyebrow">ORDERS: HOW TO ENTER AND LEAVE A TRADE</text>
+<text x="120" y="180" class="heading">Limit orders vs stop-entry orders</text>
+<text x="120" y="220" class="sub">Both wait for price. They wait in different directions.</text>
+
+<!-- current price line -->
+<rect x="120" y="258" width="1200" height="62" rx="14" fill="#111C18" stroke="#263630"/>
+<text x="155" y="297" class="tag">CURRENT EUR/USD PRICE</text>
+<text x="1260" y="299" text-anchor="end" class="price">1.0800</text>
+
+<!-- Four order cards -->
+<rect x="120" y="350" width="570" height="190" rx="20" fill="#101A17" stroke="#3B5149"/>
+<text x="155" y="393" class="tag">LIMIT ORDER</text>
+<text x="155" y="430" class="title">Buy limit</text>
+<text x="155" y="466" class="body">Buy if price falls to your chosen level.</text>
+<text x="155" y="510" class="price">1.0750</text>
+<path d="M280 502 H625" stroke="#00D2B1" stroke-width="3" stroke-linecap="round"/>
+<path d="M610 487 L625 502 L610 517" fill="none" stroke="#00D2B1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="120" y="565" class="small">Usually placed below the current market price.</text>
+
+<rect x="750" y="350" width="570" height="190" rx="20" fill="#12352F" stroke="#00D2B1"/>
+<text x="785" y="393" class="tag">STOP-ENTRY ORDER</text>
+<text x="785" y="430" class="title">Buy stop</text>
+<text x="785" y="466" class="body">Buy if price rises to your chosen level.</text>
+<text x="785" y="510" class="price">1.0850</text>
+<path d="M910 502 H1255" stroke="#00D2B1" stroke-width="3" stroke-linecap="round"/>
+<path d="M1240 487 L1255 502 L1240 517" fill="none" stroke="#00D2B1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="750" y="565" class="small">Usually placed above the current market price.</text>
+
+<rect x="120" y="610" width="570" height="155" rx="20" fill="#101A17" stroke="#3B5149"/>
+<text x="155" y="653" class="tag">LIMIT ORDER</text>
+<text x="155" y="690" class="title">Sell limit</text>
+<text x="155" y="728" class="body">Sell if price rises to your chosen level.</text>
+<text x="625" y="728" text-anchor="end" class="small">Above current price</text>
+
+<rect x="750" y="610" width="570" height="155" rx="20" fill="#101A17" stroke="#3B5149"/>
+<text x="785" y="653" class="tag">STOP-ENTRY ORDER</text>
+<text x="785" y="690" class="title">Sell stop</text>
+<text x="785" y="728" class="body">Sell if price falls to your chosen level.</text>
+<text x="1255" y="728" text-anchor="end" class="small">Below current price</text>
+
+<text x="720" y="812" text-anchor="middle" class="small">An order may not fill, or may fill at a different price if the market moves quickly.</text>
+</svg>

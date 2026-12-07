@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1080" viewBox="0 0 1400 1080" role="img" aria-labelledby="title desc">
+<title id="title">Seven common Forex trading mistakes</title>
+<desc id="desc">Seven common trading mistakes and simple ways to avoid them, based on the EARNRAVE Forex curriculum.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080B0A"/><stop offset="1" stop-color="#101715"/></linearGradient>
+<style>
+.eyebrow{font:700 14px Arial,sans-serif;letter-spacing:2px;fill:#00D2B1}
+.title{font:700 40px Arial,sans-serif;fill:#F5F8F7}
+.sub{font:400 17px Arial,sans-serif;fill:#AAB6B2}
+.num{font:700 14px Arial,sans-serif;fill:#06110E}
+.head{font:700 18px Arial,sans-serif;fill:#F2F6F4}
+.desc{font:400 15px Arial,sans-serif;fill:#B9C5C0}
+.foot{font:400 15px Arial,sans-serif;fill:#C5D0CC}
+</style></defs>
+<rect width="1400" height="1080" fill="url(#bg)"/>
+<rect x="48" y="36" width="1304" height="1008" rx="28" fill="#0B100F" stroke="#202B28"/>
+<text x="112" y="105" class="eyebrow">PHASE 4 · RISK &amp; DISCIPLINE</text>
+<text x="112" y="164" class="title">7 common trading mistakes</text>
+<text x="112" y="202" class="sub">Know the behaviour. Understand the risk. Follow your plan.</text>
+
+    <rect x="112" y="286" width="370" height="148" rx="16" fill="#111A16" stroke="#2B4037"/>
+    <circle cx="146" cy="320" r="18" fill="#00D2B1"/>
+    <text x="146" y="325" text-anchor="middle" class="num">1</text>
+    <text x="176" y="325" class="head">Keep trading after losses</text>
+    <text x="136" y="369" class="desc">Stop at your daily loss limit. Review before trading again.</text>
+    
+    <rect x="515" y="286" width="370" height="148" rx="16" fill="#111A16" stroke="#2B4037"/>
+    <circle cx="549" cy="320" r="18" fill="#00D2B1"/>
+    <text x="549" y="325" text-anchor="middle" class="num">2</text>
+    <text x="579" y="325" class="head">Trade without a stop loss</text>
+    <text x="539" y="369" class="desc">Set an exit level before you enter.</text>
+    
+    <rect x="918" y="286" width="370" height="148" rx="16" fill="#111A16" stroke="#2B4037"/>
+    <circle cx="952" cy="320" r="18" fill="#00D2B1"/>
+    <text x="952" y="325" text-anchor="middle" class="num">3</text>
+    <text x="982" y="325" class="head">Add to a losing trade</text>
+    <text x="942" y="369" class="desc">A losing position can grow into a much larger loss.</text>
+    
+    <rect x="112" y="466" width="370" height="148" rx="16" fill="#111A16" stroke="#2B4037"/>
+    <circle cx="146" cy="500" r="18" fill="#00D2B1"/>
+    <text x="146" y="505" text-anchor="middle" class="num">4</text>
+    <text x="176" y="505" class="head">Risk too much money</text>
+    <text x="136" y="549" class="desc">Set a risk limit that fits your situation.</text>
+    
+    <rect x="515" y="466" width="370" height="148" rx="16" fill="#111A16" stroke="#2B4037"/>
+    <circle cx="549" cy="500" r="18" fill="#00D2B1"/>
+    <text x="549" y="505" text-anchor="middle" class="num">5</text>
+    <text x="579" y="505" class="head">Revenge trade</text>
+    <text x="539" y="549" class="desc">Take a break. Do not trade to win money back.</text>
+    
+    <rect x="918" y="466" width="370" height="148" rx="16" fill="#111A16" stroke="#2B4037"/>
+    <circle cx="952" cy="500" r="18" fill="#00D2B1"/>
+    <text x="952" y="505" text-anchor="middle" class="num">6</text>
+    <text x="982" y="505" class="head">Choose a broker without checks</text>
+    <text x="942" y="549" class="desc">Check its legal name, regulator, fees and withdrawals.</text>
+    
+    <rect x="515" y="826" width="370" height="148" rx="16" fill="#111A16" stroke="#2B4037"/>
+    <circle cx="549" cy="860" r="18" fill="#00D2B1"/>
+    <text x="549" y="865" text-anchor="middle" class="num">7</text>
+    <text x="579" y="865" class="head">Expect quick or easy money</text>
+    <text x="539" y="909" class="desc">Test over many trades. Never borrow or use essential funds.</text>
+    
+<rect x="112" y="1000" width="1176" height="1" fill="#30423A"/>
+<text x="112" y="1027" class="foot">A stop loss cannot remove all risk. Never trade with money needed for rent, food, school or emergencies.</text>
+</svg>

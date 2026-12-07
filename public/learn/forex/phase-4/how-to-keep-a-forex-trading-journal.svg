@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1080" viewBox="0 0 1400 1080" role="img" aria-labelledby="title desc">
+<title id="title">How to keep a Forex trading journal</title>
+<desc id="desc">A trading journal template showing ten key details to record for every trade and four optional details that can help with review.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080B0A"/><stop offset="1" stop-color="#101715"/></linearGradient>
+<style>
+.eyebrow{font:700 14px Arial,sans-serif;letter-spacing:2px;fill:#00D2B1}
+.title{font:700 40px Arial,sans-serif;fill:#F5F8F7}
+.sub{font:400 17px Arial,sans-serif;fill:#AAB6B2}
+.num{font:700 13px Arial,sans-serif;fill:#06110E}
+.head{font:700 18px Arial,sans-serif;fill:#F2F6F4}
+.desc{font:400 14px Arial,sans-serif;fill:#B9C5C0}
+.label{font:700 14px Arial,sans-serif;fill:#00D2B1;letter-spacing:1px}
+.extra{font:600 14px Arial,sans-serif;fill:#DCE7E2}
+.foot{font:400 15px Arial,sans-serif;fill:#C5D0CC}
+</style></defs>
+<rect width="1400" height="1080" fill="url(#bg)"/>
+<rect x="48" y="36" width="1304" height="1008" rx="28" fill="#0B100F" stroke="#202B28"/>
+<text x="112" y="105" class="eyebrow">PHASE 4 · RISK &amp; DISCIPLINE</text>
+<text x="112" y="164" class="title">How to keep a trading journal</text>
+<text x="112" y="202" class="sub">Record every trade. Review what you did, why you did it, and whether you followed your plan.</text>
+
+    <rect x="112" y="280" width="550" height="104" rx="14" fill="#111A16" stroke="#2B4037"/>
+    <circle cx="142" cy="311" r="16" fill="#00D2B1"/>
+    <text x="142" y="316" text-anchor="middle" class="num">1</text>
+    <text x="172" y="315" class="head">Date</text>
+    <text x="172" y="347" class="desc">When did you take the trade?</text>
+    
+    <rect x="702" y="280" width="550" height="104" rx="14" fill="#111A16" stroke="#2B4037"/>
+    <circle cx="732" cy="311" r="16" fill="#00D2B1"/>
+    <text x="732" y="316" text-anchor="middle" class="num">2</text>
+    <text x="762" y="315" class="head">Currency pair</text>
+    <text x="762" y="347" class="desc">Example: EUR/USD</text>
+    
+    <rect x="112" y="406" width="550" height="104" rx="14" fill="#111A16" stroke="#2B4037"/>
+    <circle cx="142" cy="437" r="16" fill="#00D2B1"/>
+    <text x="142" y="442" text-anchor="middle" class="num">3</text>
+    <text x="172" y="441" class="head">Direction</text>
+    <text x="172" y="473" class="desc">Buy or sell</text>
+    
+    <rect x="702" y="406" width="550" height="104" rx="14" fill="#111A16" stroke="#2B4037"/>
+    <circle cx="732" cy="437" r="16" fill="#00D2B1"/>
+    <text x="732" y="442" text-anchor="middle" class="num">4</text>
+    <text x="762" y="441" class="head">Entry price</text>
+    <text x="762" y="473" class="desc">The price where you entered</text>
+    
+    <rect x="112" y="532" width="550" height="104" rx="14" fill="#111A16" stroke="#2B4037"/>
+    <circle cx="142" cy="563" r="16" fill="#00D2B1"/>
+    <text x="142" y="568" text-anchor="middle" class="num">5</text>
+    <text x="172" y="567" class="head">Stop-loss level</text>
+    <text x="172" y="599" class="desc">Your planned exit if price moves against you</text>
+    
+    <rect x="702" y="532" width="550" height="104" rx="14" fill="#111A16" stroke="#2B4037"/>
+    <circle cx="732" cy="563" r="16" fill="#00D2B1"/>
+    <text x="732" y="568" text-anchor="middle" class="num">6</text>
+    <text x="762" y="567" class="head">Take-profit level</text>
+    <text x="762" y="599" class="desc">Your planned target</text>
+    
+    <rect x="112" y="658" width="550" height="104" rx="14" fill="#111A16" stroke="#2B4037"/>
+    <circle cx="142" cy="689" r="16" fill="#00D2B1"/>
+    <text x="142" y="694" text-anchor="middle" class="num">7</text>
+    <text x="172" y="693" class="head">Trade size</text>
+    <text x="172" y="725" class="desc">Lot size or units</text>
+    
+    <rect x="702" y="658" width="550" height="104" rx="14" fill="#111A16" stroke="#2B4037"/>
+    <circle cx="732" cy="689" r="16" fill="#00D2B1"/>
+    <text x="732" y="694" text-anchor="middle" class="num">8</text>
+    <text x="762" y="693" class="head">Reason for entry</text>
+    <text x="762" y="725" class="desc">Which rules supported the trade?</text>
+    
+    <rect x="112" y="784" width="550" height="104" rx="14" fill="#111A16" stroke="#2B4037"/>
+    <circle cx="142" cy="815" r="16" fill="#00D2B1"/>
+    <text x="142" y="820" text-anchor="middle" class="num">9</text>
+    <text x="172" y="819" class="head">Result</text>
+    <text x="172" y="851" class="desc">Win, loss or break-even; include the amount</text>
+    
+    <rect x="702" y="784" width="550" height="104" rx="14" fill="#111A16" stroke="#2B4037"/>
+    <circle cx="732" cy="815" r="16" fill="#00D2B1"/>
+    <text x="732" y="820" text-anchor="middle" class="num">10</text>
+    <text x="762" y="819" class="head">Lesson</text>
+    <text x="762" y="851" class="desc">What did you learn?</text>
+    
+<text x="112" y="920" class="label">OPTIONAL DETAILS</text>
+<rect x="135" y="960" width="250" height="42" rx="12" fill="#14231E" stroke="#315348"/><text x="260" y="987" text-anchor="middle" class="extra">Market session</text><rect x="420" y="960" width="250" height="42" rx="12" fill="#14231E" stroke="#315348"/><text x="545" y="987" text-anchor="middle" class="extra">Important news</text><rect x="705" y="960" width="250" height="42" rx="12" fill="#14231E" stroke="#315348"/><text x="830" y="987" text-anchor="middle" class="extra">Spread</text><rect x="990" y="960" width="250" height="42" rx="12" fill="#14231E" stroke="#315348"/><text x="1115" y="987" text-anchor="middle" class="extra">Chart image</text>
+<rect x="112" y="1020" width="1176" height="1" fill="#30423A"/>
+<text x="112" y="1044" class="foot">A losing trade can still follow a good process. A winning trade can still break your rules.</text>
+</svg>

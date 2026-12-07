@@ -33,6 +33,10 @@ export default function ForexPhasePage() {
 
   const lessons = phase?.lessons ?? [];
   const activeLesson = lessons[selectedIndex];
+  const lessonIllustrations = activeLesson
+    ? activeLesson.illustrations ??
+      (activeLesson.illustration ? [activeLesson.illustration] : [])
+    : [];
 
   useEffect(() => {
     setSelectedAnswer(null);
@@ -175,19 +179,49 @@ export default function ForexPhasePage() {
               </section>
             )}
 
-            {activeLesson.illustration && (
-              <figure className={`mt-6 overflow-hidden rounded-2xl border p-3 sm:p-4 ${inner}`}>
-                <img src={activeLesson.illustration.src} alt={activeLesson.illustration.alt} className="mx-auto max-h-[420px] w-full rounded-xl object-contain" />
-                <figcaption className={`mt-3 text-center text-xs leading-5 ${muted}`}>{activeLesson.illustration.caption}</figcaption>
-              </figure>
-            )}
-
             <section className="mt-7">
               <div className="flex items-center gap-2 border-b border-[#00D2B1]/20 pb-3">
                 <BookOpen size={16} className="text-[#00D2B1]" />
                 <h3 className={`text-sm font-semibold ${headingText}`}>Lesson material</h3>
               </div>
-              <div className="mt-5 space-y-5">{activeLesson.points.map(renderPoint)}</div>
+              <div className="mt-5 space-y-6">
+                {activeLesson.points.map((point, pointIndex) => {
+                  const imagesForPoint = lessonIllustrations.filter((illustration) => {
+                    // Images without a position stay visible after the final lesson point.
+                    const position =
+                      illustration.afterPoint ?? activeLesson.points.length - 1;
+                    return position === pointIndex;
+                  });
+
+                  return (
+                    <div
+                      key={`${activeLesson.id}-content-${pointIndex}`}
+                      className="space-y-4"
+                    >
+                      {renderPoint(point, pointIndex)}
+
+                      {imagesForPoint.map((illustration, imageIndex) => (
+                        <figure
+                          key={`${activeLesson.id}-illustration-${pointIndex}-${imageIndex}`}
+                          className={`overflow-hidden rounded-2xl border p-3 sm:p-4 ${inner}`}
+                        >
+                          <img
+                            src={illustration.src}
+                            alt={illustration.alt}
+                            loading="lazy"
+                            className="mx-auto max-h-[420px] w-full rounded-xl object-contain"
+                          />
+                          {illustration.caption && (
+                            <figcaption className={`mt-3 text-center text-xs leading-5 ${muted}`}>
+                              {illustration.caption}
+                            </figcaption>
+                          )}
+                        </figure>
+                      ))}
+                    </div>
+                  );
+                })}
+              </div>
             </section>
 
             {activeLesson.keyTakeaway && (

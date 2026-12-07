@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+<title id="title">Four common Forex trading styles</title>
+<desc id="desc">Scalping seeks small price moves over a short time and needs close attention. Day trading opens and closes trades within the same day. Swing trading holds trades for several days or weeks. Position trading holds trades for a longer period and may study long-term economic and market conditions. No style is automatically more profitable.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080B0A"/><stop offset="1" stop-color="#101715"/></linearGradient>
+ <style>
+ .eyebrow{font:700 14px Arial,sans-serif;letter-spacing:2px;fill:#00D2B1}
+ .heading{font:700 42px Arial,sans-serif;fill:#F5F8F7}
+ .sub{font:400 18px Arial,sans-serif;fill:#AAB6B2}
+ .name{font:700 23px Arial,sans-serif;fill:#F5F8F7}
+ .time{font:700 14px Arial,sans-serif;fill:#00D2B1}
+ .desc{font:400 16px Arial,sans-serif;fill:#AAB6B2}
+ .foot{font:400 16px Arial,sans-serif;fill:#CBD5D1}
+ .axis{font:400 12px Arial,sans-serif;fill:#778780}
+ </style>
+</defs>
+<rect width="1440" height="900" fill="url(#bg)"/>
+<rect x="64" y="48" width="1312" height="804" rx="28" fill="#0B100F" stroke="#202B28"/>
+<text x="120" y="118" class="eyebrow">PHASE 4 · BUILD A TRADING PLAN</text>
+<text x="120" y="180" class="heading">Choose a trading style</text>
+<text x="120" y="220" class="sub">The main difference is how long a trade may stay open.</text>
+
+<!-- four style cards -->
+<rect x="120" y="280" width="285" height="420" rx="20" fill="#111A16" stroke="#2B4439"/>
+<text x="150" y="330" class="name">Scalping</text>
+<text x="150" y="360" class="time">VERY SHORT HOLDS</text>
+<text x="150" y="405" class="desc">Tries to take small price</text>
+<text x="150" y="429" class="desc">moves over a short time.</text>
+<text x="150" y="475" class="desc">Often needs close attention</text>
+<text x="150" y="499" class="desc">and quick decisions.</text>
+<!-- short mini chart -->
+<path d="M155 610 L185 590 L210 603 L235 565 L260 580 L285 548 L315 565 L350 530 L375 548" fill="none" stroke="#00D2B1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M155 630 H375" stroke="#30423A" stroke-width="1.5"/>
+<text x="155" y="655" class="axis">Short price moves</text>
+
+<rect x="425" y="280" width="285" height="420" rx="20" fill="#111A16" stroke="#2B4439"/>
+<text x="455" y="330" class="name">Day trading</text>
+<text x="455" y="360" class="time">WITHIN ONE DAY</text>
+<text x="455" y="405" class="desc">Opens and closes trades</text>
+<text x="455" y="429" class="desc">within the same day.</text>
+<text x="455" y="475" class="desc">Normally does not plan to</text>
+<text x="455" y="499" class="desc">hold a trade overnight.</text>
+<path d="M460 610 L490 590 L515 605 L540 560 L565 575 L590 545 L615 565 L640 535 L680 550" fill="none" stroke="#00D2B1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M460 630 H680" stroke="#30423A" stroke-width="1.5"/>
+<text x="460" y="655" class="axis">Entry and exit same day</text>
+
+<rect x="730" y="280" width="285" height="420" rx="20" fill="#111A16" stroke="#2B4439"/>
+<text x="760" y="330" class="name">Swing trading</text>
+<text x="760" y="360" class="time">DAYS OR WEEKS</text>
+<text x="760" y="405" class="desc">Holds trades for several</text>
+<text x="760" y="429" class="desc">days or weeks.</text>
+<text x="760" y="475" class="desc">Tries to benefit from a</text>
+<text x="760" y="499" class="desc">larger price move.</text>
+<path d="M765 610 L795 590 L820 605 L845 560 L870 575 L895 545 L920 565 L945 515 L985 530" fill="none" stroke="#00D2B1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M765 630 H985" stroke="#30423A" stroke-width="1.5"/>
+<text x="765" y="655" class="axis">Larger move over time</text>
+
+<rect x="1035" y="280" width="285" height="420" rx="20" fill="#111A16" stroke="#2B4439"/>
+<text x="1065" y="330" class="name">Position trading</text>
+<text x="1065" y="360" class="time">LONGER PERIODS</text>
+<text x="1065" y="405" class="desc">Holds trades for a longer</text>
+<text x="1065" y="429" class="desc">period.</text>
+<text x="1065" y="475" class="desc">May study long-term economic</text>
+<text x="1065" y="499" class="desc">and market conditions.</text>
+<path d="M1070 610 L1100 595 L1125 600 L1150 570 L1175 575 L1200 550 L1225 555 L1250 525 L1290 535" fill="none" stroke="#00D2B1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1070 630 H1290" stroke="#30423A" stroke-width="1.5"/>
+<text x="1070" y="655" class="axis">Longer market view</text>
+
+<rect x="120" y="735" width="1200" height="75" rx="15" fill="#122019" stroke="#315B4C"/>
+<text x="155" y="770" class="foot">Choose a style that fits your time, experience and ability to handle risk.</text>
+<text x="155" y="793" class="foot">No trading style is automatically more profitable than another.</text>
+</svg>

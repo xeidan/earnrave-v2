@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+<title id="title">Anatomy of a Forex candlestick</title>
+<desc id="desc">A bullish candlestick with the high and low marked at the wick tips, the open at the bottom of the body, and the close at the top of the body. The body shows the distance between open and close. The thin lines are wicks.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080B0A"/><stop offset="1" stop-color="#101715"/></linearGradient>
+ <style>
+ .eyebrow{font:700 14px Arial,sans-serif;letter-spacing:2px;fill:#00D2B1}
+ .heading{font:700 42px Arial,sans-serif;fill:#F5F8F7}
+ .sub{font:400 18px Arial,sans-serif;fill:#AAB6B2}
+ .label{font:700 17px Arial,sans-serif;fill:#F5F8F7}
+ .small{font:400 15px Arial,sans-serif;fill:#AAB6B2}
+ .tag{font:700 13px Arial,sans-serif;letter-spacing:1.2px;fill:#00D2B1}
+ </style>
+</defs>
+<rect width="1440" height="900" fill="url(#bg)"/>
+<rect x="64" y="48" width="1312" height="804" rx="28" fill="#0B100F" stroke="#202B28"/>
+<text x="120" y="118" class="eyebrow">READING CANDLESTICKS</text>
+<text x="120" y="180" class="heading">Anatomy of a candlestick</text>
+<text x="120" y="220" class="sub">One candle shows four prices during one chart period.</text>
+
+<!-- chart panel -->
+<rect x="120" y="270" width="1200" height="500" rx="22" fill="#0E1512" stroke="#2A3932"/>
+<path d="M180 350 H1260 M180 450 H1260 M180 550 H1260 M180 650 H1260" stroke="#26342E" stroke-width="1" stroke-dasharray="5 8"/>
+<text x="220" y="330" class="tag">PRICE MOVEMENT</text>
+
+<!-- candle -->
+<line x1="720" y1="350" x2="720" y2="680" stroke="#00D2B1" stroke-width="10" stroke-linecap="round"/>
+<rect x="660" y="445" width="120" height="160" rx="5" fill="#00D2B1" stroke="#66E7D0" stroke-width="2"/>
+
+<!-- callouts left -->
+<text x="300" y="365" class="label">HIGH</text>
+<text x="300" y="391" class="small">Highest price reached</text>
+<path d="M490 375 H620 L705 350" fill="none" stroke="#00D2B1" stroke-width="2"/>
+<circle cx="720" cy="350" r="6" fill="#00D2B1"/>
+
+<text x="300" y="485" class="label">CLOSE</text>
+<text x="300" y="511" class="small">Price at the end of the period</text>
+<path d="M520 495 H610 L650 445" fill="none" stroke="#00D2B1" stroke-width="2"/>
+<circle cx="660" cy="445" r="6" fill="#00D2B1"/>
+
+<!-- callouts right -->
+<text x="900" y="565" class="label">OPEN</text>
+<text x="900" y="591" class="small">Price at the start of the period</text>
+<path d="M885 575 H820 L790 605" fill="none" stroke="#00D2B1" stroke-width="2"/>
+<circle cx="780" cy="605" r="6" fill="#00D2B1"/>
+
+<text x="900" y="690" class="label">LOW</text>
+<text x="900" y="716" class="small">Lowest price reached</text>
+<path d="M875 700 H810 L735 680" fill="none" stroke="#00D2B1" stroke-width="2"/>
+<circle cx="720" cy="680" r="6" fill="#00D2B1"/>
+
+<!-- body and wick notes -->
+<path d="M650 525 H570 V555 H390" fill="none" stroke="#52665E" stroke-width="1.5"/>
+<text x="260" y="575" class="label">BODY</text>
+<text x="260" y="600" class="small">The thick part between</text>
+<text x="260" y="622" class="small">the open and close</text>
+
+<path d="M790 390 H850 V350 H1040" fill="none" stroke="#52665E" stroke-width="1.5"/>
+<text x="1060" y="345" class="label">WICK</text>
+<text x="1060" y="370" class="small">The thin line above</text>
+<text x="1060" y="392" class="small">or below the body</text>
+
+<rect x="180" y="735" width="1080" height="1" fill="#26342E"/>
+<text x="720" y="752" text-anchor="middle" class="small">This example is bullish: the close is higher than the open.</text>
+</svg>

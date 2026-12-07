@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+<title id="title">The spread is a trading cost</title>
+<desc id="desc">An example showing EUR/USD bid at 1.0800 and ask at 1.0802. The difference is 0.0002, equal to 2 pips for this pair. A buy starts at the higher ask and a sell starts at the lower bid.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#080B0A"/><stop offset="1" stop-color="#101715"/></linearGradient>
+  <style>
+    .eyebrow{font:700 14px Arial,sans-serif;letter-spacing:2px;fill:#00D2B1}
+    .heading{font:700 42px Arial,sans-serif;fill:#F5F8F7}
+    .sub{font:400 19px Arial,sans-serif;fill:#AAB6B2}
+    .label{font:700 23px Arial,sans-serif;fill:#F5F8F7}
+    .body{font:400 18px Arial,sans-serif;fill:#B7C2BE}
+    .small{font:400 15px Arial,sans-serif;fill:#96A49F}
+    .tag{font:700 13px Arial,sans-serif;letter-spacing:1.4px;fill:#00D2B1}
+    .number{font:700 36px Arial,sans-serif;fill:#F5F8F7}
+  </style>
+</defs>
+<rect width="1440" height="900" fill="url(#bg)"/>
+<circle cx="1240" cy="120" r="190" fill="#00D2B1" opacity=".035"/>
+<rect x="64" y="48" width="1312" height="804" rx="28" fill="#0B100F" stroke="#202B28"/>
+
+<text x="120" y="119" class="eyebrow">BID, ASK AND SPREAD</text>
+<text x="120" y="180" class="heading">The spread is a trading cost</text>
+<text x="120" y="220" class="sub">It is the difference between the ask price and the bid price.</text>
+
+<rect x="150" y="275" width="1140" height="280" rx="24" fill="#101A17" stroke="#263630"/>
+<text x="205" y="325" class="tag">EUR/USD EXAMPLE</text>
+<text x="255" y="405" class="number">BID  1.0800</text>
+<text x="850" y="405" class="number">ASK  1.0802</text>
+<path d="M560 390 H790 M775 375 L790 390 L775 405" fill="none" stroke="#00D2B1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="490" y="455" width="460" height="62" rx="14" fill="#12352F" stroke="#00D2B1"/>
+<text x="720" y="495" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#F5F8F7">SPREAD = 0.0002 = 2 PIPS</text>
+
+<rect x="150" y="595" width="535" height="190" rx="22" fill="#101A17" stroke="#263630"/>
+<text x="205" y="645" class="tag">WHEN YOU BUY</text>
+<text x="205" y="700" class="label">You enter near the ask.</text>
+<text x="205" y="742" class="body">You pay the higher price.</text>
+
+<rect x="755" y="595" width="535" height="190" rx="22" fill="#101A17" stroke="#263630"/>
+<text x="810" y="645" class="tag">WHEN YOU SELL</text>
+<text x="810" y="700" class="label">You enter near the bid.</text>
+<text x="810" y="742" class="body">You receive the lower price.</text>
+<text x="205" y="815" class="small">Spreads can widen. Commission, overnight financing and other fees may also apply.</text>
+</svg>

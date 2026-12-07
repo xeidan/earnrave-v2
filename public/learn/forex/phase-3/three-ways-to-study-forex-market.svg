@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+<title id="title">Three ways to study the Forex market</title>
+<desc id="desc">Technical analysis studies price charts. Fundamental analysis studies economic and world information. Sentiment analysis studies the general mood and views of traders. None can predict the future with certainty.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080B0A"/><stop offset="1" stop-color="#101715"/></linearGradient>
+ <style>
+ .eyebrow{font:700 14px Arial,sans-serif;letter-spacing:2px;fill:#00D2B1}
+ .heading{font:700 40px Arial,sans-serif;fill:#F5F8F7}
+ .sub{font:400 18px Arial,sans-serif;fill:#AAB6B2}
+ .tag{font:700 13px Arial,sans-serif;letter-spacing:1.2px;fill:#00D2B1}
+ .name{font:700 25px Arial,sans-serif;fill:#F5F8F7}
+ .body{font:400 17px Arial,sans-serif;fill:#B7C2BE}
+ .small{font:400 14px Arial,sans-serif;fill:#96A49F}
+ </style>
+</defs>
+<rect width="1440" height="900" fill="url(#bg)"/>
+<rect x="64" y="48" width="1312" height="804" rx="28" fill="#0B100F" stroke="#202B28"/>
+<text x="120" y="118" class="eyebrow">THREE WAYS TO STUDY THE MARKET</text>
+<text x="120" y="180" class="heading">Three ways to analyse Forex</text>
+<text x="120" y="220" class="sub">Each method looks at the market from a different angle.</text>
+
+<!-- technical card -->
+<rect x="120" y="285" width="370" height="390" rx="22" fill="#111A17" stroke="#33463F"/>
+<rect x="155" y="320" width="300" height="145" rx="14" fill="#0A100E" stroke="#263A32"/>
+<path d="M180 420 L220 395 L255 410 L295 365 L335 380 L380 340 L425 355" fill="none" stroke="#00D2B1" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M180 435 H425" stroke="#33463F" stroke-width="1"/>
+<text x="155" y="510" class="tag">01 · PRICE CHARTS</text>
+<text x="155" y="550" class="name">Technical analysis</text>
+<text x="155" y="590" class="body">Study price movement, trends,</text>
+<text x="155" y="617" class="body">support, resistance and patterns.</text>
+<text x="155" y="647" class="small">Charts show possible setups, not certainty.</text>
+
+<!-- fundamental card -->
+<rect x="535" y="285" width="370" height="390" rx="22" fill="#111A17" stroke="#33463F"/>
+<rect x="570" y="320" width="300" height="145" rx="14" fill="#0A100E" stroke="#263A32"/>
+<circle cx="720" cy="390" r="47" fill="#12352F" stroke="#00D2B1" stroke-width="2"/>
+<path d="M720 355 V425 M685 390 H755 M695 365 L745 415 M745 365 L695 415" stroke="#00D2B1" stroke-width="2" opacity=".85"/>
+<text x="570" y="510" class="tag">02 · ECONOMY AND EVENTS</text>
+<text x="570" y="550" class="name">Fundamental analysis</text>
+<text x="570" y="590" class="body">Study interest rates, inflation, jobs,</text>
+<text x="570" y="617" class="body">growth and central-bank decisions.</text>
+<text x="570" y="647" class="small">News can move prices in either direction.</text>
+
+<!-- sentiment card -->
+<rect x="950" y="285" width="370" height="390" rx="22" fill="#111A17" stroke="#33463F"/>
+<rect x="985" y="320" width="300" height="145" rx="14" fill="#0A100E" stroke="#263A32"/>
+<circle cx="1080" cy="392" r="25" fill="#12352F" stroke="#00D2B1"/>
+<circle cx="1190" cy="392" r="25" fill="#12352F" stroke="#00D2B1"/>
+<path d="M1068 392 L1077 401 L1094 380 M1178 392 L1187 401 L1204 380" fill="none" stroke="#00D2B1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1108 392 H1160" stroke="#52665E" stroke-width="2" stroke-dasharray="5 6"/>
+<text x="985" y="510" class="tag">03 · TRADER MOOD</text>
+<text x="985" y="550" class="name">Sentiment analysis</text>
+<text x="985" y="590" class="body">Study whether traders are mostly</text>
+<text x="985" y="617" class="body">bullish or bearish about a market.</text>
+<text x="985" y="647" class="small">Crowd opinion does not guarantee direction.</text>
+
+<rect x="120" y="715" width="1200" height="90" rx="18" fill="#12352F" stroke="#00D2B1"/>
+<text x="720" y="752" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#F5F8F7">No single method can predict the future with certainty.</text>
+<text x="720" y="781" text-anchor="middle" class="small">Some traders use one method. Others combine two or three with a clear risk plan.</text>
+</svg>

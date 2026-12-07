@@ -1,5 +1,5 @@
 import { PhaseTrackView } from "../PhaseTrackView";
-import { CRYPTO_PHASES } from "../tracksData";
+import { CRYPTO_PHASES } from "../crypto-curriculum";
 
 export default function CryptoLearnPage() {
   return (

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+<title id="title">Demo account money versus real money</title>
+<desc id="desc">A comparison showing that a demo account uses virtual funds for practice, while a live account uses real money and can create real gains or losses.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#080B0A"/><stop offset="1" stop-color="#101715"/></linearGradient>
+  <style>
+    .eyebrow{font:700 14px Arial,sans-serif;letter-spacing:2px;fill:#00D2B1}
+    .heading{font:700 42px Arial,sans-serif;fill:#F5F8F7}
+    .sub{font:400 19px Arial,sans-serif;fill:#AAB6B2}
+    .title{font:700 28px Arial,sans-serif;fill:#F5F8F7}
+    .body{font:400 18px Arial,sans-serif;fill:#C0CBC7}
+    .small{font:400 15px Arial,sans-serif;fill:#96A49F}
+    .label{font:700 13px Arial,sans-serif;letter-spacing:1.5px;fill:#00D2B1}
+  </style>
+</defs>
+<rect width="1440" height="900" fill="url(#bg)"/>
+<circle cx="1260" cy="120" r="190" fill="#00D2B1" opacity=".035"/>
+<rect x="64" y="48" width="1312" height="804" rx="28" fill="#0B100F" stroke="#202B28" stroke-width="1.5"/>
+
+<text x="120" y="119" class="eyebrow">UNDERSTAND THE RISK</text>
+<text x="120" y="180" class="heading">Demo account vs live account</text>
+<text x="120" y="220" class="sub">Both can help you learn the platform. Only one puts real money at risk.</text>
+
+<!-- Demo panel -->
+<rect x="112" y="278" width="574" height="410" rx="22" fill="#101A17" stroke="#00D2B1" stroke-width="1.5"/>
+<rect x="148" y="314" width="160" height="32" rx="16" fill="#00D2B1" opacity=".15"/>
+<text x="228" y="335" text-anchor="middle" class="label">PRACTICE</text>
+<text x="148" y="394" class="title">Demo account</text>
+<text x="148" y="430" class="body">Uses virtual funds</text>
+
+<!-- Demo wallet illustration -->
+<rect x="148" y="468" width="210" height="112" rx="15" fill="#142A24" stroke="#00D2B1" stroke-width="2"/>
+<path d="M148 490 Q148 480 160 480 H346 Q358 480 358 492 V508 H148 Z" fill="#00D2B1" opacity=".18"/>
+<rect x="300" y="520" width="58" height="37" rx="8" fill="#00D2B1" opacity=".2" stroke="#00D2B1"/>
+<circle cx="329" cy="538" r="5" fill="#00D2B1"/>
+<text x="174" y="544" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#00D2B1">₦</text>
+<text x="148" y="620" class="small">Pretend balance</text>
+
+<g class="body">
+  <circle cx="408" cy="478" r="5" fill="#00D2B1"/><text x="426" y="484">Practise without risking</text><text x="426" y="508">your own money.</text>
+  <circle cx="408" cy="548" r="5" fill="#00D2B1"/><text x="426" y="554">Learn how orders and</text><text x="426" y="578">charts work.</text>
+  <circle cx="408" cy="618" r="5" fill="#00D2B1"/><text x="426" y="624">Demo results do not prove</text><text x="426" y="648">future live results.</text>
+</g>
+
+<!-- Live panel -->
+<rect x="754" y="278" width="574" height="410" rx="22" fill="#101A17" stroke="#34433D" stroke-width="1.5"/>
+<rect x="790" y="314" width="160" height="32" rx="16" fill="#34433D" opacity=".55"/>
+<text x="870" y="335" text-anchor="middle" class="label" fill="#D6E0DC">REAL TRADING</text>
+<text x="790" y="394" class="title">Live account</text>
+<text x="790" y="430" class="body">Uses real money</text>
+
+<!-- Live wallet illustration -->
+<rect x="790" y="468" width="210" height="112" rx="15" fill="#17211D" stroke="#66776F" stroke-width="2"/>
+<path d="M790 490 Q790 480 802 480 H988 Q1000 480 1000 492 V508 H790 Z" fill="#8A9A92" opacity=".15"/>
+<rect x="942" y="520" width="58" height="37" rx="8" fill="#8A9A92" opacity=".16" stroke="#A8B6AF"/>
+<circle cx="971" cy="538" r="5" fill="#C2CEC8"/>
+<text x="816" y="544" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#D5E0DA">₦</text>
+<text x="790" y="620" class="small">Real balance</text>
+
+<g class="body">
+  <circle cx="1050" cy="478" r="5" fill="#00D2B1"/><text x="1068" y="484">Your money is at risk.</text>
+  <circle cx="1050" cy="548" r="5" fill="#00D2B1"/><text x="1068" y="554">You can make a gain</text><text x="1068" y="578">or a loss.</text>
+  <circle cx="1050" cy="618" r="5" fill="#00D2B1"/><text x="1068" y="624">Losses can affect your</text><text x="1068" y="648">real finances.</text>
+</g>
+
+<!-- Bottom warning -->
+<rect x="112" y="724" width="1216" height="76" rx="16" fill="#111C18" stroke="#263630"/>
+<circle cx="153" cy="762" r="15" fill="#00D2B1" opacity=".18"/>
+<path d="M153 751 L153 763 M153 771 V772" stroke="#00D2B1" stroke-width="3" stroke-linecap="round"/>
+<text x="185" y="756" class="body">Learn on demo first.</text>
+<text x="185" y="781" class="small">Do not use money needed for rent, food, school, medical care or emergencies to trade.</text>
+</svg>

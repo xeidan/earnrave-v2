@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+<title id="title">Set a SMART trading goal</title>
+<desc id="desc">Five steps for a SMART trading goal: Specific, Measurable, Achievable, Relevant and Time-bound. A sample goal is to practise one tested setup on a demo account for four weeks, record every trade and review results every Friday.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080B0A"/><stop offset="1" stop-color="#101715"/></linearGradient>
+ <style>
+ .eyebrow{font:700 14px Arial,sans-serif;letter-spacing:2px;fill:#00D2B1}
+ .heading{font:700 42px Arial,sans-serif;fill:#F5F8F7}
+ .sub{font:400 18px Arial,sans-serif;fill:#AAB6B2}
+ .letter{font:700 34px Arial,sans-serif;fill:#00D2B1}
+ .word{font:700 17px Arial,sans-serif;fill:#F5F8F7}
+ .desc{font:400 14px Arial,sans-serif;fill:#AAB6B2}
+ .smallhead{font:700 13px Arial,sans-serif;letter-spacing:1.5px;fill:#00D2B1}
+ .example{font:400 18px Arial,sans-serif;fill:#EAF0ED}
+ .muted{font:400 15px Arial,sans-serif;fill:#AAB6B2}
+ </style>
+</defs>
+<rect width="1440" height="900" fill="url(#bg)"/>
+<rect x="64" y="48" width="1312" height="804" rx="28" fill="#0B100F" stroke="#202B28"/>
+<text x="120" y="118" class="eyebrow">PHASE 4 · BUILD A TRADING PLAN</text>
+<text x="120" y="180" class="heading">Set a SMART trading goal</text>
+<text x="120" y="220" class="sub">Turn a broad wish into a clear plan you can follow and review.</text>
+
+<!-- five cards -->
+<g>
+ <rect x="120" y="280" width="220" height="220" rx="18" fill="#111A16" stroke="#315B4C"/>
+ <text x="150" y="350" class="letter">S</text><text x="150" y="390" class="word">Specific</text>
+ <text x="150" y="425" class="desc">What exactly will</text><text x="150" y="447" class="desc">you do?</text>
+
+ <rect x="365" y="280" width="220" height="220" rx="18" fill="#111A16" stroke="#315B4C"/>
+ <text x="395" y="350" class="letter">M</text><text x="395" y="390" class="word">Measurable</text>
+ <text x="395" y="425" class="desc">How will you check</text><text x="395" y="447" class="desc">your progress?</text>
+
+ <rect x="610" y="280" width="220" height="220" rx="18" fill="#111A16" stroke="#315B4C"/>
+ <text x="640" y="350" class="letter">A</text><text x="640" y="390" class="word">Achievable</text>
+ <text x="640" y="425" class="desc">Is it possible for</text><text x="640" y="447" class="desc">you to do?</text>
+
+ <rect x="855" y="280" width="220" height="220" rx="18" fill="#111A16" stroke="#315B4C"/>
+ <text x="885" y="350" class="letter">R</text><text x="885" y="390" class="word">Relevant</text>
+ <text x="885" y="425" class="desc">Does it support</text><text x="885" y="447" class="desc">your real aim?</text>
+
+ <rect x="1100" y="280" width="220" height="220" rx="18" fill="#111A16" stroke="#315B4C"/>
+ <text x="1130" y="350" class="letter">T</text><text x="1130" y="390" class="word">Time-bound</text>
+ <text x="1130" y="425" class="desc">When will you</text><text x="1130" y="447" class="desc">complete it?</text>
+</g>
+
+<!-- weak goal -->
+<rect x="120" y="545" width="500" height="112" rx="16" fill="#191412" stroke="#68463D"/>
+<text x="155" y="580" class="smallhead" fill="#F08A72">WEAK GOAL</text>
+<text x="155" y="620" class="example">“I want to become rich from Forex.”</text>
+<text x="155" y="642" class="muted">Too broad. No clear action or deadline.</text>
+
+<!-- improved goal -->
+<rect x="650" y="545" width="670" height="235" rx="16" fill="#101B16" stroke="#315B4C" stroke-width="2"/>
+<text x="690" y="585" class="smallhead">BETTER GOAL · FOUR WEEKS</text>
+<text x="690" y="630" class="example">Practise one tested setup on a demo account.</text>
+<text x="690" y="662" class="example">Record every trade.</text>
+<text x="690" y="694" class="example">Review the results every Friday.</text>
+<rect x="690" y="720" width="590" height="1" fill="#30453B"/>
+<text x="690" y="750" class="muted">Clear actions, progress checks and a set time period.</text>
+
+<text x="120" y="735" class="smallhead">REMEMBER</text>
+<text x="120" y="770" class="muted">A goal should guide your actions. It does not promise trading profit.</text>
+</svg>

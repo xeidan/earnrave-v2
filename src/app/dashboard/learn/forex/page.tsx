@@ -1,5 +1,5 @@
 import { PhaseTrackView } from "../PhaseTrackView";
-import { FOREX_PHASES, FOREX_RESOURCES } from "../tracksData";
+import { FOREX_PHASES, FOREX_RESOURCES } from "../forex-curriculum";
 
 export default function ForexLearnPage() {
   return (

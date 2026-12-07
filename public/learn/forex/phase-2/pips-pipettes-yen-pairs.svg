@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+<title id="title">Pips, pipettes and yen pairs</title>
+<desc id="desc">A comparison showing that many non-yen pairs use 0.0001 for one pip, many yen pairs use 0.01 for one pip, and a pipette is one tenth of a pip.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#080B0A"/><stop offset="1" stop-color="#101715"/></linearGradient>
+  <style>
+    .eyebrow{font:700 14px Arial,sans-serif;letter-spacing:2px;fill:#00D2B1}
+    .heading{font:700 42px Arial,sans-serif;fill:#F5F8F7}
+    .sub{font:400 19px Arial,sans-serif;fill:#AAB6B2}
+    .label{font:700 22px Arial,sans-serif;fill:#F5F8F7}
+    .body{font:400 18px Arial,sans-serif;fill:#B7C2BE}
+    .small{font:400 15px Arial,sans-serif;fill:#96A49F}
+    .tag{font:700 13px Arial,sans-serif;letter-spacing:1.4px;fill:#00D2B1}
+    .number{font:700 31px Arial,sans-serif;fill:#F5F8F7}
+  </style>
+</defs>
+<rect width="1440" height="900" fill="url(#bg)"/>
+<circle cx="1240" cy="120" r="190" fill="#00D2B1" opacity=".035"/>
+<rect x="64" y="48" width="1312" height="804" rx="28" fill="#0B100F" stroke="#202B28"/>
+
+<text x="120" y="119" class="eyebrow">PIPS AND PRICE MOVEMENT</text>
+<text x="120" y="180" class="heading">Pips, pipettes and yen pairs</text>
+<text x="120" y="220" class="sub">The pip size depends on the currency pair.</text>
+
+<rect x="130" y="280" width="560" height="250" rx="22" fill="#101A17" stroke="#263630"/>
+<text x="180" y="330" class="tag">MANY CURRENCY PAIRS</text>
+<text x="180" y="390" class="label">EUR/USD</text>
+<text x="180" y="450" class="number">1.0800 → 1.0801</text>
+<rect x="180" y="475" width="205" height="34" rx="9" fill="#12352F"/>
+<text x="282" y="498" text-anchor="middle" class="tag">1 PIP = 0.0001</text>
+
+<rect x="750" y="280" width="560" height="250" rx="22" fill="#101A17" stroke="#263630"/>
+<text x="800" y="330" class="tag">MANY YEN PAIRS</text>
+<text x="800" y="390" class="label">USD/JPY</text>
+<text x="800" y="450" class="number">150.20 → 150.21</text>
+<rect x="800" y="475" width="205" height="34" rx="9" fill="#12352F"/>
+<text x="902" y="498" text-anchor="middle" class="tag">1 PIP = 0.01</text>
+
+<rect x="130" y="575" width="1180" height="215" rx="22" fill="#111C18" stroke="#263630"/>
+<text x="180" y="625" class="tag">WHAT IS A PIPETTE?</text>
+<text x="180" y="680" class="label">A pipette is one tenth of a pip.</text>
+<text x="180" y="728" class="body">EUR/USD: 1.08000 → 1.08001 = 1 pipette</text>
+<text x="180" y="760" class="body">EUR/USD: 1.08000 → 1.08010 = 1 full pip</text>
+<line x1="825" y1="640" x2="825" y2="755" stroke="#2A3933"/>
+<text x="880" y="682" class="label">Remember</text>
+<text x="880" y="724" class="body">A pip measures price movement.</text>
+<text x="880" y="754" class="small">It does not tell you the cash value of a trade.</text>
+</svg>

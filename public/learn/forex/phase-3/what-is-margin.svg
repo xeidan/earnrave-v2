@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+<title id="title">What is margin in Forex?</title>
+<desc id="desc">Margin is money set aside by a broker to support an open leveraged trade. The example shows a 10,000 dollar position with 100 to 1 leverage requiring about 100 dollars of margin. It also explains free margin as equity not being used for margin.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080B0A"/><stop offset="1" stop-color="#101715"/></linearGradient>
+ <style>
+ .eyebrow{font:700 14px Arial,sans-serif;letter-spacing:2px;fill:#00D2B1}
+ .heading{font:700 42px Arial,sans-serif;fill:#F5F8F7}
+ .sub{font:400 18px Arial,sans-serif;fill:#AAB6B2}
+ .tag{font:700 13px Arial,sans-serif;letter-spacing:1.4px;fill:#00D2B1}
+ .big{font:700 34px Arial,sans-serif;fill:#F5F8F7}
+ .mid{font:700 22px Arial,sans-serif;fill:#F5F8F7}
+ .body{font:400 17px Arial,sans-serif;fill:#B7C2BE}
+ .small{font:400 14px Arial,sans-serif;fill:#96A49F}
+ </style>
+</defs>
+<rect width="1440" height="900" fill="url(#bg)"/>
+<rect x="64" y="48" width="1312" height="804" rx="28" fill="#0B100F" stroke="#202B28"/>
+<text x="120" y="118" class="eyebrow">LOT SIZE, LEVERAGE AND MARGIN</text>
+<text x="120" y="180" class="heading">What is margin?</text>
+<text x="120" y="220" class="sub">Margin is money your broker sets aside while a leveraged trade is open.</text>
+
+<rect x="120" y="270" width="1200" height="145" rx="22" fill="#111A17" stroke="#33463F"/>
+<text x="165" y="313" class="tag">SIMPLE EXAMPLE · 100:1 LEVERAGE</text>
+<text x="165" y="366" class="big">$10,000 position</text>
+<path d="M640 350 H785" stroke="#00D2B1" stroke-width="3" stroke-linecap="round"/>
+<path d="M775 340 L788 350 L775 360" fill="none" stroke="#00D2B1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="840" y="366" class="big">$100 margin</text>
+<text x="165" y="395" class="small">Value of the trade</text>
+<text x="840" y="395" class="small">Money set aside to support it</text>
+
+<text x="120" y="485" class="tag">ACCOUNT EQUITY AND FREE MARGIN</text>
+<rect x="120" y="510" width="1200" height="190" rx="22" fill="#101A17" stroke="#26352F"/>
+<text x="165" y="558" class="mid">Your account equity</text>
+<text x="1260" y="558" text-anchor="end" class="small">Example: $500</text>
+<rect x="165" y="585" width="1050" height="34" rx="9" fill="#26332E"/>
+<rect x="165" y="585" width="210" height="34" rx="9" fill="#00D2B1"/>
+<text x="270" y="608" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#07110E">Margin $100</text>
+<text x="795" y="608" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#D7E0DC">Free margin $400</text>
+<text x="165" y="658" class="body">Used margin: equity committed to support open trades.</text>
+<text x="165" y="683" class="body">Free margin: equity not currently being used as margin.</text>
+
+<rect x="120" y="735" width="1200" height="75" rx="18" fill="#251715" stroke="#6A3732"/>
+<text x="165" y="779" class="mid">Margin is not a fee, but it is still your money at risk.</text>
+<text x="720" y="835" text-anchor="middle" class="small">Illustrative figures only. Broker margin rules and calculations can differ.</text>
+</svg>

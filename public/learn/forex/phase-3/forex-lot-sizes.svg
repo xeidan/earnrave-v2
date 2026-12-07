@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+<title id="title">Forex lot sizes</title>
+<desc id="desc">A comparison of common Forex contract sizes: one standard lot is often 100,000 units of the base currency, one mini lot is often 10,000 units, and one micro lot is often 1,000 units. These are common examples; check broker contract details.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080B0A"/><stop offset="1" stop-color="#101715"/></linearGradient>
+ <style>
+ .eyebrow{font:700 14px Arial,sans-serif;letter-spacing:2px;fill:#00D2B1}
+ .heading{font:700 42px Arial,sans-serif;fill:#F5F8F7}
+ .sub{font:400 19px Arial,sans-serif;fill:#AAB6B2}
+ .tag{font:700 13px Arial,sans-serif;letter-spacing:1.5px;fill:#00D2B1}
+ .title{font:700 25px Arial,sans-serif;fill:#F5F8F7}
+ .amount{font:700 30px Arial,sans-serif;fill:#F5F8F7}
+ .body{font:400 17px Arial,sans-serif;fill:#B7C2BE}
+ .small{font:400 14px Arial,sans-serif;fill:#96A49F}
+ </style>
+</defs>
+<rect width="1440" height="900" fill="url(#bg)"/>
+<rect x="64" y="48" width="1312" height="804" rx="28" fill="#0B100F" stroke="#202B28"/>
+<text x="120" y="119" class="eyebrow">LOT SIZE, LEVERAGE AND MARGIN</text>
+<text x="120" y="180" class="heading">What is a lot size?</text>
+<text x="120" y="220" class="sub">A lot measures how much of a currency you trade.</text>
+
+<!-- standard lot -->
+<rect x="120" y="285" width="1200" height="135" rx="22" fill="#12352F" stroke="#00D2B1" stroke-width="1.5"/>
+<text x="165" y="330" class="tag">STANDARD LOT</text>
+<text x="165" y="378" class="title">1.00 lot</text>
+<text x="1260" y="378" text-anchor="end" class="amount">100,000 units</text>
+<rect x="165" y="395" width="1050" height="8" rx="4" fill="#00D2B1"/>
+
+<!-- mini lot -->
+<rect x="120" y="450" width="1200" height="135" rx="22" fill="#101A17" stroke="#3B5149"/>
+<text x="165" y="495" class="tag">MINI LOT</text>
+<text x="165" y="543" class="title">0.10 lot</text>
+<text x="1260" y="543" text-anchor="end" class="amount">10,000 units</text>
+<rect x="165" y="560" width="105" height="8" rx="4" fill="#00D2B1"/>
+
+<!-- micro lot -->
+<rect x="120" y="615" width="1200" height="135" rx="22" fill="#101A17" stroke="#3B5149"/>
+<text x="165" y="660" class="tag">MICRO LOT</text>
+<text x="165" y="708" class="title">0.01 lot</text>
+<text x="1260" y="708" text-anchor="end" class="amount">1,000 units</text>
+<rect x="165" y="725" width="11" height="8" rx="4" fill="#00D2B1"/>
+
+<text x="720" y="800" text-anchor="middle" class="small">Example for many standard Forex contracts. Lot sizes can differ. Check the broker's contract details.</text>
+</svg>

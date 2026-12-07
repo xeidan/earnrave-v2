@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+<title id="title">How leverage works in Forex</title>
+<desc id="desc">A simple example of 100 to 1 leverage. A trader uses about 100 dollars as margin to control a position worth 10,000 dollars. Leverage increases both gains and losses and does not make a trade safer.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080B0A"/><stop offset="1" stop-color="#101715"/></linearGradient>
+ <style>
+ .eyebrow{font:700 14px Arial,sans-serif;letter-spacing:2px;fill:#00D2B1}
+ .heading{font:700 42px Arial,sans-serif;fill:#F5F8F7}
+ .sub{font:400 19px Arial,sans-serif;fill:#AAB6B2}
+ .tag{font:700 14px Arial,sans-serif;letter-spacing:1.4px;fill:#00D2B1}
+ .big{font:700 38px Arial,sans-serif;fill:#F5F8F7}
+ .mid{font:700 24px Arial,sans-serif;fill:#F5F8F7}
+ .body{font:400 17px Arial,sans-serif;fill:#B7C2BE}
+ .small{font:400 14px Arial,sans-serif;fill:#96A49F}
+ </style>
+</defs>
+<rect width="1440" height="900" fill="url(#bg)"/>
+<rect x="64" y="48" width="1312" height="804" rx="28" fill="#0B100F" stroke="#202B28"/>
+<text x="120" y="118" class="eyebrow">LOT SIZE, LEVERAGE AND MARGIN</text>
+<text x="120" y="180" class="heading">How does leverage work?</text>
+<text x="120" y="220" class="sub">Leverage lets you control a larger trade with a smaller amount of margin.</text>
+
+<rect x="120" y="275" width="1200" height="105" rx="20" fill="#12352F" stroke="#00D2B1"/>
+<text x="720" y="316" text-anchor="middle" class="tag">EXAMPLE LEVERAGE</text>
+<text x="720" y="356" text-anchor="middle" class="big">100 : 1</text>
+
+<!-- relationship -->
+<rect x="150" y="430" width="470" height="210" rx="22" fill="#111A17" stroke="#33463F"/>
+<text x="190" y="475" class="tag">YOUR MARGIN</text>
+<text x="190" y="535" class="big">$100</text>
+<text x="190" y="580" class="body">Money set aside by the broker</text>
+<text x="190" y="608" class="small">to support the open trade</text>
+
+<circle cx="720" cy="535" r="54" fill="#12352F" stroke="#00D2B1" stroke-width="2"/>
+<text x="720" y="544" text-anchor="middle" class="mid">×100</text>
+<path d="M635 535 H660 M780 535 H805" stroke="#00D2B1" stroke-width="3" stroke-linecap="round"/>
+<path d="M795 525 L807 535 L795 545" fill="none" stroke="#00D2B1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+<rect x="820" y="430" width="470" height="210" rx="22" fill="#111A17" stroke="#33463F"/>
+<text x="860" y="475" class="tag">POSITION VALUE</text>
+<text x="860" y="535" class="big">$10,000</text>
+<text x="860" y="580" class="body">The size of the trade you control</text>
+<text x="860" y="608" class="small">in this simplified example</text>
+
+<rect x="150" y="685" width="1140" height="105" rx="20" fill="#251715" stroke="#6A3732"/>
+<text x="195" y="728" class="tag" fill="#FF817A">IMPORTANT RISK</text>
+<text x="195" y="763" class="mid">Leverage increases both gains and losses.</text>
+<text x="1245" y="763" text-anchor="end" class="small">It does not make a trade safer.</text>
+<text x="720" y="824" text-anchor="middle" class="small">Simple illustration only. Actual margin depends on the broker, product and margin rules.</text>
+</svg>

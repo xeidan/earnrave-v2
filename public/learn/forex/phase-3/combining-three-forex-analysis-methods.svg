@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+<title id="title">Combining the three types of Forex analysis</title>
+<desc id="desc">A trader checks an upcoming US jobs report using fundamental analysis, marks important EUR/USD price levels using technical analysis, checks trader mood using sentiment analysis, then makes a decision using a clear risk plan. No method guarantees a market outcome.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080B0A"/><stop offset="1" stop-color="#101715"/></linearGradient>
+ <style>
+ .eyebrow{font:700 14px Arial,sans-serif;letter-spacing:2px;fill:#00D2B1}
+ .heading{font:700 40px Arial,sans-serif;fill:#F5F8F7}
+ .sub{font:400 18px Arial,sans-serif;fill:#AAB6B2}
+ .tag{font:700 13px Arial,sans-serif;letter-spacing:1.1px;fill:#00D2B1}
+ .name{font:700 22px Arial,sans-serif;fill:#F5F8F7}
+ .body{font:400 16px Arial,sans-serif;fill:#B7C2BE}
+ .small{font:400 14px Arial,sans-serif;fill:#96A49F}
+ </style>
+</defs>
+<rect width="1440" height="900" fill="url(#bg)"/>
+<rect x="64" y="48" width="1312" height="804" rx="28" fill="#0B100F" stroke="#202B28"/>
+<text x="120" y="118" class="eyebrow">THREE WAYS TO STUDY THE MARKET</text>
+<text x="120" y="180" class="heading">How traders combine the three methods</text>
+<text x="120" y="220" class="sub">One example: preparing for a major US jobs report.</text>
+
+<!-- Step 1 -->
+<rect x="120" y="280" width="1200" height="112" rx="18" fill="#111A17" stroke="#33463F"/>
+<circle cx="175" cy="336" r="28" fill="#12352F" stroke="#00D2B1"/>
+<text x="175" y="344" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#F5F8F7">1</text>
+<text x="225" y="322" class="tag">FUNDAMENTAL ANALYSIS</text>
+<text x="225" y="356" class="name">Check the US jobs report</text>
+<text x="225" y="379" class="small">Know when the report is due and what it may affect.</text>
+<rect x="1090" y="311" width="185" height="50" rx="12" fill="#182720"/>
+<text x="1182" y="342" text-anchor="middle" class="small">Economic calendar</text>
+
+<!-- connector -->
+<path d="M720 392 V421" stroke="#00D2B1" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M712 413 L720 423 L728 413" fill="none" stroke="#00D2B1" stroke-width="2.5"/>
+
+<!-- Step 2 -->
+<rect x="120" y="430" width="1200" height="112" rx="18" fill="#111A17" stroke="#33463F"/>
+<circle cx="175" cy="486" r="28" fill="#12352F" stroke="#00D2B1"/>
+<text x="175" y="494" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#F5F8F7">2</text>
+<text x="225" y="472" class="tag">TECHNICAL ANALYSIS</text>
+<text x="225" y="506" class="name">Mark key EUR/USD price levels</text>
+<text x="225" y="529" class="small">Study the chart, trend, support and resistance areas.</text>
+<rect x="1090" y="461" width="185" height="50" rx="12" fill="#182720"/>
+<path d="M1110 493 L1140 480 L1168 488 L1196 472 L1225 480 L1255 468" fill="none" stroke="#00D2B1" stroke-width="2.5" stroke-linecap="round"/>
+
+<!-- connector -->
+<path d="M720 542 V571" stroke="#00D2B1" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M712 563 L720 573 L728 563" fill="none" stroke="#00D2B1" stroke-width="2.5"/>
+
+<!-- Step 3 -->
+<rect x="120" y="580" width="1200" height="112" rx="18" fill="#111A17" stroke="#33463F"/>
+<circle cx="175" cy="636" r="28" fill="#12352F" stroke="#00D2B1"/>
+<text x="175" y="644" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#F5F8F7">3</text>
+<text x="225" y="622" class="tag">SENTIMENT ANALYSIS</text>
+<text x="225" y="656" class="name">Check the mood of traders</text>
+<text x="225" y="679" class="small">See whether market views are mostly bullish or bearish.</text>
+<rect x="1090" y="611" width="185" height="50" rx="12" fill="#182720"/>
+<text x="1182" y="642" text-anchor="middle" class="small">Bullish / Bearish</text>
+
+<!-- outcome -->
+<path d="M720 692 V720" stroke="#00D2B1" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M712 712 L720 722 L728 712" fill="none" stroke="#00D2B1" stroke-width="2.5"/>
+<rect x="120" y="730" width="1200" height="82" rx="18" fill="#12352F" stroke="#00D2B1"/>
+<text x="720" y="764" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#F5F8F7">Make a decision only with a clear risk plan.</text>
+<text x="720" y="790" text-anchor="middle" class="small">Combining methods adds context. It does not guarantee the trade will win.</text>
+</svg>

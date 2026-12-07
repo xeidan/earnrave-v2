@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1120" viewBox="0 0 1400 1120" role="img" aria-labelledby="title desc">
+<title id="title">Forex revision checklist</title>
+<desc id="desc">A 21-point revision checklist based on the EARNRAVE Forex final practice lesson, grouped into foundations, market basics, trading mechanics, and analysis and responsible trading.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080B0A"/><stop offset="1" stop-color="#101715"/></linearGradient>
+<style>
+.eyebrow{font:700 14px Arial,sans-serif;letter-spacing:2px;fill:#00D2B1}
+.title{font:700 40px Arial,sans-serif;fill:#F5F8F7}
+.sub{font:400 17px Arial,sans-serif;fill:#AAB6B2}
+.num{font:700 20px Arial,sans-serif;fill:#00D2B1}
+.group{font:700 17px Arial,sans-serif;fill:#F2F6F4}
+.item{font:400 15px Arial,sans-serif;fill:#C4D0CA}
+.foot{font:400 15px Arial,sans-serif;fill:#DCE7E2}
+</style></defs>
+<rect width="1400" height="1120" fill="url(#bg)"/>
+<rect x="48" y="36" width="1304" height="1048" rx="28" fill="#0B100F" stroke="#202B28"/>
+<text x="112" y="105" class="eyebrow">EARNRAVE LEARN · FINAL PRACTICE</text>
+<text x="112" y="164" class="title">Forex revision checklist</text>
+<text x="112" y="202" class="sub">Tick each item when you can explain it without looking at the lesson.</text>
+
+    <rect x="112" y="282" width="558" height="280" rx="18" fill="#111A16" stroke="#2B4037"/>
+    <text x="140" y="330" class="num">01</text>
+    <text x="194" y="330" class="group">FOREX FOUNDATIONS</text>
+    <path d="M140 352 H642" stroke="#30483E"/>
+    
+        <rect x="140" y="369" width="17" height="17" rx="4" fill="none" stroke="#00D2B1" stroke-width="1.6"/>
+        <text x="172" y="383" class="item">What Forex means</text>
+        <rect x="140" y="406" width="17" height="17" rx="4" fill="none" stroke="#00D2B1" stroke-width="1.6"/>
+        <text x="172" y="420" class="item">What a currency pair is</text>
+        <rect x="140" y="443" width="17" height="17" rx="4" fill="none" stroke="#00D2B1" stroke-width="1.6"/>
+        <text x="172" y="457" class="item">Base currency in EUR/USD</text>
+        <rect x="140" y="480" width="17" height="17" rx="4" fill="none" stroke="#00D2B1" stroke-width="1.6"/>
+        <text x="172" y="494" class="item">Meaning of EUR/USD at 1.0800</text>
+        <rect x="140" y="517" width="17" height="17" rx="4" fill="none" stroke="#00D2B1" stroke-width="1.6"/>
+        <text x="172" y="531" class="item">What buying EUR/USD means</text>
+    
+    <rect x="730" y="282" width="558" height="318" rx="18" fill="#111A16" stroke="#2B4037"/>
+    <text x="758" y="330" class="num">02</text>
+    <text x="812" y="330" class="group">MARKET BASICS</text>
+    <path d="M758 352 H1260" stroke="#30483E"/>
+    
+        <rect x="758" y="369" width="17" height="17" rx="4" fill="none" stroke="#00D2B1" stroke-width="1.6"/>
+        <text x="790" y="383" class="item">A pip in most non-yen major pairs</text>
+        <rect x="758" y="406" width="17" height="17" rx="4" fill="none" stroke="#00D2B1" stroke-width="1.6"/>
+        <text x="790" y="420" class="item">A pip in many yen pairs</text>
+        <rect x="758" y="443" width="17" height="17" rx="4" fill="none" stroke="#00D2B1" stroke-width="1.6"/>
+        <text x="790" y="457" class="item">What the spread means</text>
+        <rect x="758" y="480" width="17" height="17" rx="4" fill="none" stroke="#00D2B1" stroke-width="1.6"/>
+        <text x="790" y="494" class="item">Market orders vs pending orders</text>
+        <rect x="758" y="517" width="17" height="17" rx="4" fill="none" stroke="#00D2B1" stroke-width="1.6"/>
+        <text x="790" y="531" class="item">What a stop loss does</text>
+        <rect x="758" y="554" width="17" height="17" rx="4" fill="none" stroke="#00D2B1" stroke-width="1.6"/>
+        <text x="790" y="568" class="item">What a take-profit order does</text>
+    
+    <rect x="112" y="640" width="558" height="280" rx="18" fill="#111A16" stroke="#2B4037"/>
+    <text x="140" y="688" class="num">03</text>
+    <text x="194" y="688" class="group">TRADING MECHANICS</text>
+    <path d="M140 710 H642" stroke="#30483E"/>
+    
+        <rect x="140" y="727" width="17" height="17" rx="4" fill="none" stroke="#00D2B1" stroke-width="1.6"/>
+        <text x="172" y="741" class="item">What a lot measures</text>
+        <rect x="140" y="764" width="17" height="17" rx="4" fill="none" stroke="#00D2B1" stroke-width="1.6"/>
+        <text x="172" y="778" class="item">What leverage means</text>
+        <rect x="140" y="801" width="17" height="17" rx="4" fill="none" stroke="#00D2B1" stroke-width="1.6"/>
+        <text x="172" y="815" class="item">What margin means</text>
+        <rect x="140" y="838" width="17" height="17" rx="4" fill="none" stroke="#00D2B1" stroke-width="1.6"/>
+        <text x="172" y="852" class="item">The four Forex trading sessions</text>
+        <rect x="140" y="875" width="17" height="17" rx="4" fill="none" stroke="#00D2B1" stroke-width="1.6"/>
+        <text x="172" y="889" class="item">What a session overlap is</text>
+    
+    <rect x="730" y="640" width="558" height="280" rx="18" fill="#111A16" stroke="#2B4037"/>
+    <text x="758" y="688" class="num">04</text>
+    <text x="812" y="688" class="group">ANALYSIS &amp; RESPONSIBLE TRADING</text>
+    <path d="M758 710 H1260" stroke="#30483E"/>
+    
+        <rect x="758" y="727" width="17" height="17" rx="4" fill="none" stroke="#00D2B1" stroke-width="1.6"/>
+        <text x="790" y="741" class="item">What technical analysis studies</text>
+        <rect x="758" y="764" width="17" height="17" rx="4" fill="none" stroke="#00D2B1" stroke-width="1.6"/>
+        <text x="790" y="778" class="item">What fundamental analysis studies</text>
+        <rect x="758" y="801" width="17" height="17" rx="4" fill="none" stroke="#00D2B1" stroke-width="1.6"/>
+        <text x="790" y="815" class="item">What sentiment analysis studies</text>
+        <rect x="758" y="838" width="17" height="17" rx="4" fill="none" stroke="#00D2B1" stroke-width="1.6"/>
+        <text x="790" y="852" class="item">Why a trading plan matters</text>
+        <rect x="758" y="875" width="17" height="17" rx="4" fill="none" stroke="#00D2B1" stroke-width="1.6"/>
+        <text x="790" y="889" class="item">Three mistakes new traders should avoid</text>
+    
+<rect x="112" y="1012" width="1176" height="46" rx="12" fill="#14231E" stroke="#315348"/>
+<text x="700" y="1041" text-anchor="middle" class="foot">If an item is unclear, return to that lesson and study it again.</text>
+</svg>

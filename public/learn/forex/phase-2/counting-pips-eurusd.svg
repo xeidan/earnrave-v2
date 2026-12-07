@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+<title id="title">How to count pips on EUR/USD</title>
+<desc id="desc">EUR/USD moves from 1.0800 to 1.0825. The difference is 0.0025. For many currency pairs, one pip is 0.0001, so the move is 25 pips up.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#080B0A"/><stop offset="1" stop-color="#101715"/></linearGradient>
+  <style>
+    .eyebrow{font:700 14px Arial,sans-serif;letter-spacing:2px;fill:#00D2B1}
+    .heading{font:700 42px Arial,sans-serif;fill:#F5F8F7}
+    .sub{font:400 19px Arial,sans-serif;fill:#AAB6B2}
+    .label{font:700 22px Arial,sans-serif;fill:#F5F8F7}
+    .body{font:400 18px Arial,sans-serif;fill:#B7C2BE}
+    .small{font:400 15px Arial,sans-serif;fill:#96A49F}
+    .tag{font:700 13px Arial,sans-serif;letter-spacing:1.4px;fill:#00D2B1}
+    .number{font:700 30px Arial,sans-serif;fill:#F5F8F7}
+  </style>
+</defs>
+<rect width="1440" height="900" fill="url(#bg)"/>
+<circle cx="1240" cy="120" r="190" fill="#00D2B1" opacity=".035"/>
+<rect x="64" y="48" width="1312" height="804" rx="28" fill="#0B100F" stroke="#202B28"/>
+
+<text x="120" y="119" class="eyebrow">PIPS AND PRICE MOVEMENT</text>
+<text x="120" y="180" class="heading">How to count pips</text>
+<text x="120" y="220" class="sub">For many currency pairs, one pip is 0.0001.</text>
+
+<rect x="150" y="275" width="1140" height="290" rx="24" fill="#101A17" stroke="#263630"/>
+<text x="205" y="330" class="tag">EUR/USD PRICE MOVE</text>
+<text x="270" y="405" class="number">1.0800</text>
+<text x="270" y="438" class="small">Starting price</text>
+<path d="M490 405 H900 M880 385 L900 405 L880 425" fill="none" stroke="#00D2B1" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1000" y="405" class="number">1.0825</text>
+<text x="1000" y="438" class="small">New price</text>
+<rect x="525" y="465" width="360" height="58" rx="14" fill="#12352F" stroke="#00D2B1"/>
+<text x="705" y="502" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#F5F8F7">25 PIPS UP</text>
+
+<rect x="150" y="605" width="1140" height="185" rx="22" fill="#111C18" stroke="#263630"/>
+<text x="205" y="650" class="tag">THE CALCULATION</text>
+<text x="205" y="705" class="label">1.0825 − 1.0800 = 0.0025</text>
+<text x="205" y="750" class="body">0.0025 ÷ 0.0001 = 25 pips</text>
+<line x1="780" y1="645" x2="780" y2="755" stroke="#2A3933"/>
+<text x="835" y="680" class="label">Price rose by 25 pips.</text>
+<text x="835" y="720" class="body">For many pairs, count the</text>
+<text x="835" y="748" class="body">fourth decimal place.</text>
+</svg>

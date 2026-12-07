@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+<title id="title">The same Forex market across three timeframes</title>
+<desc id="desc">A conceptual example of EUR/USD shown on daily, four-hour and one-hour charts. The daily chart shows the wider upward direction, the four-hour chart shows recent movement, and the one-hour chart shows more detail for a possible entry. Each chart represents a different period.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080B0A"/><stop offset="1" stop-color="#101715"/></linearGradient>
+ <style>
+ .eyebrow{font:700 14px Arial,sans-serif;letter-spacing:2px;fill:#00D2B1}
+ .heading{font:700 40px Arial,sans-serif;fill:#F5F8F7}
+ .sub{font:400 18px Arial,sans-serif;fill:#AAB6B2}
+ .tag{font:700 14px Arial,sans-serif;letter-spacing:1px;fill:#00D2B1}
+ .name{font:700 23px Arial,sans-serif;fill:#F5F8F7}
+ .body{font:400 16px Arial,sans-serif;fill:#B7C2BE}
+ .small{font:400 13px Arial,sans-serif;fill:#96A49F}
+ </style>
+</defs>
+<rect width="1440" height="900" fill="url(#bg)"/>
+<rect x="64" y="48" width="1312" height="804" rx="28" fill="#0B100F" stroke="#202B28"/>
+<text x="120" y="118" class="eyebrow">TIMEFRAME ANALYSIS</text>
+<text x="120" y="180" class="heading">One market. Three different views.</text>
+<text x="120" y="220" class="sub">Each candle shows a different amount of time.</text>
+
+<!-- daily -->
+<rect x="120" y="275" width="1200" height="150" rx="18" fill="#111A17" stroke="#33463F"/>
+<text x="155" y="315" class="tag">WIDE VIEW</text>
+<text x="155" y="350" class="name">1 Day</text>
+<text x="155" y="383" class="small">Main direction</text>
+<path d="M410 380 L485 360 L560 370 L635 338 L710 350 L785 320 L860 335 L935 305 L1010 318 L1085 292 L1160 300 L1245 280" fill="none" stroke="#00D2B1" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M410 395 H1250" stroke="#2B3933" stroke-width="1"/>
+<text x="1280" y="365" text-anchor="end" class="small">General upward movement</text>
+
+<!-- 4h -->
+<rect x="120" y="450" width="1200" height="150" rx="18" fill="#111A17" stroke="#33463F"/>
+<text x="155" y="490" class="tag">MORE DETAIL</text>
+<text x="155" y="525" class="name">4 Hours</text>
+<text x="155" y="558" class="small">Recent movement</text>
+<path d="M410 500 L485 475 L560 495 L635 455 L710 478 L785 465 L860 500 L935 485 L1010 520 L1085 505 L1160 530 L1245 510" fill="none" stroke="#00D2B1" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M410 570 H1250" stroke="#2B3933" stroke-width="1"/>
+<text x="1280" y="580" text-anchor="end" class="small">Short-term swings within the wider move</text>
+
+<!-- 1h -->
+<rect x="120" y="625" width="1200" height="150" rx="18" fill="#111A17" stroke="#33463F"/>
+<text x="155" y="665" class="tag">CLOSER VIEW</text>
+<text x="155" y="700" class="name">1 Hour</text>
+<text x="155" y="733" class="small">Possible entry detail</text>
+<path d="M410 730 L465 710 L520 720 L575 680 L630 700 L685 690 L740 715 L795 680 L850 692 L905 660 L960 675 L1015 650 L1070 670 L1125 645 L1180 660 L1245 630" fill="none" stroke="#00D2B1" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M410 745 H1250" stroke="#2B3933" stroke-width="1"/>
+<text x="1280" y="755" text-anchor="end" class="small">Smaller price movements are easier to inspect</text>
+
+<text x="720" y="815" text-anchor="middle" class="body">Higher timeframes show the bigger picture. Lower timeframes show more detail.</text>
+<text x="720" y="838" text-anchor="middle" class="small">Conceptual illustration only. It does not show live EUR/USD prices or a trade signal.</text>
+</svg>

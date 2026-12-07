@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+<title id="title">The four main Forex trading sessions</title>
+<desc id="desc">Four connected cards show the Sydney, Tokyo, London and New York trading sessions, with a note that session times shift and should be checked on a current market-hours calendar.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#080B0A"/><stop offset="1" stop-color="#101715"/></linearGradient>
+  <style>
+    .eyebrow{font:700 14px Arial,sans-serif;letter-spacing:2px;fill:#00D2B1}
+    .heading{font:700 42px Arial,sans-serif;fill:#F5F8F7}
+    .sub{font:400 19px Arial,sans-serif;fill:#AAB6B2}
+    .name{font:700 25px Arial,sans-serif;fill:#F5F8F7}
+    .place{font:400 17px Arial,sans-serif;fill:#00D2B1}
+    .body{font:400 17px Arial,sans-serif;fill:#B7C2BE}
+    .small{font:400 15px Arial,sans-serif;fill:#96A49F}
+    .tag{font:700 13px Arial,sans-serif;letter-spacing:1.4px;fill:#00D2B1}
+  </style>
+</defs>
+<rect width="1440" height="900" fill="url(#bg)"/>
+<circle cx="1240" cy="120" r="190" fill="#00D2B1" opacity=".035"/>
+<rect x="64" y="48" width="1312" height="804" rx="28" fill="#0B100F" stroke="#202B28"/>
+
+<text x="120" y="119" class="eyebrow">FOREX MARKET HOURS</text>
+<text x="120" y="180" class="heading">The four main trading sessions</text>
+<text x="120" y="220" class="sub">A session is a period when banks and other market users in a region are active.</text>
+
+<!-- timeline -->
+<line x1="210" y1="330" x2="1230" y2="330" stroke="#315148" stroke-width="4" stroke-linecap="round"/>
+<circle cx="240" cy="330" r="10" fill="#00D2B1"/>
+<circle cx="560" cy="330" r="10" fill="#00D2B1"/>
+<circle cx="880" cy="330" r="10" fill="#00D2B1"/>
+<circle cx="1200" cy="330" r="10" fill="#00D2B1"/>
+
+<rect x="125" y="375" width="270" height="220" rx="20" fill="#101A17" stroke="#263630"/>
+<text x="160" y="430" class="tag">01</text>
+<text x="160" y="478" class="name">Sydney</text>
+<text x="160" y="511" class="place">Australia</text>
+<text x="160" y="555" class="body">Often starts the</text>
+<text x="160" y="580" class="body">global trading week.</text>
+
+<rect x="445" y="375" width="270" height="220" rx="20" fill="#101A17" stroke="#263630"/>
+<text x="480" y="430" class="tag">02</text>
+<text x="480" y="478" class="name">Tokyo</text>
+<text x="480" y="511" class="place">Japan</text>
+<text x="480" y="555" class="body">Important for the yen</text>
+<text x="480" y="580" class="body">and Asian currencies.</text>
+
+<rect x="765" y="375" width="270" height="220" rx="20" fill="#12352F" stroke="#00D2B1" stroke-width="1.5"/>
+<text x="800" y="430" class="tag">03</text>
+<text x="800" y="478" class="name">London</text>
+<text x="800" y="511" class="place">United Kingdom</text>
+<text x="800" y="555" class="body">Often has high activity</text>
+<text x="800" y="580" class="body">in European pairs.</text>
+
+<rect x="1085" y="375" width="230" height="220" rx="20" fill="#101A17" stroke="#263630"/>
+<text x="1120" y="430" class="tag">04</text>
+<text x="1120" y="478" class="name">New York</text>
+<text x="1120" y="511" class="place">United States</text>
+<text x="1120" y="555" class="body">Often active for pairs</text>
+<text x="1120" y="580" class="body">that include USD.</text>
+
+<rect x="125" y="650" width="1190" height="130" rx="20" fill="#111C18" stroke="#263630"/>
+<text x="175" y="698" class="tag">IMPORTANT</text>
+<text x="175" y="738" class="name" font-size="21">Session times can change.</text>
+<text x="570" y="700" class="body">Daylight-saving time and broker hours can shift opening times.</text>
+<text x="570" y="738" class="body">Always check a current market-hours calendar before you trade.</text>
+</svg>

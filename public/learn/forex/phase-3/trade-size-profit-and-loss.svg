@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+<title id="title">How trade size changes profit and loss</title>
+<desc id="desc">A comparison showing the same 10-pip price move on three trade sizes. A larger position creates a larger cash gain if price moves in your favour and a larger cash loss if price moves against you. Exact pip value depends on the pair, account currency and contract details.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080B0A"/><stop offset="1" stop-color="#101715"/></linearGradient>
+ <style>
+ .eyebrow{font:700 14px Arial,sans-serif;letter-spacing:2px;fill:#00D2B1}
+ .heading{font:700 40px Arial,sans-serif;fill:#F5F8F7}
+ .sub{font:400 18px Arial,sans-serif;fill:#AAB6B2}
+ .label{font:700 14px Arial,sans-serif;letter-spacing:1px;fill:#9EADA7}
+ .name{font:700 22px Arial,sans-serif;fill:#F5F8F7}
+ .value{font:700 24px Arial,sans-serif;fill:#F5F8F7}
+ .gain{font:700 20px Arial,sans-serif;fill:#00D2B1}
+ .loss{font:700 20px Arial,sans-serif;fill:#FF817A}
+ .note{font:400 15px Arial,sans-serif;fill:#AAB6B2}
+ .tiny{font:400 13px Arial,sans-serif;fill:#899791}
+ </style>
+</defs>
+<rect width="1440" height="900" fill="url(#bg)"/>
+<rect x="64" y="48" width="1312" height="804" rx="28" fill="#0B100F" stroke="#202B28"/>
+<text x="120" y="116" class="eyebrow">LOT SIZE, LEVERAGE AND MARGIN</text>
+<text x="120" y="175" class="heading">How trade size changes profit and loss</text>
+<text x="120" y="215" class="sub">The same 10-pip move can have a very different cash result.</text>
+
+<rect x="120" y="270" width="1200" height="64" rx="16" fill="#13201C" stroke="#294139"/>
+<text x="160" y="310" class="label">SAME PRICE MOVE</text>
+<text x="1260" y="310" text-anchor="end" class="value">10 pips</text>
+
+<!-- header -->
+<text x="165" y="390" class="label">TRADE SIZE</text>
+<text x="650" y="390" text-anchor="middle" class="label">IF PRICE MOVES IN YOUR FAVOUR</text>
+<text x="1110" y="390" text-anchor="middle" class="label">IF PRICE MOVES AGAINST YOU</text>
+
+<!-- row 1 -->
+<rect x="120" y="415" width="1200" height="92" rx="16" fill="#101A17" stroke="#26352F"/>
+<text x="165" y="453" class="name">Small trade</text>
+<text x="165" y="480" class="tiny">Illustrative example</text>
+<text x="650" y="470" text-anchor="middle" class="gain">+$1</text>
+<text x="1110" y="470" text-anchor="middle" class="loss">−$1</text>
+
+<!-- row 2 -->
+<rect x="120" y="525" width="1200" height="92" rx="16" fill="#101A17" stroke="#26352F"/>
+<text x="165" y="563" class="name">10× larger trade</text>
+<text x="165" y="590" class="tiny">Ten times the size</text>
+<text x="650" y="580" text-anchor="middle" class="gain">+$10</text>
+<text x="1110" y="580" text-anchor="middle" class="loss">−$10</text>
+
+<!-- row 3 -->
+<rect x="120" y="635" width="1200" height="92" rx="16" fill="#101A17" stroke="#26352F"/>
+<text x="165" y="673" class="name">100× larger trade</text>
+<text x="165" y="700" class="tiny">One hundred times the size</text>
+<text x="650" y="690" text-anchor="middle" class="gain">+$100</text>
+<text x="1110" y="690" text-anchor="middle" class="loss">−$100</text>
+
+<rect x="120" y="755" width="1200" height="60" rx="14" fill="#12352F" stroke="#00D2B1"/>
+<text x="720" y="792" text-anchor="middle" class="note" fill="#E7F7F3">Bigger trades increase both possible gains and possible losses.</text>
+<text x="720" y="835" text-anchor="middle" class="tiny">Illustrative figures only. Actual pip value depends on the currency pair, account currency and contract details.</text>
+</svg>

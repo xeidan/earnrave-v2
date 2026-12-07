@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+<title id="title">Bullish vs bearish candlesticks</title>
+<desc id="desc">Two candlestick examples. A bullish candle opens at 1.0800 and closes at 1.0850. A bearish candle opens at 1.0850 and closes at 1.0800. The close relative to the open determines whether the candle is bullish or bearish.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080B0A"/><stop offset="1" stop-color="#101715"/></linearGradient>
+ <style>
+ .eyebrow{font:700 14px Arial,sans-serif;letter-spacing:2px;fill:#00D2B1}
+ .heading{font:700 42px Arial,sans-serif;fill:#F5F8F7}
+ .sub{font:400 18px Arial,sans-serif;fill:#AAB6B2}
+ .title{font:700 25px Arial,sans-serif;fill:#F5F8F7}
+ .price{font:700 17px Arial,sans-serif;fill:#E8EFEC}
+ .body{font:400 16px Arial,sans-serif;fill:#AAB6B2}
+ .tag{font:700 13px Arial,sans-serif;letter-spacing:1.3px;fill:#00D2B1}
+ </style>
+</defs>
+<rect width="1440" height="900" fill="url(#bg)"/>
+<rect x="64" y="48" width="1312" height="804" rx="28" fill="#0B100F" stroke="#202B28"/>
+<text x="120" y="118" class="eyebrow">READING CANDLESTICKS</text>
+<text x="120" y="180" class="heading">Bullish vs bearish candles</text>
+<text x="120" y="220" class="sub">Compare the closing price with the opening price.</text>
+
+<!-- bullish card -->
+<rect x="120" y="280" width="570" height="430" rx="22" fill="#101A16" stroke="#245448" stroke-width="2"/>
+<text x="165" y="340" class="tag">PRICE CLOSED HIGHER</text>
+<text x="165" y="385" class="title">Bullish candle</text>
+<text x="165" y="420" class="body">Close is above the open</text>
+<line x1="400" y1="465" x2="400" y2="625" stroke="#00D2B1" stroke-width="10" stroke-linecap="round"/>
+<rect x="355" y="500" width="90" height="85" rx="5" fill="#00D2B1" stroke="#70E8D3" stroke-width="2"/>
+<path d="M350 500 H275" stroke="#00D2B1" stroke-width="2"/>
+<text x="260" y="506" text-anchor="end" class="price">1.0850</text>
+<text x="260" y="528" text-anchor="end" class="body">Close</text>
+<path d="M350 585 H275" stroke="#00D2B1" stroke-width="2"/>
+<text x="260" y="591" text-anchor="end" class="price">1.0800</text>
+<text x="260" y="613" text-anchor="end" class="body">Open</text>
+<text x="480" y="535" class="body">Body</text>
+<path d="M470 540 H450" stroke="#78928A" stroke-width="1.5"/>
+<text x="165" y="665" class="body">Price moved up during this period.</text>
+
+<!-- bearish card -->
+<rect x="750" y="280" width="570" height="430" rx="22" fill="#171412" stroke="#67433A" stroke-width="2"/>
+<text x="795" y="340" class="tag">PRICE CLOSED LOWER</text>
+<text x="795" y="385" class="title">Bearish candle</text>
+<text x="795" y="420" class="body">Close is below the open</text>
+<line x1="1030" y1="465" x2="1030" y2="625" stroke="#F08A72" stroke-width="10" stroke-linecap="round"/>
+<rect x="985" y="500" width="90" height="85" rx="5" fill="#F08A72" stroke="#FFB5A4" stroke-width="2"/>
+<path d="M980 500 H900" stroke="#F08A72" stroke-width="2"/>
+<text x="885" y="506" text-anchor="end" class="price">1.0850</text>
+<text x="885" y="528" text-anchor="end" class="body">Open</text>
+<path d="M980 585 H900" stroke="#F08A72" stroke-width="2"/>
+<text x="885" y="591" text-anchor="end" class="price">1.0800</text>
+<text x="885" y="613" text-anchor="end" class="body">Close</text>
+<text x="1110" y="535" class="body">Body</text>
+<path d="M1100 540 H1080" stroke="#A98A82" stroke-width="1.5"/>
+<text x="795" y="665" class="body">Price moved down during this period.</text>
+
+<!-- takeaway -->
+<rect x="120" y="745" width="1200" height="65" rx="14" fill="#111B17" stroke="#29483D"/>
+<circle cx="158" cy="777" r="7" fill="#00D2B1"/>
+<text x="184" y="783" class="body">Candle colours can differ between platforms. Check the open and close. One candle cannot predict the next move.</text>
+</svg>

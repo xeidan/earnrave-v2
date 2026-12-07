@@ -12,7 +12,7 @@ import {
   Trophy,
 } from "lucide-react";
 import { useDashboard } from "../DashboardContext";
-import { FOREX_PHASES } from "./tracksData";
+import { FOREX_PHASES } from "./forex-curriculum";
 
 export default function LearnHubPage() {
   const { isDark, completedLessons } = useDashboard();

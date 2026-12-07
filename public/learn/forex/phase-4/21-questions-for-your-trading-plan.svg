@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1220" viewBox="0 0 1440 1220" role="img" aria-labelledby="title desc">
+<title id="title">21 questions for your trading plan</title>
+<desc id="desc">A checklist of 21 questions to help a trader write an honest and practical trading plan, covering goals, strengths, methods, markets, time, rules, risk, tools, broker choice, money they can afford to lose, funding and profit withdrawals.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080B0A"/><stop offset="1" stop-color="#101715"/></linearGradient>
+ <style>
+ .eyebrow{font:700 14px Arial,sans-serif;letter-spacing:2px;fill:#00D2B1}
+ .heading{font:700 40px Arial,sans-serif;fill:#F5F8F7}
+ .sub{font:400 17px Arial,sans-serif;fill:#AAB6B2}
+ .num{font:700 13px Arial,sans-serif;fill:#06110E}
+ .qtext{font:400 15px Arial,sans-serif;fill:#E5ECE8}
+ .foot{font:400 15px Arial,sans-serif;fill:#C5D0CC}
+ </style>
+</defs>
+<rect width="1440" height="1220" fill="url(#bg)"/>
+<rect x="64" y="42" width="1312" height="1136" rx="28" fill="#0B100F" stroke="#202B28"/>
+<text x="120" y="110" class="eyebrow">PHASE 4 · BUILD A TRADING PLAN</text>
+<text x="120" y="168" class="heading">21 questions to build your trading plan</text>
+<text x="120" y="207" class="sub">Answer honestly. Use your answers to create clear rules.</text>
+
+    <rect x="120" y="300" width="390" height="102" rx="14" fill="#111A16" stroke="#2B4037"/>
+    <circle cx="152" cy="334" r="17" fill="#00D2B1"/>
+    <text x="152" y="339" text-anchor="middle" class="num">1</text>
+    <text x="186" y="344" class="qtext">Why do I want to learn to trade?</text>
+    <rect x="120" y="418" width="390" height="102" rx="14" fill="#111A16" stroke="#2B4037"/>
+    <circle cx="152" cy="452" r="17" fill="#00D2B1"/>
+    <text x="152" y="457" text-anchor="middle" class="num">2</text>
+    <text x="186" y="462" class="qtext">What do I expect to learn or</text><text x="186" y="486" class="qtext">achieve?</text>
+    <rect x="120" y="536" width="390" height="102" rx="14" fill="#111A16" stroke="#2B4037"/>
+    <circle cx="152" cy="570" r="17" fill="#00D2B1"/>
+    <text x="152" y="575" text-anchor="middle" class="num">3</text>
+    <text x="186" y="580" class="qtext">What are my strengths?</text>
+    <rect x="120" y="654" width="390" height="102" rx="14" fill="#111A16" stroke="#2B4037"/>
+    <circle cx="152" cy="688" r="17" fill="#00D2B1"/>
+    <text x="152" y="693" text-anchor="middle" class="num">4</text>
+    <text x="186" y="698" class="qtext">What are my weaknesses?</text>
+    <rect x="120" y="772" width="390" height="102" rx="14" fill="#111A16" stroke="#2B4037"/>
+    <circle cx="152" cy="806" r="17" fill="#00D2B1"/>
+    <text x="152" y="811" text-anchor="middle" class="num">5</text>
+    <text x="186" y="816" class="qtext">How will I manage those weaknesses?</text>
+    <rect x="120" y="890" width="390" height="102" rx="14" fill="#111A16" stroke="#2B4037"/>
+    <circle cx="152" cy="924" r="17" fill="#00D2B1"/>
+    <text x="152" y="929" text-anchor="middle" class="num">6</text>
+    <text x="186" y="934" class="qtext">What skill or method will I test?</text>
+    <rect x="120" y="1008" width="390" height="102" rx="14" fill="#111A16" stroke="#2B4037"/>
+    <circle cx="152" cy="1042" r="17" fill="#00D2B1"/>
+    <text x="152" y="1047" text-anchor="middle" class="num">7</text>
+    <text x="186" y="1052" class="qtext">What evidence will show that the</text><text x="186" y="1076" class="qtext">method may have an edge?</text>
+    <rect x="550" y="300" width="390" height="102" rx="14" fill="#111A16" stroke="#2B4037"/>
+    <circle cx="582" cy="334" r="17" fill="#00D2B1"/>
+    <text x="582" y="339" text-anchor="middle" class="num">8</text>
+    <text x="616" y="344" class="qtext">Which market or currency pairs will</text><text x="616" y="368" class="qtext">I study?</text>
+    <rect x="550" y="418" width="390" height="102" rx="14" fill="#111A16" stroke="#2B4037"/>
+    <circle cx="582" cy="452" r="17" fill="#00D2B1"/>
+    <text x="582" y="457" text-anchor="middle" class="num">9</text>
+    <text x="616" y="462" class="qtext">How much time can I spend on the</text><text x="616" y="486" class="qtext">market?</text>
+    <rect x="550" y="536" width="390" height="102" rx="14" fill="#111A16" stroke="#2B4037"/>
+    <circle cx="582" cy="570" r="17" fill="#00D2B1"/>
+    <text x="582" y="575" text-anchor="middle" class="num">10</text>
+    <text x="616" y="580" class="qtext">Which trading style will I use?</text>
+    <rect x="550" y="654" width="390" height="102" rx="14" fill="#111A16" stroke="#2B4037"/>
+    <circle cx="582" cy="688" r="17" fill="#00D2B1"/>
+    <text x="582" y="693" text-anchor="middle" class="num">11</text>
+    <text x="616" y="698" class="qtext">Does that style fit my daily life?</text>
+    <rect x="550" y="772" width="390" height="102" rx="14" fill="#111A16" stroke="#2B4037"/>
+    <circle cx="582" cy="806" r="17" fill="#00D2B1"/>
+    <text x="582" y="811" text-anchor="middle" class="num">12</text>
+    <text x="616" y="816" class="qtext">When will I study, practise, and</text><text x="616" y="840" class="qtext">review trades?</text>
+    <rect x="550" y="890" width="390" height="102" rx="14" fill="#111A16" stroke="#2B4037"/>
+    <circle cx="582" cy="924" r="17" fill="#00D2B1"/>
+    <text x="582" y="929" text-anchor="middle" class="num">13</text>
+    <text x="616" y="934" class="qtext">What rules must be true before I</text><text x="616" y="958" class="qtext">enter a trade?</text>
+    <rect x="550" y="1008" width="390" height="102" rx="14" fill="#111A16" stroke="#2B4037"/>
+    <circle cx="582" cy="1042" r="17" fill="#00D2B1"/>
+    <text x="582" y="1047" text-anchor="middle" class="num">14</text>
+    <text x="616" y="1052" class="qtext">How much will I risk on one trade?</text>
+    <rect x="980" y="300" width="390" height="102" rx="14" fill="#111A16" stroke="#2B4037"/>
+    <circle cx="1012" cy="334" r="17" fill="#00D2B1"/>
+    <text x="1012" y="339" text-anchor="middle" class="num">15</text>
+    <text x="1046" y="344" class="qtext">What result would make me stop and</text><text x="1046" y="368" class="qtext">review my method?</text>
+    <rect x="980" y="418" width="390" height="102" rx="14" fill="#111A16" stroke="#2B4037"/>
+    <circle cx="1012" cy="452" r="17" fill="#00D2B1"/>
+    <text x="1012" y="457" text-anchor="middle" class="num">16</text>
+    <text x="1046" y="462" class="qtext">What will I do if the method stops</text><text x="1046" y="486" class="qtext">working?</text>
+    <rect x="980" y="536" width="390" height="102" rx="14" fill="#111A16" stroke="#2B4037"/>
+    <circle cx="1012" cy="570" r="17" fill="#00D2B1"/>
+    <text x="1012" y="575" text-anchor="middle" class="num">17</text>
+    <text x="1046" y="580" class="qtext">What software and equipment do I</text><text x="1046" y="604" class="qtext">need?</text>
+    <rect x="980" y="654" width="390" height="102" rx="14" fill="#111A16" stroke="#2B4037"/>
+    <circle cx="1012" cy="688" r="17" fill="#00D2B1"/>
+    <text x="1012" y="693" text-anchor="middle" class="num">18</text>
+    <text x="1046" y="698" class="qtext">Which broker or provider will I use,</text><text x="1046" y="722" class="qtext">and why?</text>
+    <rect x="980" y="772" width="390" height="102" rx="14" fill="#111A16" stroke="#2B4037"/>
+    <circle cx="1012" cy="806" r="17" fill="#00D2B1"/>
+    <text x="1012" y="811" text-anchor="middle" class="num">19</text>
+    <text x="1046" y="816" class="qtext">How much money can I afford to lose</text><text x="1046" y="840" class="qtext">without harming my needs?</text>
+    <rect x="980" y="890" width="390" height="102" rx="14" fill="#111A16" stroke="#2B4037"/>
+    <circle cx="1012" cy="924" r="17" fill="#00D2B1"/>
+    <text x="1012" y="929" text-anchor="middle" class="num">20</text>
+    <text x="1046" y="934" class="qtext">Where will any extra trading money</text><text x="1046" y="958" class="qtext">come from?</text>
+    <rect x="980" y="1008" width="390" height="102" rx="14" fill="#111A16" stroke="#2B4037"/>
+    <circle cx="1012" cy="1042" r="17" fill="#00D2B1"/>
+    <text x="1012" y="1047" text-anchor="middle" class="num">21</text>
+    <text x="1046" y="1052" class="qtext">If I make a profit, how much will I</text><text x="1046" y="1076" class="qtext">withdraw and how much, if any, will</text>
+<rect x="120" y="1132" width="1200" height="1" fill="#30423A"/>
+<text x="120" y="1160" class="foot">Do not answer only to complete the exercise. Let your answers guide your trading decisions.</text>
+</svg>

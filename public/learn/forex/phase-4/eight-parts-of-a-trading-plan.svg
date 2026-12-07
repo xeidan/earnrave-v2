@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+<title id="title">What goes into a trading plan</title>
+<desc id="desc">A written Forex trading plan with eight sections: markets, trading time, setup, entry rules, stop-loss rule, exit rule, trade size and maximum loss. A note says the plan must be tested and reviewed.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080B0A"/><stop offset="1" stop-color="#101715"/></linearGradient>
+ <style>
+ .eyebrow{font:700 14px Arial,sans-serif;letter-spacing:2px;fill:#00D2B1}
+ .heading{font:700 42px Arial,sans-serif;fill:#F5F8F7}
+ .sub{font:400 18px Arial,sans-serif;fill:#AAB6B2}
+ .cardtitle{font:700 19px Arial,sans-serif;fill:#F5F8F7}
+ .desc{font:400 15px Arial,sans-serif;fill:#AAB6B2}
+ .num{font:700 14px Arial,sans-serif;fill:#06110E}
+ .note{font:400 16px Arial,sans-serif;fill:#C5D0CC}
+ </style>
+</defs>
+<rect width="1440" height="900" fill="url(#bg)"/>
+<rect x="64" y="48" width="1312" height="804" rx="28" fill="#0B100F" stroke="#202B28"/>
+<text x="120" y="118" class="eyebrow">PHASE 4 · BUILD A TRADING PLAN</text>
+<text x="120" y="180" class="heading">Your trading plan, in 8 parts</text>
+<text x="120" y="220" class="sub">Write your rules before you enter a trade.</text>
+
+<!-- central document -->
+<rect x="555" y="282" width="330" height="438" rx="20" fill="#111B17" stroke="#315B4C" stroke-width="2"/>
+<rect x="595" y="322" width="250" height="8" rx="4" fill="#00D2B1" opacity=".9"/>
+<text x="720" y="380" text-anchor="middle" class="cardtitle">MY TRADING PLAN</text>
+<path d="M610 410 H830 M610 445 H830 M610 480 H830 M610 515 H830 M610 550 H830 M610 585 H830 M610 620 H830" stroke="#30413A" stroke-width="2" stroke-linecap="round"/>
+<rect x="610" y="655" width="220" height="36" rx="10" fill="#123B30" stroke="#00D2B1"/>
+<text x="720" y="679" text-anchor="middle" font-family="Arial" font-size="14" font-weight="700" fill="#00D2B1">WRITTEN RULES</text>
+
+<!-- left cards -->
+<rect x="125" y="285" width="350" height="90" rx="15" fill="#111815" stroke="#2A3A33"/>
+<circle cx="165" cy="330" r="18" fill="#00D2B1"/><text x="165" y="335" text-anchor="middle" class="num">1</text>
+<text x="200" y="324" class="cardtitle">Markets or pairs</text><text x="200" y="349" class="desc">What will you study?</text>
+
+<rect x="125" y="405" width="350" height="90" rx="15" fill="#111815" stroke="#2A3A33"/>
+<circle cx="165" cy="450" r="18" fill="#00D2B1"/><text x="165" y="455" text-anchor="middle" class="num">2</text>
+<text x="200" y="444" class="cardtitle">Trading sessions</text><text x="200" y="469" class="desc">When will you trade?</text>
+
+<rect x="125" y="525" width="350" height="90" rx="15" fill="#111815" stroke="#2A3A33"/>
+<circle cx="165" cy="570" r="18" fill="#00D2B1"/><text x="165" y="575" text-anchor="middle" class="num">3</text>
+<text x="200" y="564" class="cardtitle">Your setup</text><text x="200" y="589" class="desc">What pattern or condition do you need?</text>
+
+<rect x="125" y="645" width="350" height="90" rx="15" fill="#111815" stroke="#2A3A33"/>
+<circle cx="165" cy="690" r="18" fill="#00D2B1"/><text x="165" y="695" text-anchor="middle" class="num">4</text>
+<text x="200" y="684" class="cardtitle">Entry rules</text><text x="200" y="709" class="desc">What must happen before entry?</text>
+
+<!-- right cards -->
+<rect x="965" y="285" width="350" height="90" rx="15" fill="#111815" stroke="#2A3A33"/>
+<circle cx="1005" cy="330" r="18" fill="#00D2B1"/><text x="1005" y="335" text-anchor="middle" class="num">5</text>
+<text x="1040" y="324" class="cardtitle">Stop-loss rule</text><text x="1040" y="349" class="desc">Where is the trade invalid?</text>
+
+<rect x="965" y="405" width="350" height="90" rx="15" fill="#111815" stroke="#2A3A33"/>
+<circle cx="1005" cy="450" r="18" fill="#00D2B1"/><text x="1005" y="455" text-anchor="middle" class="num">6</text>
+<text x="1040" y="444" class="cardtitle">Exit rule</text><text x="1040" y="469" class="desc">When will you close the trade?</text>
+
+<rect x="965" y="525" width="350" height="90" rx="15" fill="#111815" stroke="#2A3A33"/>
+<circle cx="1005" cy="570" r="18" fill="#00D2B1"/><text x="1005" y="575" text-anchor="middle" class="num">7</text>
+<text x="1040" y="564" class="cardtitle">Trade size</text><text x="1040" y="589" class="desc">How large will each trade be?</text>
+
+<rect x="965" y="645" width="350" height="90" rx="15" fill="#111815" stroke="#2A3A33"/>
+<circle cx="1005" cy="690" r="18" fill="#00D2B1"/><text x="1005" y="695" text-anchor="middle" class="num">8</text>
+<text x="1040" y="684" class="cardtitle">Maximum loss</text><text x="1040" y="709" class="desc">What is your loss limit?</text>
+
+<!-- connector lines -->
+<g stroke="#315B4C" stroke-width="2" fill="none">
+<path d="M475 330 H515 L555 365 M475 450 H515 L555 460 M475 570 H515 L555 555 M475 690 H515 L555 650"/>
+<path d="M965 330 H925 L885 365 M965 450 H925 L885 460 M965 570 H925 L885 555 M965 690 H925 L885 650"/>
+</g>
+
+<rect x="125" y="775" width="1190" height="45" rx="12" fill="#12231C" stroke="#315B4C"/>
+<text x="720" y="804" text-anchor="middle" class="note">A plan does not guarantee profit. Test it, record results and review it.</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+<title id="title">How to read a currency quote</title>
+<desc id="desc">An educational diagram showing EUR/USD equals 1.0800 means one euro is worth 1.08 US dollars, with a simple example of buying two euros for 2.16 US dollars.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#080B0A"/><stop offset="1" stop-color="#101715"/></linearGradient>
+  <style>
+    .eyebrow{font:700 14px Arial,sans-serif;letter-spacing:2px;fill:#00D2B1}
+    .heading{font:700 42px Arial,sans-serif;fill:#F5F8F7}
+    .sub{font:400 19px Arial,sans-serif;fill:#AAB6B2}
+    .pair{font:700 54px Arial,sans-serif;fill:#F5F8F7}
+    .price{font:700 54px Arial,sans-serif;fill:#00D2B1}
+    .label{font:700 19px Arial,sans-serif;fill:#F5F8F7}
+    .body{font:400 18px Arial,sans-serif;fill:#B7C2BE}
+    .small{font:400 15px Arial,sans-serif;fill:#96A49F}
+    .tag{font:700 13px Arial,sans-serif;letter-spacing:1.4px;fill:#00D2B1}
+  </style>
+</defs>
+<rect width="1440" height="900" fill="url(#bg)"/>
+<circle cx="1250" cy="120" r="190" fill="#00D2B1" opacity=".035"/>
+<rect x="64" y="48" width="1312" height="804" rx="28" fill="#0B100F" stroke="#202B28"/>
+
+<text x="120" y="119" class="eyebrow">CURRENCY PAIRS</text>
+<text x="120" y="180" class="heading">How to read a currency quote</text>
+<text x="120" y="220" class="sub">The price tells you how much the base currency is worth in the quote currency.</text>
+
+<rect x="170" y="280" width="1100" height="245" rx="24" fill="#101A17" stroke="#263630"/>
+<text x="300" y="342" class="tag">EXAMPLE QUOTE</text>
+<text x="355" y="435" class="pair">EUR/USD</text>
+<text x="790" y="435" class="price">1.0800</text>
+<path d="M705 412 H755 M743 400 L755 412 L743 424" fill="none" stroke="#00D2B1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="355" y="477" class="small">Currency pair</text>
+<text x="790" y="477" class="small">Exchange rate</text>
+
+<rect x="170" y="560" width="1100" height="220" rx="24" fill="#111C18" stroke="#263630"/>
+<text x="220" y="610" class="tag">WHAT IT MEANS</text>
+<text x="220" y="674" class="label">€1 = $1.08</text>
+<text x="220" y="710" class="body">One euro is worth one dollar and eight cents.</text>
+<line x1="720" y1="620" x2="720" y2="738" stroke="#2A3933"/>
+<text x="790" y="610" class="tag">ANOTHER EXAMPLE</text>
+<text x="790" y="674" class="label">€2 = $2.16</text>
+<text x="790" y="710" class="body">Two euros are worth 2.16 US dollars.</text>
+<text x="220" y="750" class="small">The rate can change as the market price moves.</text>
+</svg>

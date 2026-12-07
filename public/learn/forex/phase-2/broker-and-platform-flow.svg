@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+<title id="title">How a Forex trader uses a broker and platform</title>
+<desc id="desc">A retail trader uses a trading platform to view prices, read charts and place orders. The platform connects to the broker's trading service, which provides the account, prices and access to trading.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#080B0A"/><stop offset="1" stop-color="#101715"/></linearGradient>
+  <style>
+    .eyebrow{font:700 14px Arial,sans-serif;letter-spacing:2px;fill:#00D2B1}
+    .heading{font:700 42px Arial,sans-serif;fill:#F5F8F7}
+    .sub{font:400 19px Arial,sans-serif;fill:#AAB6B2}
+    .label{font:700 24px Arial,sans-serif;fill:#F5F8F7}
+    .body{font:400 18px Arial,sans-serif;fill:#B7C2BE}
+    .small{font:400 15px Arial,sans-serif;fill:#96A49F}
+    .tag{font:700 13px Arial,sans-serif;letter-spacing:1.4px;fill:#00D2B1}
+  </style>
+</defs>
+<rect width="1440" height="900" fill="url(#bg)"/>
+<circle cx="1240" cy="120" r="190" fill="#00D2B1" opacity=".035"/>
+<rect x="64" y="48" width="1312" height="804" rx="28" fill="#0B100F" stroke="#202B28"/>
+
+<text x="120" y="119" class="eyebrow">BROKERS AND TRADING PLATFORMS</text>
+<text x="120" y="180" class="heading">How the parts work together</text>
+<text x="120" y="220" class="sub">A trader uses software to access the services provided by a broker.</text>
+
+<!-- Trader -->
+<rect x="125" y="315" width="300" height="300" rx="24" fill="#101A17" stroke="#263630"/>
+<circle cx="275" cy="395" r="42" fill="#17372F" stroke="#00D2B1"/>
+<circle cx="275" cy="382" r="13" fill="none" stroke="#00D2B1" stroke-width="4"/>
+<path d="M250 420 Q275 390 300 420" fill="none" stroke="#00D2B1" stroke-width="4" stroke-linecap="round"/>
+<text x="275" y="485" text-anchor="middle" class="tag">YOU</text>
+<text x="275" y="525" text-anchor="middle" class="label">Retail trader</text>
+<text x="275" y="565" text-anchor="middle" class="body">Decides what to trade</text>
+
+<!-- Platform -->
+<rect x="570" y="315" width="300" height="300" rx="24" fill="#12352F" stroke="#00D2B1" stroke-width="1.5"/>
+<rect x="655" y="360" width="130" height="84" rx="10" fill="#0B100F" stroke="#00D2B1" stroke-width="2"/>
+<path d="M670 418 L694 397 L712 406 L744 378 L768 390" fill="none" stroke="#00D2B1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M700 451 H740 M720 444 V451" stroke="#00D2B1" stroke-width="3" stroke-linecap="round"/>
+<text x="720" y="500" text-anchor="middle" class="tag">SOFTWARE</text>
+<text x="720" y="540" text-anchor="middle" class="label">Trading platform</text>
+<text x="720" y="575" text-anchor="middle" class="body">Charts, prices and orders</text>
+
+<!-- Broker -->
+<rect x="1015" y="315" width="300" height="300" rx="24" fill="#101A17" stroke="#496158"/>
+<rect x="1125" y="360" width="80" height="72" rx="9" fill="#1B2D27" stroke="#668078"/>
+<path d="M1138 382 H1192 M1138 397 H1192 M1138 412 H1178" stroke="#00D2B1" stroke-width="4" stroke-linecap="round"/>
+<text x="1165" y="485" text-anchor="middle" class="tag">SERVICE PROVIDER</text>
+<text x="1165" y="525" text-anchor="middle" class="label">Broker</text>
+<text x="1165" y="560" text-anchor="middle" class="body">Account, prices and</text>
+<text x="1165" y="585" text-anchor="middle" class="body">access to trading</text>
+
+<!-- Arrows -->
+<path d="M435 465 H555 M540 450 L555 465 L540 480" fill="none" stroke="#00D2B1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M880 465 H1000 M985 450 L1000 465 L985 480" fill="none" stroke="#00D2B1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+<rect x="125" y="675" width="1190" height="115" rx="22" fill="#111C18" stroke="#263630"/>
+<text x="180" y="720" class="tag">KEY DIFFERENCE</text>
+<text x="180" y="760" class="label">The platform is the software. The broker provides the trading account and service.</text>
+<text x="180" y="785" class="small">Examples of platforms include MetaTrader 4 (MT4) and MetaTrader 5 (MT5).</text>
+</svg>

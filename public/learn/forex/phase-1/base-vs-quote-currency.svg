@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+<title id="title">Base currency and quote currency</title>
+<desc id="desc">An educational diagram explaining that in EUR/USD, EUR is the base currency and USD is the quote currency. The quote tells how many US dollars are needed to buy one euro.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#080B0A"/><stop offset="1" stop-color="#101715"/></linearGradient>
+  <style>
+    .eyebrow{font:700 14px Arial,sans-serif;letter-spacing:2px;fill:#00D2B1}
+    .heading{font:700 42px Arial,sans-serif;fill:#F5F8F7}
+    .sub{font:400 19px Arial,sans-serif;fill:#AAB6B2}
+    .big{font:700 58px Arial,sans-serif;fill:#F5F8F7}
+    .label{font:700 19px Arial,sans-serif;fill:#F5F8F7}
+    .body{font:400 18px Arial,sans-serif;fill:#B7C2BE}
+    .small{font:400 15px Arial,sans-serif;fill:#96A49F}
+    .tag{font:700 13px Arial,sans-serif;letter-spacing:1.4px;fill:#00D2B1}
+  </style>
+</defs>
+<rect width="1440" height="900" fill="url(#bg)"/>
+<circle cx="1260" cy="120" r="190" fill="#00D2B1" opacity=".035"/>
+<rect x="64" y="48" width="1312" height="804" rx="28" fill="#0B100F" stroke="#202B28"/>
+
+<text x="120" y="119" class="eyebrow">CURRENCY PAIRS</text>
+<text x="120" y="180" class="heading">Base currency vs quote currency</text>
+<text x="120" y="220" class="sub">A currency pair compares the value of one currency with another.</text>
+
+<!-- Pair card -->
+<rect x="170" y="286" width="1100" height="280" rx="24" fill="#101A17" stroke="#263630"/>
+<rect x="265" y="336" width="390" height="150" rx="18" fill="#12352F" stroke="#00D2B1" stroke-width="2"/>
+<rect x="785" y="336" width="390" height="150" rx="18" fill="#14211D" stroke="#496158" stroke-width="2"/>
+<text x="460" y="398" text-anchor="middle" class="big">EUR</text>
+<text x="460" y="444" text-anchor="middle" class="tag">BASE CURRENCY</text>
+<text x="980" y="398" text-anchor="middle" class="big">USD</text>
+<text x="980" y="444" text-anchor="middle" class="tag">QUOTE CURRENCY</text>
+<text x="720" y="420" text-anchor="middle" font-family="Arial,sans-serif" font-size="42" font-weight="400" fill="#00D2B1">/</text>
+<text x="460" y="522" text-anchor="middle" class="small">The first currency</text>
+<text x="980" y="522" text-anchor="middle" class="small">The second currency</text>
+
+<!-- Meaning -->
+<rect x="170" y="606" width="1100" height="174" rx="22" fill="#111C18" stroke="#263630"/>
+<text x="220" y="652" class="tag">EXAMPLE</text>
+<text x="220" y="708" font-family="Arial,sans-serif" font-size="38" font-weight="700" fill="#F5F8F7">EUR/USD = 1.0800</text>
+<path d="M680 686 H760 M748 674 L760 686 L748 698" fill="none" stroke="#00D2B1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="810" y="672" class="label">€1 = $1.08</text>
+<text x="810" y="709" class="body">One euro is worth 1.08 US dollars.</text>
+<text x="220" y="750" class="small">The quote price tells you how much quote currency is needed to buy one unit of the base currency.</text>
+</svg>

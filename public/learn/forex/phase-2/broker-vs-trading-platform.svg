@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+<title id="title">Broker versus trading platform</title>
+<desc id="desc">A comparison showing that a broker provides the trading account and access to its services, while a trading platform is the software used to view prices, read charts and place trades.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080B0A"/><stop offset="1" stop-color="#101715"/></linearGradient>
+ <style>
+ .eyebrow{font:700 14px Arial,sans-serif;letter-spacing:2px;fill:#00D2B1}
+ .heading{font:700 42px Arial,sans-serif;fill:#F5F8F7}
+ .sub{font:400 19px Arial,sans-serif;fill:#AAB6B2}
+ .tag{font:700 13px Arial,sans-serif;letter-spacing:1.5px;fill:#00D2B1}
+ .title{font:700 29px Arial,sans-serif;fill:#F5F8F7}
+ .body{font:400 18px Arial,sans-serif;fill:#B7C2BE}
+ .small{font:400 15px Arial,sans-serif;fill:#96A49F}
+ </style>
+</defs>
+<rect width="1440" height="900" fill="url(#bg)"/>
+<rect x="64" y="48" width="1312" height="804" rx="28" fill="#0B100F" stroke="#202B28"/>
+<text x="120" y="119" class="eyebrow">BROKERS AND TRADING PLATFORMS</text>
+<text x="120" y="180" class="heading">Broker vs trading platform</text>
+<text x="120" y="220" class="sub">They work together, but they are not the same thing.</text>
+
+<!-- Broker card -->
+<rect x="125" y="285" width="555" height="420" rx="24" fill="#101A17" stroke="#3B5149"/>
+<rect x="165" y="325" width="92" height="92" rx="20" fill="#17372F" stroke="#00D2B1"/>
+<rect x="188" y="348" width="46" height="45" rx="5" fill="none" stroke="#00D2B1" stroke-width="3"/>
+<path d="M180 361 H242 M180 374 H242 M180 387 H222" stroke="#00D2B1" stroke-width="3" stroke-linecap="round"/>
+<text x="285" y="355" class="tag">COMPANY / SERVICE</text>
+<text x="285" y="395" class="title">Broker</text>
+<text x="165" y="470" class="body">The broker provides:</text>
+<circle cx="177" cy="518" r="5" fill="#00D2B1"/><text x="198" y="525" class="body">A trading account</text>
+<circle cx="177" cy="562" r="5" fill="#00D2B1"/><text x="198" y="569" class="body">Prices and access to trading</text>
+<circle cx="177" cy="606" r="5" fill="#00D2B1"/><text x="198" y="613" class="body">Ways to place and manage orders</text>
+<text x="165" y="665" class="small">A broker may offer one or more platforms.</text>
+
+<!-- Platform card -->
+<rect x="760" y="285" width="555" height="420" rx="24" fill="#12352F" stroke="#00D2B1" stroke-width="1.5"/>
+<rect x="800" y="325" width="92" height="92" rx="20" fill="#0B201B" stroke="#00D2B1"/>
+<rect x="818" y="345" width="56" height="42" rx="5" fill="none" stroke="#00D2B1" stroke-width="3"/>
+<path d="M825 376 L838 363 L848 369 L866 352" fill="none" stroke="#00D2B1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M835 395 H857 M846 387 V395" stroke="#00D2B1" stroke-width="3" stroke-linecap="round"/>
+<text x="920" y="355" class="tag">APP / SOFTWARE</text>
+<text x="920" y="395" class="title">Trading platform</text>
+<text x="800" y="470" class="body">The platform lets you:</text>
+<circle cx="812" cy="518" r="5" fill="#00D2B1"/><text x="833" y="525" class="body">View currency prices</text>
+<circle cx="812" cy="562" r="5" fill="#00D2B1"/><text x="833" y="569" class="body">Read charts and indicators</text>
+<circle cx="812" cy="606" r="5" fill="#00D2B1"/><text x="833" y="613" class="body">Place and manage trades</text>
+<text x="800" y="665" class="small">Examples: MetaTrader 4 (MT4) and MT5.</text>
+
+<!-- Bottom takeaway -->
+<rect x="125" y="745" width="1190" height="65" rx="16" fill="#111C18" stroke="#263630"/>
+<text x="720" y="786" text-anchor="middle" class="body"><tspan fill="#00D2B1" font-weight="700">Remember:</tspan> The broker provides the service. The platform is the tool you use.</text>
+</svg>

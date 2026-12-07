@@ -11,7 +11,7 @@ import {
   Layers,
 } from "lucide-react";
 import { useDashboard } from "../DashboardContext";
-import type { SimpleLesson, SimplePhase } from "./tracksData";
+import type { SimpleLesson, SimplePhase } from "./course-types";
 
 export function PhaseTrackView({
   title,

@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+<title id="title">Your Forex learning journey</title>
+<desc id="desc">Three steps for learning Forex: learn the basics, practise on a demo account, and review your decisions and progress.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#080B0A"/>
+    <stop offset="1" stop-color="#101715"/>
+  </linearGradient>
+  <linearGradient id="teal" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#00D2B1"/>
+    <stop offset="1" stop-color="#42E2C8"/>
+  </linearGradient>
+  <style>
+    .eyebrow{font:700 14px Arial,sans-serif;letter-spacing:2px;fill:#00D2B1}
+    .heading{font:700 42px Arial,sans-serif;fill:#F5F8F7}
+    .sub{font:400 19px Arial,sans-serif;fill:#AAB6B2}
+    .cardTitle{font:700 27px Arial,sans-serif;fill:#F5F8F7}
+    .body{font:400 18px Arial,sans-serif;fill:#B7C2BE}
+    .small{font:400 15px Arial,sans-serif;fill:#91A09A}
+    .step{font:700 15px Arial,sans-serif;fill:#07110F}
+  </style>
+</defs>
+
+<rect width="1440" height="900" fill="url(#bg)"/>
+<circle cx="1260" cy="120" r="190" fill="#00D2B1" opacity=".035"/>
+<circle cx="140" cy="790" r="220" fill="#00D2B1" opacity=".025"/>
+
+<rect x="64" y="48" width="1312" height="804" rx="28" fill="#0B100F" stroke="#202B28" stroke-width="1.5"/>
+
+<text x="120" y="119" class="eyebrow">YOUR LEARNING PATH</text>
+<text x="120" y="180" class="heading">Learn. Practise. Review.</text>
+<text x="120" y="220" class="sub">Build your Forex knowledge one step at a time. Do not rush to trade with real money.</text>
+
+<!-- Cards -->
+<g>
+  <rect x="112" y="286" width="352" height="390" rx="22" fill="#101A17" stroke="#00D2B1" stroke-width="1.5"/>
+  <rect x="544" y="286" width="352" height="390" rx="22" fill="#101A17" stroke="#00D2B1" stroke-width="1.5"/>
+  <rect x="976" y="286" width="352" height="390" rx="22" fill="#101A17" stroke="#00D2B1" stroke-width="1.5"/>
+</g>
+
+<!-- Step 1 icon: open book -->
+<circle cx="288" cy="390" r="58" fill="#00D2B1" opacity=".13"/>
+<path d="M252 370 Q270 362 288 374 Q306 362 324 370 V416 Q306 408 288 420 Q270 408 252 416 Z" fill="none" stroke="#00D2B1" stroke-width="4" stroke-linejoin="round"/>
+<path d="M288 375 V420 M260 380 Q273 376 281 383 M296 383 Q305 376 317 380" fill="none" stroke="#00D2B1" stroke-width="3" stroke-linecap="round"/>
+<circle cx="146" cy="322" r="17" fill="url(#teal)"/>
+<text x="146" y="327" text-anchor="middle" class="step">1</text>
+<text x="288" y="500" text-anchor="middle" class="cardTitle">Learn</text>
+<text x="288" y="540" text-anchor="middle" class="body">Understand the basics</text>
+<text x="288" y="573" text-anchor="middle" class="small">Read each lesson</text>
+<text x="288" y="598" text-anchor="middle" class="small">Learn the key terms</text>
+<text x="288" y="623" text-anchor="middle" class="small">Answer the questions</text>
+
+<!-- Step 2 icon: practice chart -->
+<circle cx="720" cy="390" r="58" fill="#00D2B1" opacity=".13"/>
+<path d="M681 423 V357 M681 423 H759" fill="none" stroke="#00D2B1" stroke-width="3" stroke-linecap="round"/>
+<path d="M691 408 L706 392 L720 400 L741 372 L753 380" fill="none" stroke="#00D2B1" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="706" cy="392" r="4" fill="#00D2B1"/>
+<circle cx="741" cy="372" r="4" fill="#00D2B1"/>
+<circle cx="578" cy="322" r="17" fill="url(#teal)"/>
+<text x="578" y="327" text-anchor="middle" class="step">2</text>
+<text x="720" y="500" text-anchor="middle" class="cardTitle">Practise</text>
+<text x="720" y="540" text-anchor="middle" class="body">Use a demo account</text>
+<text x="720" y="573" text-anchor="middle" class="small">Practise with pretend money</text>
+<text x="720" y="598" text-anchor="middle" class="small">Test what you have learned</text>
+<text x="720" y="623" text-anchor="middle" class="small">Do not risk real money to learn</text>
+
+<!-- Step 3 icon: review checklist -->
+<circle cx="1152" cy="390" r="58" fill="#00D2B1" opacity=".13"/>
+<rect x="1121" y="356" width="62" height="68" rx="8" fill="none" stroke="#00D2B1" stroke-width="3"/>
+<path d="M1134 375 L1140 381 L1150 369 M1157 376 H1171 M1134 399 L1140 405 L1150 393 M1157 400 H1171" fill="none" stroke="#00D2B1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1010" cy="322" r="17" fill="url(#teal)"/>
+<text x="1010" y="327" text-anchor="middle" class="step">3</text>
+<text x="1152" y="500" text-anchor="middle" class="cardTitle">Review</text>
+<text x="1152" y="540" text-anchor="middle" class="body">Check your decisions</text>
+<text x="1152" y="573" text-anchor="middle" class="small">Review your practice trades</text>
+<text x="1152" y="598" text-anchor="middle" class="small">Find errors and lessons</text>
+<text x="1152" y="623" text-anchor="middle" class="small">Improve your process</text>
+
+<!-- Flow arrows -->
+<path d="M478 480 H526 M514 468 L526 480 L514 492" fill="none" stroke="#00D2B1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M910 480 H958 M946 468 L958 480 L946 492" fill="none" stroke="#00D2B1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+<rect x="112" y="724" width="1216" height="76" rx="16" fill="#111C18" stroke="#263630"/>
+<circle cx="153" cy="762" r="15" fill="#00D2B1" opacity=".18"/>
+<path d="M153 752 V762 L161 767" fill="none" stroke="#00D2B1" stroke-width="2.5" stroke-linecap="round"/>
+<text x="185" y="756" class="body">Take your time.</text>
+<text x="185" y="781" class="small">Understanding comes before live trading. A demo result does not guarantee a live result.</text>
+</svg>
