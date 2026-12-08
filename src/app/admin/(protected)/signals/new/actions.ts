@@ -2,7 +2,7 @@
 "use server";
 
 import { revalidatePath } from "next/cache";
-import { requireAdmin } from "@/lib/supabase/require-admin";
+import { requireAdminPermission } from "@/lib/supabase/require-admin";
 
 export type SignalDraftInput = {
   id: string | null;
@@ -106,7 +106,7 @@ function validate(input: SignalDraftInput) {
 }
 
 async function saveDraft(input: SignalDraftInput) {
-  const { supabase } = await requireAdmin();
+  const { supabase } = await requireAdminPermission("signals", "manage");
 
   const fieldErrors = validate(input);
 
@@ -163,16 +163,11 @@ export async function publishSignal(
       return result;
     }
 
-    const { supabase } = await requireAdmin();
+    const { supabase } = await requireAdminPermission("signals", "manage");
 
-    const { error } = await supabase
-      .from("signals")
-      .update({
-        status: "published",
-        published_at: new Date().toISOString(),
-      })
-      .eq("id", result.id)
-      .eq("status", "draft");
+    const { error } = await supabase.rpc("publish_signal", {
+      p_signal_id: result.id,
+    });
 
     if (error) {
       return {
@@ -191,3 +186,54 @@ export async function publishSignal(
     };
   }
 }
+
+
+export type EditSignalInput = {
+  id: string;
+  signalCode: string;
+  market: string;
+  pair: string;
+  action: string;
+  entryPrice: string;
+  stopLoss: string;
+  targetPrices: string[];
+  analysis: string;
+  entryNote: string;
+};
+
+export async function updateSignal(
+  input: EditSignalInput
+): Promise<{ success?: boolean; error?: string }> {
+  try {
+    const { supabase } = await requireAdminPermission("signals", "manage");
+
+    if (!input.id?.trim()) {
+      return { error: "Signal ID is required." };
+    }
+
+    const { error } = await supabase.rpc("update_signal", {
+      p_signal_id: input.id,
+      p_signal_code: input.signalCode.trim(),
+      p_market: input.market,
+      p_pair: input.pair.trim(),
+      p_action: input.action,
+      p_entry_price: Number(input.entryPrice),
+      p_stop_loss: Number(input.stopLoss),
+      p_target_prices: input.targetPrices.map(Number),
+      p_analysis: input.analysis,
+      p_entry_note: input.entryNote,
+    });
+
+    if (error) {
+      return { error: error.message };
+    }
+
+    revalidatePath("/admin/signals");
+    revalidatePath(`/admin/signals/${input.id}`);
+
+    return { success: true };
+  } catch {
+    return { error: "Could not update signal. Please try again." };
+  }
+}
+

@@ -58,7 +58,7 @@ export default function AdminLoginPage() {
 
     // Check the private admin allowlist through the database function.
     const { data: isAdmin, error: adminError } = await supabase.rpc(
-      "is_earnrave_admin"
+      "is_earnrave_admin_user"
     );
 
     if (adminError || isAdmin !== true) {

@@ -1,10 +1,10 @@
 
 import Link from "next/link";
-import { requireAdmin } from "@/lib/supabase/require-admin";
+import { requireAdminPermission } from "@/lib/supabase/require-admin";
 import SignalForm from "./signal-form";
 
 export default async function NewSignalPage() {
-  const { supabase, user } = await requireAdmin();
+  const { supabase, user } = await requireAdminPermission("signals", "manage");
 
   const { data: draft, error } = await supabase
     .from("signals")

@@ -2,10 +2,10 @@
 "use server";
 
 import { redirect } from "next/navigation";
-import { requireAdmin } from "@/lib/supabase/require-admin";
+import { requireActiveAdmin } from "@/lib/supabase/require-admin";
 
 export async function adminLogout() {
-  const { supabase } = await requireAdmin();
+  const { supabase } = await requireActiveAdmin();
 
   await supabase.rpc("log_admin_event", {
     p_event_type: "admin_logout",

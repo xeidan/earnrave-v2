@@ -1,13 +1,14 @@
 
 import Link from "next/link";
-import { requireAdmin } from "@/lib/supabase/require-admin";
+import { requireAdminPermission } from "@/lib/supabase/require-admin";
 
 type SignalStatus =
   | "draft"
   | "published"
   | "running"
   | "closed"
-  | "cancelled";
+  | "cancelled"
+  | "invalid";
 
 type Market = "Forex" | "Crypto" | "Gold";
 
@@ -17,6 +18,7 @@ const statuses: SignalStatus[] = [
   "running",
   "closed",
   "cancelled",
+  "invalid",
 ];
 
 const markets: Market[] = ["Forex", "Crypto", "Gold"];
@@ -27,6 +29,7 @@ const statusStyles: Record<SignalStatus, string> = {
   running: "bg-[#00D2B1]/10 text-[#00D2B1]",
   closed: "bg-purple-500/10 text-purple-400",
   cancelled: "bg-red-500/10 text-red-400",
+  invalid: "bg-orange-500/10 text-orange-400",
 };
 
 function formatDate(value: string) {
@@ -45,7 +48,12 @@ export default async function SignalsPage({
     status?: string;
   }>;
 }) {
-  const { supabase } = await requireAdmin();
+  const { supabase } = await requireAdminPermission("signals", "read");
+
+  const { data: canManageSignals } = await supabase.rpc(
+    "has_admin_permission",
+    { p_product: "signals", p_access_level: "manage" }
+  );
   const filters = await searchParams;
 
   const selectedMarket = markets.includes(filters.market as Market)
@@ -89,17 +97,20 @@ export default async function SignalsPage({
             </Link>
 
             <h1 className="text-3xl font-semibold">Signals</h1>
+
             <p className="mt-2 text-sm text-neutral-400">
               Manage and monitor your trading signals.
             </p>
           </div>
 
-          <Link
-            href="/admin/signals/new"
-            className="rounded-lg bg-[#00D2B1] px-5 py-3 text-sm font-semibold text-black hover:bg-[#00bfa2]"
-          >
-            + Create Signal
-          </Link>
+          {canManageSignals === true && (
+            <Link
+              href="/admin/signals/new"
+              className="rounded-lg bg-[#00D2B1] px-5 py-3 text-sm font-semibold text-black hover:bg-[#00bfa2]"
+            >
+              + Create Signal
+            </Link>
+          )}
         </div>
 
         <div className="mb-6 grid grid-cols-1 gap-4 sm:grid-cols-3">
@@ -136,6 +147,7 @@ export default async function SignalsPage({
             >
               Market
             </label>
+
             <select
               id="market"
               name="market"
@@ -143,6 +155,7 @@ export default async function SignalsPage({
               className="rounded-lg border border-white/10 bg-[#080A0A] px-4 py-3 text-sm text-white"
             >
               <option value="">All markets</option>
+
               {markets.map((market) => (
                 <option key={market} value={market}>
                   {market}
@@ -158,6 +171,7 @@ export default async function SignalsPage({
             >
               Status
             </label>
+
             <select
               id="status"
               name="status"
@@ -165,6 +179,7 @@ export default async function SignalsPage({
               className="rounded-lg border border-white/10 bg-[#080A0A] px-4 py-3 text-sm text-white"
             >
               <option value="">All statuses</option>
+
               {statuses.map((status) => (
                 <option key={status} value={status}>
                   {status.charAt(0).toUpperCase() + status.slice(1)}
@@ -195,7 +210,7 @@ export default async function SignalsPage({
         ) : (
           <div className="overflow-hidden rounded-xl border border-white/10 bg-[#101313]">
             <div className="overflow-x-auto">
-              <table className="w-full min-w-[850px] text-left text-sm">
+              <table className="w-full min-w-[1000px] text-left text-sm">
                 <thead className="border-b border-white/10 bg-white/[0.03] text-xs text-neutral-400">
                   <tr>
                     <th className="px-5 py-4 font-medium">Signal</th>
@@ -205,65 +220,82 @@ export default async function SignalsPage({
                     <th className="px-5 py-4 font-medium">Entry</th>
                     <th className="px-5 py-4 font-medium">Status</th>
                     <th className="px-5 py-4 font-medium">Created</th>
+                    <th className="px-5 py-4 text-right font-medium">
+                      Actions
+                    </th>
                   </tr>
                 </thead>
 
                 <tbody className="divide-y divide-white/5">
-                  {signals?.map((signal) => (
-                    <tr
-                      key={signal.id}
-                      className="transition hover:bg-white/[0.03]"
-                    >
-                      <td className="px-5 py-4">
-                        <span className="font-medium text-white">
-                          {signal.signal_code}
-                        </span>
-                      </td>
+                  {signals?.map((signal) => {
+                    const status = signal.status as SignalStatus;
 
-                      <td className="px-5 py-4 text-neutral-300">
-                        {signal.market}
-                      </td>
+                    return (
+                      <tr
+                        key={signal.id}
+                        className="transition hover:bg-white/[0.03]"
+                      >
+                        <td className="px-5 py-4">
+                          <span className="font-medium text-white">
+                            {signal.signal_code}
+                          </span>
+                        </td>
 
-                      <td className="px-5 py-4 font-medium">
-                        {signal.pair}
-                      </td>
+                        <td className="px-5 py-4 text-neutral-300">
+                          {signal.market}
+                        </td>
 
-                      <td className="px-5 py-4">
-                        <span
-                          className={
-                            signal.action === "BUY"
-                              ? "text-[#00D2B1]"
-                              : "text-red-400"
-                          }
-                        >
-                          {signal.action}
-                        </span>
-                      </td>
+                        <td className="px-5 py-4 font-medium">
+                          {signal.pair}
+                        </td>
 
-                      <td className="px-5 py-4 tabular-nums text-neutral-300">
-                        {signal.entry_price}
-                      </td>
+                        <td className="px-5 py-4">
+                          <span
+                            className={
+                              signal.action === "BUY"
+                                ? "text-[#00D2B1]"
+                                : "text-red-400"
+                            }
+                          >
+                            {signal.action}
+                          </span>
+                        </td>
 
-                      <td className="px-5 py-4">
-                        <span
-                          className={`rounded-full px-3 py-1 text-xs capitalize ${
-                            statusStyles[signal.status as SignalStatus]
-                          }`}
-                        >
-                          {signal.status}
-                        </span>
-                      </td>
+                        <td className="px-5 py-4 tabular-nums text-neutral-300">
+                          {signal.entry_price}
+                        </td>
 
-                      <td className="px-5 py-4 text-neutral-400">
-                        {formatDate(signal.created_at)}
-                      </td>
-                    </tr>
-                  ))}
+                        <td className="px-5 py-4">
+                          <span
+                            className={`rounded-full px-3 py-1 text-xs capitalize ${
+                              statusStyles[status] ??
+                              "bg-neutral-800 text-neutral-300"
+                            }`}
+                          >
+                            {signal.status}
+                          </span>
+                        </td>
+
+                        <td className="px-5 py-4 text-neutral-400">
+                          {formatDate(signal.created_at)}
+                        </td>
+
+                        <td className="px-5 py-4 text-right">
+                          <Link
+                            href={`/admin/signals/${signal.id}`}
+                            className="inline-flex items-center rounded-lg border border-[#00D2B1]/30 px-3 py-2 text-xs font-medium text-[#00D2B1] transition hover:bg-[#00D2B1]/10"
+                          >
+                            View Details →
+                          </Link>
+                        </td>
+                      </tr>
+                    );
+                  })}
 
                   {(!signals || signals.length === 0) && (
                     <tr>
                       <td
-                        colSpan={7}
+                        colSpan={8}
                         className="px-5 py-16 text-center text-neutral-500"
                       >
                         No signals found.
@@ -279,3 +311,4 @@ export default async function SignalsPage({
     </main>
   );
 }
+
