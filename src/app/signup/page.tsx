@@ -79,6 +79,12 @@ export default function SignupPage() {
       return;
     }
 
+    // Supabase returns an empty identities array when this email is already registered.
+    if (data.user && data.user.identities?.length === 0) {
+      setErrorMsg("This email is already registered. Please log in.");
+      return;
+    }
+
     // If email confirmation is disabled, Supabase returns an active session immediately
     if (data.session) {
       router.push("/dashboard/journal");
