@@ -1,7 +1,6 @@
 "use client";
 
 import Link from "next/link";
-import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
 import {
@@ -37,7 +36,6 @@ function BorderTrace({ duration = 22 }: { duration?: number }) {
 }
 
 export default function SignupPage() {
-  const router = useRouter();
   const supabase = createClient();
 
   const [step, setStep] = useState<"form" | "verify">("form");
@@ -87,8 +85,11 @@ export default function SignupPage() {
 
     // If email confirmation is disabled, Supabase returns an active session immediately
     if (data.session) {
-      router.push("/dashboard/journal");
-      router.refresh();
+window.location.assign(
+      process.env.NODE_ENV === "production"
+        ? "https://app.earnrave.com/dashboard/"
+        : "/dashboard/"
+    );
       return;
     }
 
@@ -116,8 +117,11 @@ export default function SignupPage() {
       return;
     }
 
-    router.push("/dashboard/journal");
-    router.refresh();
+window.location.assign(
+      process.env.NODE_ENV === "production"
+        ? "https://app.earnrave.com/dashboard/"
+        : "/dashboard/"
+    );
   };
 
   const handleResendCode = async () => {

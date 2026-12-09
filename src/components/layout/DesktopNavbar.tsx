@@ -62,14 +62,14 @@ export default function DesktopNavbar() {
             {/* Account Actions */}
             <div className="flex w-[205px] shrink-0 items-center justify-end gap-5">
               <Link
-                href="/login"
+                href={process.env.NODE_ENV === "production" ? "https://earnrave.com/login" : "/login"}
                 className="text-sm font-medium text-neutral-400 transition hover:text-white"
               >
                 Log in
               </Link>
 
               <Link
-                href="/signup"
+                href={process.env.NODE_ENV === "production" ? "https://earnrave.com/signup" : "/signup"}
                 className="group inline-flex h-11 items-center gap-3 rounded-xl border border-white/10 bg-white px-5 text-sm font-semibold text-black transition-all duration-300 hover:bg-[#e8f5f2] hover:shadow-[0_0_24px_rgba(0,210,177,0.08)]"
               >
                 Get started

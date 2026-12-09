@@ -352,7 +352,7 @@ export default function MobileNavbar() {
               >
                 <div className="flex gap-3">
                   <Link
-                    href="/login"
+                    href={process.env.NODE_ENV === "production" ? "https://earnrave.com/login" : "/login"}
                     onClick={() => setOpen(false)}
                     className="flex h-12 flex-1 items-center justify-center rounded-xl border border-white/[0.09] bg-white/[0.025] text-sm font-medium text-neutral-300 transition hover:bg-white/[0.06] hover:text-white"
                   >
@@ -360,7 +360,7 @@ export default function MobileNavbar() {
                   </Link>
 
                   <Link
-                    href="/signup"
+                    href={process.env.NODE_ENV === "production" ? "https://earnrave.com/signup" : "/signup"}
                     onClick={() => setOpen(false)}
                     className="group flex h-12 flex-1 items-center justify-center gap-2 rounded-xl bg-white text-sm font-semibold text-black transition duration-300 hover:bg-[#e8f5f2] active:scale-[0.98]"
                   >

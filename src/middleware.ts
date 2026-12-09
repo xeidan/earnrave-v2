@@ -12,7 +12,13 @@ export async function middleware(request: NextRequest) {
   }
 
   const supabase = createServerClient(supabaseUrl, supabaseAnonKey, {
-    cookies: {
+  cookieOptions: {
+    domain:
+      process.env.NODE_ENV === "production"
+        ? ".earnrave.com"
+        : undefined,
+  },
+  cookies: {
       getAll() {
         return request.cookies.getAll();
       },
@@ -35,10 +41,14 @@ export async function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl;
 
   if (pathname.startsWith("/dashboard") && !user) {
-    const loginUrl = new URL("/login", request.url);
-    loginUrl.searchParams.set("next", pathname);
-    return NextResponse.redirect(loginUrl);
-  }
+  const loginUrl =
+    process.env.NODE_ENV === "production"
+      ? new URL("https://earnrave.com/login")
+      : new URL("/login", request.url);
+
+  loginUrl.searchParams.set("next", pathname);
+  return NextResponse.redirect(loginUrl);
+}
 
   return response;
 }

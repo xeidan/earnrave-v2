@@ -1,12 +1,20 @@
+
 import { createServerClient } from "@supabase/ssr";
 import { cookies } from "next/headers";
 
 export async function createClient() {
   const cookieStore = await cookies();
+
   return createServerClient(
     process.env.NEXT_PUBLIC_SUPABASE_URL!,
     process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!,
     {
+      cookieOptions: {
+        domain:
+          process.env.NODE_ENV === "production"
+            ? ".earnrave.com"
+            : undefined,
+      },
       cookies: {
         getAll() {
           return cookieStore.getAll();

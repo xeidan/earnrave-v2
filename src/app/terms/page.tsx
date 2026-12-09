@@ -17,7 +17,7 @@ return (
         <Link href="/privacy" className="hover:text-[#00D2B1]">
           Privacy Policy
         </Link>
-        <Link href="/login" className="hover:text-[#00D2B1]">
+        <Link href={process.env.NODE_ENV === "production" ? "https://earnrave.com/login" : "/login"} className="hover:text-[#00D2B1]">
           Log in
         </Link>
       </div>

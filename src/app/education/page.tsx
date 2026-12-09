@@ -222,7 +222,7 @@ function BeginnerClassSection() {
             </ul>
 
             <Link
-              href="/signup"
+              href={process.env.NODE_ENV === "production" ? "https://earnrave.com/signup" : "/signup"}
               className="mt-8 inline-flex h-12 w-full items-center justify-center gap-2 rounded-xl bg-[#00D2B1] px-5 text-sm font-medium text-[#04110E] transition hover:bg-[#4AE6CD] hover:shadow-[0_0_24px_rgba(0,210,177,0.22)]"
             >
               Sign up to open free class
