@@ -62,7 +62,7 @@ export default function DesktopNavbar() {
             {/* Account Actions */}
             <div className="flex w-[205px] shrink-0 items-center justify-end gap-5">
               <Link
-                href="/login"
+                href="https://app.earnrave.com/login"
                 className="text-sm font-medium text-neutral-400 transition hover:text-white"
               >
                 Log in

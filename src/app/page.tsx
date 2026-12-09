@@ -1646,7 +1646,7 @@ export default function Home() {
 
                 <div className="mt-10 flex flex-wrap items-center gap-4">
                 <Link
-                  href="/signup"
+                  href="https://app.earnrave.com/signup"
                   className="inline-flex h-12 items-center gap-2 rounded-lg bg-[#00D2B1] px-6 text-sm font-medium text-[#04110E] transition hover:bg-[#4AE6CD] hover:shadow-[0_0_24px_rgba(0,210,177,0.22)]"
                 >
                   Get started
@@ -1654,7 +1654,7 @@ export default function Home() {
                 </Link>
 
                 <Link
-                  href="/login"
+                  href="https://app.earnrave.com/login"
                   className="inline-flex h-12 items-center gap-2 rounded-lg border border-white/[0.12] px-6 text-sm text-neutral-300 transition hover:border-[#00D2B1]/40 hover:text-white"
                 >
                   Login

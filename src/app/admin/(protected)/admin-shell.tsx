@@ -42,7 +42,7 @@ const navigation: NavigationGroup[] = [
     label: "WORKSPACE",
     items: [
       { label: "Overview", href: "/admin", icon: LayoutDashboard, available: true },
-      { label: "Users", href: "/admin/users", icon: Users },
+      { label: "Users", href: "/admin/users", icon: Users, available: true },
       { label: "Analytics", href: "/admin/analytics", icon: BarChart3 },
     ],
   },
@@ -80,10 +80,12 @@ const navigation: NavigationGroup[] = [
 function Sidebar({
   email,
   canReadSignals,
+  isSuperAdmin,
   onNavigate,
 }: {
   email: string;
   canReadSignals: boolean;
+  isSuperAdmin: boolean;
   onNavigate?: () => void;
 }) {
   const pathname = usePathname();
@@ -92,7 +94,9 @@ function Sidebar({
     .map((group) => ({
       ...group,
       items: group.items.filter(
-        (item) => item.href !== "/admin/signals" || canReadSignals
+        (item) =>
+          (item.href !== "/admin/signals" || canReadSignals) &&
+          (item.href !== "/admin/users" || isSuperAdmin)
       ),
     }))
     .filter((group) => group.items.length > 0);
@@ -206,10 +210,12 @@ export default function AdminShell({
   children,
   email,
   canReadSignals,
+  isSuperAdmin,
 }: {
   children: React.ReactNode;
   email: string;
   canReadSignals: boolean;
+  isSuperAdmin: boolean;
 }) {
   const [mobileOpen, setMobileOpen] = useState(false);
   const pathname = usePathname();
@@ -217,7 +223,11 @@ export default function AdminShell({
   const currentPage =
     navigation
       .flatMap((group) => group.items)
-      .filter((item) => item.href !== "/admin/signals" || canReadSignals)
+      .filter(
+        (item) =>
+          (item.href !== "/admin/signals" || canReadSignals) &&
+          (item.href !== "/admin/users" || isSuperAdmin)
+      )
       .filter(
         (item) =>
           item.available &&
@@ -231,7 +241,7 @@ export default function AdminShell({
   return (
     <div className="min-h-screen bg-[#080A0A] text-white">
       <aside className="fixed inset-y-0 left-0 z-30 hidden w-[250px] border-r border-white/[0.07] lg:block">
-        <Sidebar email={email} canReadSignals={canReadSignals} />
+        <Sidebar email={email} canReadSignals={canReadSignals} isSuperAdmin={isSuperAdmin} />
       </aside>
 
       {mobileOpen && (
@@ -251,7 +261,7 @@ export default function AdminShell({
             >
               <X size={19} />
             </button>
-            <Sidebar email={email} canReadSignals={canReadSignals} onNavigate={() => setMobileOpen(false)} />
+            <Sidebar email={email} canReadSignals={canReadSignals} isSuperAdmin={isSuperAdmin} onNavigate={() => setMobileOpen(false)} />
           </aside>
         </div>
       )}
