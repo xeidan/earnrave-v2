@@ -1,6 +1,7 @@
 
 import Link from "next/link";
 import { requireAdminPermission } from "@/lib/supabase/require-admin";
+import CleanupOldSignalsButton from "./cleanup-old-signals-button";
 
 type SignalStatus =
   | "draft"
@@ -54,6 +55,7 @@ export default async function SignalsPage({
     "has_admin_permission",
     { p_product: "signals", p_access_level: "manage" }
   );
+  const { data: isSuperAdmin } = await supabase.rpc("is_earnrave_admin");
   const filters = await searchParams;
 
   const selectedMarket = markets.includes(filters.market as Market)
@@ -112,6 +114,8 @@ export default async function SignalsPage({
             </Link>
           )}
         </div>
+
+        {isSuperAdmin === true && <CleanupOldSignalsButton />}
 
         <div className="mb-6 grid grid-cols-1 gap-4 sm:grid-cols-3">
           <div className="rounded-xl border border-white/10 bg-[#101313] p-5">

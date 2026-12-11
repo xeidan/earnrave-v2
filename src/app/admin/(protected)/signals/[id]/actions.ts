@@ -3,7 +3,7 @@
 
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
-import { requireAdminPermission } from "@/lib/supabase/require-admin";
+import { requireAdmin, requireAdminPermission } from "@/lib/supabase/require-admin";
 
 function getSignalId(formData: FormData): string {
   const id = String(formData.get("id") ?? "").trim();
@@ -193,4 +193,30 @@ export async function recordSignalResult(formData: FormData) {
   revalidatePath(`/admin/signals/${id}`);
 
   redirect(`/admin/signals/${id}`);
+}
+
+export async function deleteOldTestSignals() {
+  const { supabase } = await requireAdmin();
+
+  const signalIds = [
+    "7f015a57-be2f-4b88-850f-309002ba282c",
+    "d5edcd1e-dff3-4b5b-ac78-847b842548bc",
+    "a4f08b74-1877-4a96-aea6-cd9222c12f9a",
+    "541e25f9-10f1-488a-8119-d19438cf6e3a",
+    "710c243b-84a1-43ac-9675-3d1f4a220c39",
+  ];
+
+  const { data, error } = await supabase.rpc(
+    "super_admin_delete_signals",
+    { p_signal_ids: signalIds }
+  );
+
+  if (error) {
+    throw new Error(error.message);
+  }
+
+  revalidatePath("/admin/signals");
+  revalidatePath("/signals");
+
+  return { success: true, deleted: data };
 }
